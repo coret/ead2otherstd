@@ -1,7 +1,6 @@
 # ead2iiif / ead2schemaapnde
 
-Twee scripts die een EAD-inventaris van [opendata.archieven.nl](https://opendata.archieven.nl/) omzetten
-(en optioneel via sftp ergens publiceren):
+Twee scripts die een lokaal of (online van [opendata.archieven.nl](https://opendata.archieven.nl/)) EAD-inventaris omzetten naar andere standaarden: een IIIF Collection en een SCHEMA-AP-NDE Turtle bestand (en optioneel via sftp ergens publiceren):
 
 | Script | Uitvoer | Inhoud |
 |---|---|---|
