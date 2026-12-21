@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208949.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van dagelijkse politie genomen door burgemeester en wethouders, c.q. maire en adjuncten, 1808-1811"
+    ]
+  },
+  "navDate": "1808-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208909.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A8D220F8F8B7433BBD09C0F7C785C3A1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "313. 1808 februari-1809 juni, 1808-1809"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A8D220F8F8B7433BBD09C0F7C785C3A1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1808 februari-1809 juni, 1808-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/48783BD75DFA481489B50E5A9BD9008C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "314. 1809 juli-1810 augustus, 1809-1810"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/48783BD75DFA481489B50E5A9BD9008C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1809 juli-1810 augustus, 1809-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/804B933CEA304C4EA45714292CD4EDD6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "315. 1810 september-1811 oktober, 1810-1811"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/804B933CEA304C4EA45714292CD4EDD6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1810 september-1811 oktober, 1810-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

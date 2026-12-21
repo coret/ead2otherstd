@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211809.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende geschillen tussen Rotterdam en Haarlem mede optredend voor de schippersgilden in beide steden over de ladingsrechten van de schippers, 1628-1706"
+    ]
+  },
+  "navDate": "1628-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211805.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Binnenlandse beurtvaart (per plaats)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5A0213D72D2C4DD0814F66659E89B816",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2463. Processtukken 1628-1636 met retroacta vanaf 1560 in afschrift, 1560-1636"
+        ]
+      },
+      "navDate": "1560-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5A0213D72D2C4DD0814F66659E89B816",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Processtukken 1628-1636 met retroacta vanaf 1560 in afschrift, 1560-1636"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E1AC7843E5BF47CD88F95D4E7F803818",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2465. Diverse stukken betreffende de rechten der Haarlemse schippers tot 1706, afschriften, midden 18de eeuw, 1706"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E1AC7843E5BF47CD88F95D4E7F803818",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Diverse stukken betreffende de rechten der Haarlemse schippers tot 1706, afschriften, midden 18de eeuw, 1706"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

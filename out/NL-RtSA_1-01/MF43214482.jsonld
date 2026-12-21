@@ -1,0 +1,110 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214482.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken van algemene aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214454.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Fabricage (openbare werken)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/426F2548A88F42ADBB40045649383A1A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4587. Resolutiën van fabriekmeesters, sinds c. 1720 voornamelijk betreffende de aanstelling van personeel en de onderlinge werkverdeling tussen fabriekmeesters, met bijlagen, 1698-1794"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/426F2548A88F42ADBB40045649383A1A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resolutiën van fabriekmeesters, sinds c. 1720 voornamelijk betreffende de aanstelling van personeel en de onderlinge werkverdeling tussen fabriekmeesters, met bijlagen, 1698-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214483.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "'Notulen van de Fabricage'. Notulen van fabriekmeesters, 1758-1855"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214541.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "'Recueil van bijlagen bij de notulen'. Stukken welke in de vergaderingen van fabriekmeesters hebben gediend, 1688-1845"
+        ]
+      },
+      "navDate": "1688-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214566.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "'Memoriën, requesten etc'. Stukken van allerlei aard, 1571-1793"
+        ]
+      },
+      "navDate": "1571-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214597.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rapporten van de stadsarchitect en stadsbazen aan de Commissie van Beheer over de uitvoering van stadswerken, en requesten door derden om te mogen bouwen, 1839-1855"
+        ]
+      },
+      "navDate": "1839-01-01T00:00:00Z"
+    }
+  ]
+}

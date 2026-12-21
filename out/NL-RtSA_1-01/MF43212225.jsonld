@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212225.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De Hoogduitse Joodse gemeente"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212174.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kerkelijke zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E21AB69C5D2B46D98471EECFC5A8C2DC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2759. Request van de Joodse gemeente om vernieuwing van haar synagoge volgens een aangehecht plan op een terrein aan de Glashaven, 1723"
+        ]
+      },
+      "navDate": "1723-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E21AB69C5D2B46D98471EECFC5A8C2DC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van de Joodse gemeente om vernieuwing van haar synagoge volgens een aangehecht plan op een terrein aan de Glashaven, 1723"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/88850061EC45451CAFAC6E0F976F844B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2760. Stukken betreffende de vervulling van de plaats van rabbijn van de Joodse gemeente, 1754"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/88850061EC45451CAFAC6E0F976F844B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de vervulling van de plaats van rabbijn van de Joodse gemeente, 1754"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/176A0112BA4740DC987B8DE34CF96646",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2760a. Overeenkomst tussen Pieter van der Wallen, namens de stad Rotterdam, en twee vertegenwoordigers van de Hoogduitse Joodse gemeente betreffende benodigde gelden voor de Joods begraafplaats, 1761"
+        ]
+      },
+      "navDate": "1761-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/176A0112BA4740DC987B8DE34CF96646",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Overeenkomst tussen Pieter van der Wallen, namens de stad Rotterdam, en twee vertegenwoordigers van de Hoogduitse Joodse gemeente betreffende benodigde gelden voor de Joods begraafplaats, 1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9A557105917D4673B66604869265828A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2761. Requesten van de Joodse gemeente om voorziening in: <br/>a. de door stormen gevelde omheining van haar begraafplaats, <br/>b. het handhaven van de kerkelijke wet met betrekking tot het gebruik van een eigen vleeshal, 1790 en 1802"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9A557105917D4673B66604869265828A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten van de Joodse gemeente om voorziening in: <br/>a. de door stormen gevelde omheining van haar begraafplaats, <br/>b. het handhaven van de kerkelijke wet met betrekking tot het gebruik van een eigen vleeshal, 1790 en 1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

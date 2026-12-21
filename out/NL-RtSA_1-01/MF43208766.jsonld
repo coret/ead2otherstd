@@ -1,0 +1,224 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208766.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers met tafels op de resoluties van de vroedschap over de periode 1495-1795, vervaardigd in de 2de helft van de 18de eeuw en het begin van de 19de eeuw"
+    ]
+  },
+  "navDate": "1495-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208608.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vroedschap, 1495-1795"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D37472B7C7F941E89751965BBE413419",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "166. 1495 1655 A t/m M, 1495-1655"
+        ]
+      },
+      "navDate": "1495-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D37472B7C7F941E89751965BBE413419",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1495 1655 A t/m M, 1495-1655"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F0F48AFA975548C8B79720A36D4DE320",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "167. 1495-1655 N t/m Z, 1495-1655"
+        ]
+      },
+      "navDate": "1495-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F0F48AFA975548C8B79720A36D4DE320",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1495-1655 N t/m Z, 1495-1655"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BBF2343EF4014A04A1D6189DFEA76146",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "168. 1655 december 1729 november A t/m Z, 1655-1729"
+        ]
+      },
+      "navDate": "1655-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BBF2343EF4014A04A1D6189DFEA76146",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1655 december 1729 november A t/m Z, 1655-1729"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/507E299ED0B64670B3BB8685EC9D3004",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "169. 1729 november 21 1747 A t/m Z, 1729-1747"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/507E299ED0B64670B3BB8685EC9D3004",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1729 november 21 1747 A t/m Z, 1729-1747"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/65B96F720E914A4695540A9E6C539450",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "170. 1748 1757 juni A t/m Z, 1748-1757"
+        ]
+      },
+      "navDate": "1748-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/65B96F720E914A4695540A9E6C539450",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1748 1757 juni A t/m Z, 1748-1757"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/98DD08047EB1416AAE3842C5CC5FD903",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "171. 1757 juli 1764 A t/m Z, 1757-1764"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/98DD08047EB1416AAE3842C5CC5FD903",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1757 juli 1764 A t/m Z, 1757-1764"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AB2E8D046C034BB6A231BB493D04ACE7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "172. 1765 1795 A t/m N, 1765-1795"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AB2E8D046C034BB6A231BB493D04ACE7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1765 1795 A t/m N, 1765-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9DE12C20FAB04148A9DEBC0A6BED459D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "173. 1765 1795 O t/m Z, 1765-1795"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9DE12C20FAB04148A9DEBC0A6BED459D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1765 1795 O t/m Z, 1765-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211287.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Moordrecht"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210701.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Heerlijke goederen en rechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5043EF8CBD334DA19D78D8056ABC9029",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2016. Inventarissen van het loket 11 Moordrecht, begin en midden 18de eeuw, in eigentijdse omslag"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5043EF8CBD334DA19D78D8056ABC9029",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van het loket 11 Moordrecht, begin en midden 18de eeuw, in eigentijdse omslag"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/88A7EE9C5886437A8A73C59B2F9869D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2017. Bestuursreglement voor het ambacht Moordrecht, 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/88A7EE9C5886437A8A73C59B2F9869D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bestuursreglement voor het ambacht Moordrecht, 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC0F97A7520B4D1CA50E200636055318",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2018. Requesten ingekomen bij burgemeesieren met bijlagen, 1736-1786"
+        ]
+      },
+      "navDate": "1736-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC0F97A7520B4D1CA50E200636055318",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten ingekomen bij burgemeesieren met bijlagen, 1736-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/04117765B4B142B8A362CA8D2A34AABC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2019. Correspondentie van het stadsbestuur met betrekking tot de vacatures van predikant en kroosheemraad in de ambachtsheerlijkheid Moordrecht, 1817-1850"
+        ]
+      },
+      "navDate": "1817-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/04117765B4B142B8A362CA8D2A34AABC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Correspondentie van het stadsbestuur met betrekking tot de vacatures van predikant en kroosheemraad in de ambachtsheerlijkheid Moordrecht, 1817-1850"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3C24F3C4EDCC4DE39429C06B231AB9BF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2020. Stukken betreffende de vervulling van de predikantsplaats te Moordrecht, 1646"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3C24F3C4EDCC4DE39429C06B231AB9BF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de vervulling van de predikantsplaats te Moordrecht, 1646"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0F21BBD363C3455EB5321EA4B2207CAA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2021. Ordonnantie op de brandweer te Moordrecht, 1731"
+        ]
+      },
+      "navDate": "1731-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0F21BBD363C3455EB5321EA4B2207CAA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnantie op de brandweer te Moordrecht, 1731"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F290151216941639EC45EF2EF4F08D9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2022. Stukken betreffende conflicten rond de organisatie van de brandweer te Moordrecht, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F290151216941639EC45EF2EF4F08D9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende conflicten rond de organisatie van de brandweer te Moordrecht, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9AEE03F57E1345E88ADB6A5968C6E302",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2023. Stukken betreffende een geschil tussen de schout van Moordrecht en de familie van de overleden schout Christiaan Kelk met betrekking tot het gerechtelijk transport van onroerende goederen, deels afschriften, 1739-1749"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9AEE03F57E1345E88ADB6A5968C6E302",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen de schout van Moordrecht en de familie van de overleden schout Christiaan Kelk met betrekking tot het gerechtelijk transport van onroerende goederen, deels afschriften, 1739-1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/83E1BE26B72E4FE4B951F579080032C2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2024. Stukken betreffende de patriotten in het dorpsbestuur van Moordrecht, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/83E1BE26B72E4FE4B951F579080032C2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de patriotten in het dorpsbestuur van Moordrecht, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6424CBB926C5453CA7F6029F3654EEC7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2025. Memorie over aangelegenheden in Moordrecht rakende het hoogheemraadschap van Schieland, 1790"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6424CBB926C5453CA7F6029F3654EEC7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie over aangelegenheden in Moordrecht rakende het hoogheemraadschap van Schieland, 1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211292.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van het dorpsbestuur en andere instellingen te Moordrecht, 1682-1793"
+        ]
+      },
+      "navDate": "1682-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ABF9318E09FB480EAF5085A669C1146E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2029. Rekeningen van ambachtsbewaarders, 1749-1770"
+        ]
+      },
+      "navDate": "1749-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ABF9318E09FB480EAF5085A669C1146E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van ambachtsbewaarders, 1749-1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4792BDF047F6466EA2EB7DBB6093906B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2030. Rekeningen van ambachtsbewaarders van lastgelden en belegde afkooppenningen, 1720-1769"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4792BDF047F6466EA2EB7DBB6093906B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van ambachtsbewaarders van lastgelden en belegde afkooppenningen, 1720-1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F8934A4815F84EC2A8DE81FDB280C063",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2031. Kohieren van de vergunningen tot venen en slagturven met berekening van het lastgeld, 1771-1772"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F8934A4815F84EC2A8DE81FDB280C063",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kohieren van de vergunningen tot venen en slagturven met berekening van het lastgeld, 1771-1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0729DFEF8FC6440AB34C02A615953AE1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2032. Stukken betreffende de problemen rond het ontbreken van een batig slot van de lastrekening van Moordrecht, 1773"
+        ]
+      },
+      "navDate": "1773-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0729DFEF8FC6440AB34C02A615953AE1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de problemen rond het ontbreken van een batig slot van de lastrekening van Moordrecht, 1773"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

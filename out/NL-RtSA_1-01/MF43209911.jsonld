@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209911.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende het verlenen van ouderlijke toestemming tot een huwelijk te Rotterdam, 1788"
+    ]
+  },
+  "navDate": "1788-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209876.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Huwelijksadministratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E5C9AB8B26AD412AAA89BED79A0D86AA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1088. Voor Johann Herman Landmeier, afkomstig uit Westerkappeln (Lingen) en Anna Elisabeth Kroese (Kruse), 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E5C9AB8B26AD412AAA89BED79A0D86AA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Voor Johann Herman Landmeier, afkomstig uit Westerkappeln (Lingen) en Anna Elisabeth Kroese (Kruse), 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/99C942496F824A21B14DFAC83CCC96ED",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1089. Voor Lambertus Laurentius Mechelen, priester, afkomstig uit de jurisdictie van Keulen, en Maria Sybilla Claessen uit Hünshoven (Gulik), 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/99C942496F824A21B14DFAC83CCC96ED",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Voor Lambertus Laurentius Mechelen, priester, afkomstig uit de jurisdictie van Keulen, en Maria Sybilla Claessen uit Hünshoven (Gulik), 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211238.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Molens"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211221.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Waterstaat en veenderij"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1A3EE1590A914637AC0164A156BA1A7B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1986. Request aan de regering van Rotterdam tot goedkeuring van werken tot verbetering van de uitmaling, laat 17de eeuw, klad"
+        ]
+      },
+      "navDate": "1680-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1A3EE1590A914637AC0164A156BA1A7B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request aan de regering van Rotterdam tot goedkeuring van werken tot verbetering van de uitmaling, laat 17de eeuw, klad"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2508C43BB70F4895AD9D5DC061E6A5DE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1987. Akte, houdende consent van hoogheemraden van Schieland aan Johan Steenlak op diens verzoek water uit de sloot van de blekerij te mogen halen, 1699"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2508C43BB70F4895AD9D5DC061E6A5DE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende consent van hoogheemraden van Schieland aan Johan Steenlak op diens verzoek water uit de sloot van de blekerij te mogen halen, 1699"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AEF07E7CA1524EFBA6E138EA4943F1FC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1988. Stukken betreffende de plaatsing van een watervat aan de Voorpoldermolen, 1764-1771"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AEF07E7CA1524EFBA6E138EA4943F1FC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de plaatsing van een watervat aan de Voorpoldermolen, 1764-1771"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

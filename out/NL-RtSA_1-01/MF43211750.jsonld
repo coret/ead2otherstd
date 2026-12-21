@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211750.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken met betrekking tot processen over de vaart door Waddinxveen bij Huybregtsverlaat, waarbij de stad Rotterdam zich in 1691 voegde aan de zijde van de ambachtsheer Jozua van Belle contra enige inwoners van Waddinxveen en Gouda, 1551-1697"
+    ]
+  },
+  "navDate": "1551-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211744.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart van de Rotte over de Donderdam door Waddinxveen naar de Gouwe"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/345D6ADDBE984D458F83D57DD32B4720",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2394. Stukken met betrekking tot processen over de vaart door Waddinxveen bij Huybregtsverlaat, waarbij de stad Rotterdam zich in 1691 voegde aan de zijde van de ambachtsheer Jozua van Belle contra enige inwoners van Waddinxveen en Gouda, 1665-1697, retroacta in afschrift vanaf 1551, 1551-1697"
+        ]
+      },
+      "navDate": "1551-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/345D6ADDBE984D458F83D57DD32B4720",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken met betrekking tot processen over de vaart door Waddinxveen bij Huybregtsverlaat, waarbij de stad Rotterdam zich in 1691 voegde aan de zijde van de ambachtsheer Jozua van Belle contra enige inwoners van Waddinxveen en Gouda, 1665-1697, retroacta in afschrift vanaf 1551, 1551-1697"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

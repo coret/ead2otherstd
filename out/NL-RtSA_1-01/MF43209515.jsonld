@@ -1,0 +1,190 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209515.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verkiezing, aanstelling en ontslag van bestuurders"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209466.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bestuursvorm en bestuurders"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2F2D201B90D241DD81D37A9EB31C5F12",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "787. Missiven van de stadhouders c.q. voor hen handelende gezagsdragers geadresseerd aan de hoofdofficieren inzake de magistraatsbestelling, 1557-1749"
+        ]
+      },
+      "navDate": "1557-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2F2D201B90D241DD81D37A9EB31C5F12",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven van de stadhouders c.q. voor hen handelende gezagsdragers geadresseerd aan de hoofdofficieren inzake de magistraatsbestelling, 1557-1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F92670F5408147BD81C4A7C75147D4F7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "788. Register van de missiven van de stadhouders inzake de magistraatsbestelling, 1750-1794"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F92670F5408147BD81C4A7C75147D4F7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van de missiven van de stadhouders inzake de magistraatsbestelling, 1750-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1E213911D94E4DDD8B9F782C0F5030B9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "795. Opstelling van dubbeltallen voor de verkiezing van wethouders, baljuw en schepenen, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1E213911D94E4DDD8B9F782C0F5030B9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Opstelling van dubbeltallen voor de verkiezing van wethouders, baljuw en schepenen, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209516.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers houdende aantekening van de bekleders van overheidsfuncties, alsmede van de door de stadsregering vergeven 'Smalle' ambten, 1555-1794"
+        ]
+      },
+      "navDate": "1555-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A3B025275DA148B7A5F98C970607AC10",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "804. Critische aantekeningen en aanvullingen bij de lijsten onder de nrs. 798-803, ca, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A3B025275DA148B7A5F98C970607AC10",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Critische aantekeningen en aanvullingen bij de lijsten onder de nrs. 798-803, ca, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/58328C35AB654325AF47095CC3C1CB7E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "805. Lijst van schepenen van 1717-1759, vervaardigd door secretaris van Belle met afzonderlijke lijst van schepenen die reeds één of meermalen op de nominatie voor vroedschap hebben gestaan, 1759"
+        ]
+      },
+      "navDate": "1759-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/58328C35AB654325AF47095CC3C1CB7E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van schepenen van 1717-1759, vervaardigd door secretaris van Belle met afzonderlijke lijst van schepenen die reeds één of meermalen op de nominatie voor vroedschap hebben gestaan, 1759"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FF16DCF73CB94B698D6383D8C8926557",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "806. Aantekeningen van secretaris van Belle over de werkwijze van de vroedschap getiteld 'Methode in 't houde van de vroedschap', ca. 1740 en met betrekking tot het ontslag van vroedschappen in de periode 1601-1755, midden 18de eeuw, 1601-1755"
+        ]
+      },
+      "navDate": "1601-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FF16DCF73CB94B698D6383D8C8926557",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen van secretaris van Belle over de werkwijze van de vroedschap getiteld 'Methode in 't houde van de vroedschap', ca. 1740 en met betrekking tot het ontslag van vroedschappen in de periode 1601-1755, midden 18de eeuw, 1601-1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

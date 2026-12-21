@@ -1,0 +1,112 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214841.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Projecten, alfabetisch op onderwerp"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214827.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Uitvoering van werken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B8D5C82045534BDEA240FFD723C108F3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4905a. Bestek voor de bouw van een kas in de Botanische tuin, 1827"
+        ]
+      },
+      "navDate": "1827-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B8D5C82045534BDEA240FFD723C108F3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bestek voor de bouw van een kas in de Botanische tuin, 1827"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214872.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken inzake de bouw van de Delftse Poort, 1764-1772"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/337B2A1149834BE5967D063E353927FD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4942. Advies aan burgemeesteren betreffende ontruiming en herstel van de stadsmanége, 1791"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/337B2A1149834BE5967D063E353927FD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Advies aan burgemeesteren betreffende ontruiming en herstel van de stadsmanége, 1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214887.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende verbouwingen aan het Raadhuis, 1780-1832"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z"
+    }
+  ]
+}

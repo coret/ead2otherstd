@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209508.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bepalingen inzake bestuur en rechtspraak in het algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209466.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bestuursvorm en bestuurders"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/36DB88C76DF84736956CCD8B5FC45100",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "782. Inventarissen van het loket 2 'ordre en forme van regeringe', 1700-1760"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/36DB88C76DF84736956CCD8B5FC45100",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van het loket 2 'ordre en forme van regeringe', 1700-1760"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7492F19DE7284289ADC37124B60A5F38",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "783. Resoluties van de vroedschap in interne bestuurszaken genaamd 'Poincten van ordre', die jaarlijks, al dan niet aangevuld, door dit lichaam bevestigd werden, van 1614-1750; deels afschriften, ca. 1740, deels gedrukt, 1713 en ca. 1750, 1614 - ca. 1750"
+        ]
+      },
+      "navDate": "1614-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7492F19DE7284289ADC37124B60A5F38",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resoluties van de vroedschap in interne bestuurszaken genaamd 'Poincten van ordre', die jaarlijks, al dan niet aangevuld, door dit lichaam bevestigd werden, van 1614-1750; deels afschriften, ca. 1740, deels gedrukt, 1713 en ca. 1750, 1614 - ca. 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/00DFAA6C813E42F2AD85CCE25E17EF3C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "785. Memorie ingediend door 'het Zeegerecht' over noodzakelijk geachte wijzigingen in de verordening, 1767"
+        ]
+      },
+      "navDate": "1767-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/00DFAA6C813E42F2AD85CCE25E17EF3C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie ingediend door 'het Zeegerecht' over noodzakelijk geachte wijzigingen in de verordening, 1767"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A58AF360AB2D46959F8ECD6146A85B4F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "786. Aantekeningen over steeds weerkerende werkzaamheden van de burgemeesters, 'De directie van de burgemeesterskamer', 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A58AF360AB2D46959F8ECD6146A85B4F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen over steeds weerkerende werkzaamheden van de burgemeesters, 'De directie van de burgemeesterskamer', 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

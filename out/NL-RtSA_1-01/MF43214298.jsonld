@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214298.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Jaarstaten van ontvangst en verantwoording van de 40ste penning op de verkoop van onroerend goed, schepen, obligaties etc, 1772-1806"
+    ]
+  },
+  "navDate": "1772-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214297.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De 40ste en 80ste penning op de verkoop van roerend en onroerend goed"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F475CA86C754F27A4A6B96F046AD793",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4456. 1772, 1772"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F475CA86C754F27A4A6B96F046AD793",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1772, 1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F1D5C45F783A498986E04F307FB84D6F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4468. 1804, 1804"
+        ]
+      },
+      "navDate": "1804-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F1D5C45F783A498986E04F307FB84D6F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1804, 1804"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/84AF9811338E47068F2DE6E6FB26464E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4469. 1805, 1805"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/84AF9811338E47068F2DE6E6FB26464E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1805, 1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E4E847B09E8A4F0B906DC5B4FA607CFC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4470. 1806 jan.-juni, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E4E847B09E8A4F0B906DC5B4FA607CFC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806 jan.-juni, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

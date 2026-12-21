@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210274.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(10-15c) Akten betreffende verkoop en transport van gronden langs de vaart naar Overschie, 1466-1522"
+    ]
+  },
+  "navDate": "1466-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210269.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendomsbewijzen en rechtstitels"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/05E98AFDC5E944599685241BF4B0DBE9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1301. Akte van verkoop door het St. Elisabethsconvent te 's-Gravenhage van een stuk kade langs de vaart te Overschie met bijbehorende grond, 1516"
+        ]
+      },
+      "navDate": "1516-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/05E98AFDC5E944599685241BF4B0DBE9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door het St. Elisabethsconvent te 's-Gravenhage van een stuk kade langs de vaart te Overschie met bijbehorende grond, 1516"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F30FC65960E6477BB4B527B3B0675FF3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1302. Akte van verkoop door dezelfde van een perceel riet van de nieuwe vaart tot aan de oude, 1519"
+        ]
+      },
+      "navDate": "1519-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F30FC65960E6477BB4B527B3B0675FF3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door dezelfde van een perceel riet van de nieuwe vaart tot aan de oude, 1519"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3E914CF497E745DEBFE79A9774F6E95E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1303. Akte van verkoop door Hieronymus van Dorpe, raadsheer in de Groote Raad van Mechelen, nomine uxoris van een rietveld als voren, onder behoud van de kade, 1519"
+        ]
+      },
+      "navDate": "1519-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3E914CF497E745DEBFE79A9774F6E95E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door Hieronymus van Dorpe, raadsheer in de Groote Raad van Mechelen, nomine uxoris van een rietveld als voren, onder behoud van de kade, 1519"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4733510C0B2947C48C5FC25FCA5B8F7B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1304. Akte van verkoop door Vranck Pietersz., heemraad van Delfland, van een perceel als voren, 1519"
+        ]
+      },
+      "navDate": "1519-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4733510C0B2947C48C5FC25FCA5B8F7B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door Vranck Pietersz., heemraad van Delfland, van een perceel als voren, 1519"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9F28E454473242D69E20560B1D088844",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1306. Akte van verkoop door Willem Symonsz., poorter van Schiedam, uit naam van zijn zoon Cornelis Willemsz. priester, van een perceel als voren, 1522"
+        ]
+      },
+      "navDate": "1522-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9F28E454473242D69E20560B1D088844",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door Willem Symonsz., poorter van Schiedam, uit naam van zijn zoon Cornelis Willemsz. priester, van een perceel als voren, 1522"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

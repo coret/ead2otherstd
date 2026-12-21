@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209798.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende het referendum over de Grondwet gehouden, 1798"
+    ]
+  },
+  "navDate": "1798-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209778.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Nationaal burgerrecht en verkiezingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73924B6923A244E2A8AFFD472F78E9EC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "994. Indeling der stad in Grondvergaderingen, instructies, naamlijsten van opgeroepen kiezers, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73924B6923A244E2A8AFFD472F78E9EC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Indeling der stad in Grondvergaderingen, instructies, naamlijsten van opgeroepen kiezers, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2427955F1AF84603A30E559925A7C2DE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "995. Processen-verbaal en presentielijsten, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2427955F1AF84603A30E559925A7C2DE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Processen-verbaal en presentielijsten, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B78BB608DC7B4561B1E402278D69388B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "996. Lijst van papieren zich onder de twee vorige nummers bevindende, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B78BB608DC7B4561B1E402278D69388B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van papieren zich onder de twee vorige nummers bevindende, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

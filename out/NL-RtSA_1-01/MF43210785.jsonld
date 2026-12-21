@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210785.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de heerlijke rechten te Benthuizen, 1714-1852"
+    ]
+  },
+  "navDate": "1714-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210773.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële administratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C8AC6C2EA4C0481D8ECC2B6B8160BD32",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1642. 1714-1833, 1714-1833"
+        ]
+      },
+      "navDate": "1714-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C8AC6C2EA4C0481D8ECC2B6B8160BD32",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1714-1833, 1714-1833"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8C3744E2E9294752A4FBE8F985F97DFD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1643. 1840, 1844-1846, 1852, 1840-1852"
+        ]
+      },
+      "navDate": "1840-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8C3744E2E9294752A4FBE8F985F97DFD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1840, 1844-1846, 1852, 1840-1852"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

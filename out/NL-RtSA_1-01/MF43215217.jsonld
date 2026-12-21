@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215217.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers met afschriften van de resoluties en daartoe behorende bijlagen van de gedeputeerden van Rotterdam en Gouda voor de Goudse Straatweg tussen beide steden, 1678-1852"
+    ]
+  },
+  "navDate": "1678-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215216.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inventaris"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/627BABCEBA6C47118D2E77F973A26069",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5182. 1678-1769, 1678-1769"
+        ]
+      },
+      "navDate": "1678-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/627BABCEBA6C47118D2E77F973A26069",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1678-1769, 1678-1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7F04214708DA4B23815C6BF761B55C72",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5183. 1770-1810, 1770-1810"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7F04214708DA4B23815C6BF761B55C72",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1770-1810, 1770-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

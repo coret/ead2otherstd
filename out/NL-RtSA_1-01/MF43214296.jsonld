@@ -1,0 +1,78 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214296.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Inning en verantwoording van gemene landsbelastingen en stedelijke belastingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214105.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële administratie der secretarissen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214297.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De 40ste en 80ste penning op de verkoop van roerend en onroerend goed"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214326.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Impost op het trouwen en begraven"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214357.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Collaterale successie"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

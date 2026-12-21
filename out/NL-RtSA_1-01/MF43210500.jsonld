@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210500.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van uitgifte in erfpacht door de stad van percelen op het Westerse Hoofd, 1515-1561"
+    ]
+  },
+  "navDate": "1515-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210471.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van verkoop en uitgifte in erfpacht door de stad"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/447C76E1F9ED4667A7C4BD880170D470",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1478. Aan Huych Aertsz., Aelbrecht Pietersz. en Ysbrand Reyersz., 1515, 1515"
+        ]
+      },
+      "navDate": "1515-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/447C76E1F9ED4667A7C4BD880170D470",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aan Huych Aertsz., Aelbrecht Pietersz. en Ysbrand Reyersz., 1515, 1515"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/244F2D25FC21402099A0DF31040FEF12",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1480. Aan Jacob Pietersz. timmerman, 1561, 1561"
+        ]
+      },
+      "navDate": "1561-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/244F2D25FC21402099A0DF31040FEF12",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aan Jacob Pietersz. timmerman, 1561, 1561"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

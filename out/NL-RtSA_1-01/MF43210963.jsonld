@@ -1,0 +1,124 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210963.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bestuur"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210942.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Katendrecht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BF630F58CC2B41ABB4EF126A1A47FD3C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1782. Akte van aanstelling voor Dirk Hoffmans als dijkgraaf van Katendrecht, concept"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BF630F58CC2B41ABB4EF126A1A47FD3C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanstelling voor Dirk Hoffmans als dijkgraaf van Katendrecht, concept"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A2C72B4E951F480BB2144BC54B5FFEF9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1783. Stukken betreffende een geschil tussen Burgemeesteren van Rotterdam en de ruwaard van Putten over de ijk voor de inwoners van het ambacht Katendrecht, 1730"
+        ]
+      },
+      "navDate": "1730-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A2C72B4E951F480BB2144BC54B5FFEF9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen Burgemeesteren van Rotterdam en de ruwaard van Putten over de ijk voor de inwoners van het ambacht Katendrecht, 1730"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/424855B5E65D47DF94A3D62D0C5643B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1784. Stukken betreffende een geschil als voren over de betaling van een jaarlijkse recognitie door het ambacht Katendrecht ten behoeve van de justitie van Putten, 1757-1758"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/424855B5E65D47DF94A3D62D0C5643B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil als voren over de betaling van een jaarlijkse recognitie door het ambacht Katendrecht ten behoeve van de justitie van Putten, 1757-1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210964.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de rentmeesters van de heerlijkheid Katendrecht, 1720-1861"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z"
+    }
+  ]
+}

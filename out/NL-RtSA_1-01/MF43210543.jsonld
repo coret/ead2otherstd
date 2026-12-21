@@ -1,0 +1,410 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210543.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Feijenoord"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210542.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bijzondere eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DEC6DFF882A641CBA4D38F053ED76714",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1509. Inventarissen van het loket nr. 7 Feyenoord', 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DEC6DFF882A641CBA4D38F053ED76714",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van het loket nr. 7 Feyenoord', 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6944E6322D7E46ECAB3FB37A0EBD70EB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1510. Akte van transport voor het gerecht van West-IJsselmonde van 2/3 deel in de eigendom van Feijenoord, door het dijkcollege van Oud- en Nieuw-Reyerwaard aan Johan van Duvenvoorde, heer van Warmond, admiraal van Holland etc., 1591, met kwitantie, 1591/92 en gewaarmerkt afschrift van het koopcontract (1590), 1591"
+        ]
+      },
+      "navDate": "1590-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6944E6322D7E46ECAB3FB37A0EBD70EB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport voor het gerecht van West-IJsselmonde van 2/3 deel in de eigendom van Feijenoord, door het dijkcollege van Oud- en Nieuw-Reyerwaard aan Johan van Duvenvoorde, heer van Warmond, admiraal van Holland etc., 1591, met kwitantie, 1591/92 en gewaarmerkt afschrift van het koopcontract (1590), 1591"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/747B65BF50D8471AB5DCECF9649EFAE2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1511. Missive van het dijkcollege van Oud- en Nieuw-Reyerwaard en (Oost) IJsselmonde aan burgemeesteren met de vraag, waar Rotterdam's eigendom op Feijenoord op berust, daar hen alleen Johan van Warmond als koper bekend is, 1606"
+        ]
+      },
+      "navDate": "1606-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/747B65BF50D8471AB5DCECF9649EFAE2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van het dijkcollege van Oud- en Nieuw-Reyerwaard en (Oost) IJsselmonde aan burgemeesteren met de vraag, waar Rotterdam's eigendom op Feijenoord op berust, daar hen alleen Johan van Warmond als koper bekend is, 1606"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8D5CE52440DE4518A8AB8E8176C630BD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1512. Extract uit het protocol van het Westambacht van IJsselmonde betreffende het transport van 2/3 deel in Feijenoord in 1591, gewaarmerkt, 1647; en gewaarmerkt afschrift van een verkoop van Feijenoord in 1442 aan Thomas Dobbe, 1653"
+        ]
+      },
+      "navDate": "1442-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8D5CE52440DE4518A8AB8E8176C630BD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extract uit het protocol van het Westambacht van IJsselmonde betreffende het transport van 2/3 deel in Feijenoord in 1591, gewaarmerkt, 1647; en gewaarmerkt afschrift van een verkoop van Feijenoord in 1442 aan Thomas Dobbe, 1653"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/36E656AF7F0D46659C388B456167C6DE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1513. Akte van transport voor het gerecht van West-IJsselmonde van het 1/3 gedeelte in de eigendom van Feijenoord, door dijkgraaf en hoge heemraden alsmede het gerecht van Oost- IJsselmonde onder machtiging van de ingelanden aan de stad Rotterdam, 1658-1661"
+        ]
+      },
+      "navDate": "1658-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/36E656AF7F0D46659C388B456167C6DE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport voor het gerecht van West-IJsselmonde van het 1/3 gedeelte in de eigendom van Feijenoord, door dijkgraaf en hoge heemraden alsmede het gerecht van Oost- IJsselmonde onder machtiging van de ingelanden aan de stad Rotterdam, 1658-1661"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/127CB918385F4BE8BAC168F91026EED2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1514. Stukken betreffende de overdracht van de jurisdictie van Feijenoord door Ernest de Bevere als ambachtsheer van West-IJsselmonde aan de stad Rotterdam, met het oog op de bouw van een pesthuis door Rotterdam, 1411-1714"
+        ]
+      },
+      "navDate": "1411-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/127CB918385F4BE8BAC168F91026EED2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de overdracht van de jurisdictie van Feijenoord door Ernest de Bevere als ambachtsheer van West-IJsselmonde aan de stad Rotterdam, met het oog op de bouw van een pesthuis door Rotterdam, 1411-1714"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5C10BDB1A4A54E49B6982AB7ED3B74B4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1516. Akten van verhuur van geheel Feijenoord, beweiding, visserij, vogelrij etc. door de eigenaars van de respectieve 2/3 en 1/3 delen, 1589-1606"
+        ]
+      },
+      "navDate": "1589-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5C10BDB1A4A54E49B6982AB7ED3B74B4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van geheel Feijenoord, beweiding, visserij, vogelrij etc. door de eigenaars van de respectieve 2/3 en 1/3 delen, 1589-1606"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E571C44C108A4F6DB09084024B6159C5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1517. Akten van verhuur van het weiderecht op Feijenoord, 1632-1692"
+        ]
+      },
+      "navDate": "1632-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E571C44C108A4F6DB09084024B6159C5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van het weiderecht op Feijenoord, 1632-1692"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3188403345D640ADA6A91DB388BF3094",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1518. Stukken betreffende een proces voor het Hof van Holland tussen de eigenaar van de vroonvisserij op de Nieuwe Maas van Ridderkerk tot Rotterdam en de stad Rotterdam over de door de stad verhuurde zalmsteken op Feijenoord, 1609-1629"
+        ]
+      },
+      "navDate": "1609-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3188403345D640ADA6A91DB388BF3094",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces voor het Hof van Holland tussen de eigenaar van de vroonvisserij op de Nieuwe Maas van Ridderkerk tot Rotterdam en de stad Rotterdam over de door de stad verhuurde zalmsteken op Feijenoord, 1609-1629"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5E6E5CFF1B29465F9E0C191C4149000D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1519. Akten van verhuur door de eigenaren der vroonvisserij van hun visrecht op Feijenoord aan de stad Rotterdam, 1628-1638"
+        ]
+      },
+      "navDate": "1628-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5E6E5CFF1B29465F9E0C191C4149000D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur door de eigenaren der vroonvisserij van hun visrecht op Feijenoord aan de stad Rotterdam, 1628-1638"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/538780CE277C418A9C4ED76E04A5783C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1520. Akten van verhuur van de zalmvisserij op Feijenoord door de respectieve 2/3 en 1/3 eigenaren aan Papendrechtse vissers, 1643-1662"
+        ]
+      },
+      "navDate": "1643-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/538780CE277C418A9C4ED76E04A5783C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van de zalmvisserij op Feijenoord door de respectieve 2/3 en 1/3 eigenaren aan Papendrechtse vissers, 1643-1662"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210544.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het proces voor het Hof van Justitie tussen de Raad vervolgens de burgemeester van Rotterdam contra leden van de familie Bichon van IJsselmonde c.s. inzake de tienden van landbouwgewassen op Feijenoord, 1806-1811"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C4D5205F764E41269052994DF7424968",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1524. Verbaal van de inspectie oculair van Feijenoord door gedelegeerden van Gouda en Dordrecht, op verzoek van de stad Rotterdam, met het oog op haar plannen om aldaar een duikeldam aan te leggen, 1593"
+        ]
+      },
+      "navDate": "1593-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C4D5205F764E41269052994DF7424968",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verbaal van de inspectie oculair van Feijenoord door gedelegeerden van Gouda en Dordrecht, op verzoek van de stad Rotterdam, met het oog op haar plannen om aldaar een duikeldam aan te leggen, 1593"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4701CE6F0980446B9DB609120AA747B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1525. Akte van aanbesteding van een rijsdam aan de zuidzijde van Feijenoord door burgemeesters van Rotterdam en dijkcollege van IJsselmonde, 1626"
+        ]
+      },
+      "navDate": "1626-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4701CE6F0980446B9DB609120AA747B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanbesteding van een rijsdam aan de zuidzijde van Feijenoord door burgemeesters van Rotterdam en dijkcollege van IJsselmonde, 1626"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FA3E603117C547FB87AC25562334DE69",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1526. Onderhoudscontract van de dammen op Feijenoord, 1642"
+        ]
+      },
+      "navDate": "1642-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FA3E603117C547FB87AC25562334DE69",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Onderhoudscontract van de dammen op Feijenoord, 1642"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AB9354F0584846C2AB3CC0E73761519C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1527. Stukken betreffende een geschil voor de Hoge Raad tussen de eigenaars van Feijenoord en die van de grondheerlijkheid Charlois over een dam bij Feijenoord gelegd, 1647"
+        ]
+      },
+      "navDate": "1647-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AB9354F0584846C2AB3CC0E73761519C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil voor de Hoge Raad tussen de eigenaars van Feijenoord en die van de grondheerlijkheid Charlois over een dam bij Feijenoord gelegd, 1647"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2A39D6928BE148A4A6278E270E41E437",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1528. Diverse stukken met betrekking tot Feijenoord, 1779-1810"
+        ]
+      },
+      "navDate": "1779-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2A39D6928BE148A4A6278E270E41E437",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Diverse stukken met betrekking tot Feijenoord, 1779-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

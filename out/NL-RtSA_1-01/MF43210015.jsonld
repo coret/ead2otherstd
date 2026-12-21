@@ -1,0 +1,602 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210015.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De patriottentijd"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209997.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Handhaving openbare orde en veiligheid bij onlusten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210016.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de Staten van Holland en andere stukken betreffende de politieke geschillen en volksonlusten 1784-1787, genummerde stukken (l t/m 6la) alsmede niet genummerde stukken, 1784-1787"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E186F097DC7149809DCACDFA0184F971",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1159. Stukken over dezelfde aangelegenheid ingekomen bij de Weth of gewisseld tussen Rotterdamse regeringscolleges, 1783-1786"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E186F097DC7149809DCACDFA0184F971",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken over dezelfde aangelegenheid ingekomen bij de Weth of gewisseld tussen Rotterdamse regeringscolleges, 1783-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0B9170277BE046519000D2E43373FE64",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1160. Memorie van de extra-kosten voortvloeiend uit de onlusten van 1783 en 1784, 1784"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0B9170277BE046519000D2E43373FE64",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van de extra-kosten voortvloeiend uit de onlusten van 1783 en 1784, 1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210021.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Notulen van de zogenaamde gecombineerde vergadering, een commissie van onderzoek samengesteld uit een deputatie vanwege de Staten van Holland en de Weth te Rotterdam, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D15D5CF1F17541F4A58443C71C2B7E73",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1165. Notulen van de vergaderingen van de gedeputeerden vanwege de Staten alléén met burgemeesteren, tot beperking van de sterkte der gewapende corpsen, 1785-1786"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D15D5CF1F17541F4A58443C71C2B7E73",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Notulen van de vergaderingen van de gedeputeerden vanwege de Staten alléén met burgemeesteren, tot beperking van de sterkte der gewapende corpsen, 1785-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210026.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Processen-verbaal van de criminele verhoren door gedeputeerden alleen met baljuw en schepenen, 1785-1786"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210032.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken opgemaakt door de secretarissen van de gecombineerde vergadering q.q., met aparte lijst, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210037.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken door de secretarissen niet in de voorgaande serie opgenomen, hoewel daarop betrekking hebbend, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2782B8A4EBF54AADBBC55F370956FE74",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1177. Verslag vanuit de Vroedschap over de werkzaamheden van de Commissie van onderzoek, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2782B8A4EBF54AADBBC55F370956FE74",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verslag vanuit de Vroedschap over de werkzaamheden van de Commissie van onderzoek, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210040.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het proces tegen Catharina Mulder alias Caat Mossel, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AB0095E07E7143E5894552A7D0AE6CA0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1181. Stukken betreffende het proces tegen Clazina Verrijn alias de Oranjemeid, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AB0095E07E7143E5894552A7D0AE6CA0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het proces tegen Clazina Verrijn alias de Oranjemeid, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B9079B049E0C49A198E69A12E2FC6B2C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1182. Akte houdende verklaring van de secretaris mr. J. van Zuylen van Nijevelt dat hij niet op Het Loo is geweest, met een bijlage houdende overzicht van de door hem bezochte plaatsen met de tijden, 1786"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B9079B049E0C49A198E69A12E2FC6B2C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende verklaring van de secretaris mr. J. van Zuylen van Nijevelt dat hij niet op Het Loo is geweest, met een bijlage houdende overzicht van de door hem bezochte plaatsen met de tijden, 1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A11253ADF62C4648BB39687ECE003C36",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1183. Schrijven door schepen Verstolk staande de vergadering aan het college van de Weth overhandigd, betreffende het de torenwachter opgelegde verbod om het Wilhelmus te blazen, 1786"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A11253ADF62C4648BB39687ECE003C36",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Schrijven door schepen Verstolk staande de vergadering aan het college van de Weth overhandigd, betreffende het de torenwachter opgelegde verbod om het Wilhelmus te blazen, 1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210044.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het comité van defensie te Rotterdam, met inventaris, 1787-1788"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4F8111101A344C2B957DF65C85246A42",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1186. Ingekomen brieven bij het comité van defensie, onder andere van de commandanten van de Rotterdamse militie, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4F8111101A344C2B957DF65C85246A42",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen brieven bij het comité van defensie, onder andere van de commandanten van de Rotterdamse militie, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D46B8BF46F8E44F9821A0C79702FD8C7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1187. Ingekomen rapporten van of met betrekking tot het stadswachtschip 'De Volksvriend', 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D46B8BF46F8E44F9821A0C79702FD8C7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen rapporten van of met betrekking tot het stadswachtschip 'De Volksvriend', 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E854E1B6C47A4AD88A3C8767E3ECD7FA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1188. Presentielijsten van de militiekorpsen, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E854E1B6C47A4AD88A3C8767E3ECD7FA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Presentielijsten van de militiekorpsen, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B212F43020904721B4CAA90E41BFB228",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1189. Rekening en verantwoording van Johannes Nozeman aan burgemeesteren terzake van gelden verstrekt aan of ten behoeve van het tot 19 september gefungeerd hebbende comité van defensie, met bijlagen, 1787-1788"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B212F43020904721B4CAA90E41BFB228",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening en verantwoording van Johannes Nozeman aan burgemeesteren terzake van gelden verstrekt aan of ten behoeve van het tot 19 september gefungeerd hebbende comité van defensie, met bijlagen, 1787-1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5C8C3DA88ED44E73A242198AB1DD7C95",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1190. Inventaris van de bescheiden van het voormalige comité van defensie door Johannes Nozeman met de daarbij horende stukken overgeleverd aan de Rekenkamer, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5C8C3DA88ED44E73A242198AB1DD7C95",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van de bescheiden van het voormalige comité van defensie door Johannes Nozeman met de daarbij horende stukken overgeleverd aan de Rekenkamer, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B75921E4BD9F4733A47B6700BCAF94FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1191. Lijsten met materieel door de stadsmajoor overgenomen van de gewezen commandant van het afgedankte corps Stadsmilitie, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B75921E4BD9F4733A47B6700BCAF94FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten met materieel door de stadsmajoor overgenomen van de gewezen commandant van het afgedankte corps Stadsmilitie, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5AB8538DF8A84A80A63FC192D6ABC888",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1192. Rapporten over de verkoop van verboden publicaties, 1787-1789"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5AB8538DF8A84A80A63FC192D6ABC888",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rapporten over de verkoop van verboden publicaties, 1787-1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/32EB49B9CE5C4A5CB3FB1BA70FE09EAD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1193. Aanzegging aan de commissarissen van de buitenveren om lijsten van inkomende goederen en personen 's morgens ten stadhuize in te leveren, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/32EB49B9CE5C4A5CB3FB1BA70FE09EAD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aanzegging aan de commissarissen van de buitenveren om lijsten van inkomende goederen en personen 's morgens ten stadhuize in te leveren, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D2602255315340BBB595A7D6360C2FB1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1193a. Stukken betreffende de moeilijkheden van bestuurlijke en financiële aard rondom de liquidatie van de Oprechte Vaderlandsche Sociëteit 'De Eendracht', 1788-1790"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D2602255315340BBB595A7D6360C2FB1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de moeilijkheden van bestuurlijke en financiële aard rondom de liquidatie van de Oprechte Vaderlandsche Sociëteit 'De Eendracht', 1788-1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8A1FF7E549F44B0495643593063ECD32",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1194. Lijst van door de stadsmajoor overgebrachte wapens en goederen van de sociëteit De Eendracht naar het stadstimmerhuis, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8A1FF7E549F44B0495643593063ECD32",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van door de stadsmajoor overgebrachte wapens en goederen van de sociëteit De Eendracht naar het stadstimmerhuis, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D2275D51773C43BBAA0CD1B1A5C7D68A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1195. Stukken betreffende een volksoploop tegen de schutterij 1788 augustus 4, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D2275D51773C43BBAA0CD1B1A5C7D68A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een volksoploop tegen de schutterij 1788 augustus 4, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6D9C2F011264445992349747A1316F75",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1196. Verklaring van de door de Remonstrantse gemeente beroepen predikant Adriaan Stolker, dat hij de eed op 's lands constitutie wil afleggen en zich als een gehoorzaam burger gedragen, 1790"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6D9C2F011264445992349747A1316F75",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verklaring van de door de Remonstrantse gemeente beroepen predikant Adriaan Stolker, dat hij de eed op 's lands constitutie wil afleggen en zich als een gehoorzaam burger gedragen, 1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C0E69172C0D745EC8AFF6899B07598A0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1197. Stukken betreffende een verscherpte controle op uitgevers en boekverkopers van met name genoemde periodieken en kranten, 1791"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C0E69172C0D745EC8AFF6899B07598A0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een verscherpte controle op uitgevers en boekverkopers van met name genoemde periodieken en kranten, 1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0F28CAE7BD7B40DDAF391C7D71FC06DB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1198. Stukken betreffende de gratieverlening door de Staten van Holland aan Nicolaas Montauban van Swijndrecht, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0F28CAE7BD7B40DDAF391C7D71FC06DB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de gratieverlening door de Staten van Holland aan Nicolaas Montauban van Swijndrecht, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2CA60DF9F442445984D2C16D2248B733",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1199. Missive van de maire aan generaal Viviés over een voorgevallen wanordelijkheid, minuut, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2CA60DF9F442445984D2C16D2248B733",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van de maire aan generaal Viviés over een voorgevallen wanordelijkheid, minuut, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209958.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Schutterij en garde soldée"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verdediging, handhaving orde en veiligheid, politionele aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87C9ACC42289490F843F37DBF3159C29",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1110. Register van stukken uit de periode van 1418-1774 betreffende de schutterij of burgerwacht te Rotterdam waaronder resoluties van de krijgsraad (bestuur) van 1652-1673, afschriften 18de eeuw; twee originele stukken van 1736, 1751, 1737 en 1773, en gedrukte keuren van 1715, gebonden 1774, 1418-1774"
+        ]
+      },
+      "navDate": "1418-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87C9ACC42289490F843F37DBF3159C29",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van stukken uit de periode van 1418-1774 betreffende de schutterij of burgerwacht te Rotterdam waaronder resoluties van de krijgsraad (bestuur) van 1652-1673, afschriften 18de eeuw; twee originele stukken van 1736, 1751, 1737 en 1773, en gedrukte keuren van 1715, gebonden 1774, 1418-1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F869A4793D854996BE27562617319720",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1111. Akte van schenking door de stad aan de schutterij van de afslag van de vis, de visserij in de vaart naar Overschie en de vesten van de stad, houdende tevens bevestiging of vaststelling van een aantal rechten waaronder het gebruik van de Doelen en het accijnsvrij drinken bij het papagaaijschieten, 1418. Met twee afschriften (een gewaarmerkt), ca. 1600, 1418"
+        ]
+      },
+      "navDate": "1418-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F869A4793D854996BE27562617319720",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van schenking door de stad aan de schutterij van de afslag van de vis, de visserij in de vaart naar Overschie en de vesten van de stad, houdende tevens bevestiging of vaststelling van een aantal rechten waaronder het gebruik van de Doelen en het accijnsvrij drinken bij het papagaaijschieten, 1418. Met twee afschriften (een gewaarmerkt), ca. 1600, 1418"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FCF0BB02C4454543B14ACF11B2375A17",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1113. Publicaties betreffende en ordonnanties voor de schutterij, 1619-1806"
+        ]
+      },
+      "navDate": "1619-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FCF0BB02C4454543B14ACF11B2375A17",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicaties betreffende en ordonnanties voor de schutterij, 1619-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1465A1C39BF341AC9853434868248AE4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1114. Stukken betreffende de schutterij ingekomen bij en behandeld door het college van de Weth, 1675-1793"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1465A1C39BF341AC9853434868248AE4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de schutterij ingekomen bij en behandeld door het college van de Weth, 1675-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DB7529BA3A3D4864B168478D63A67EA0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1115. Lijsten van candidaten opgesteld door de hoofdofficieren van de schutterij ten behoeve van de electie en nominatie in officiersvacatures door het college van de Weth, 1687-1794"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DB7529BA3A3D4864B168478D63A67EA0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van candidaten opgesteld door de hoofdofficieren van de schutterij ten behoeve van de electie en nominatie in officiersvacatures door het college van de Weth, 1687-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209959.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het zogenaamde redres van de schutterij in de patriottentijd alsmede het herstel door het stadsbestuur op oude voet daarna, 1783-1788"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/71E8BFBA58D142A1BC21EFCE29AAF118",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1118. Stukken betreffende de commissie tot organisatie van de gewapende burgermacht, 1796-1799"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/71E8BFBA58D142A1BC21EFCE29AAF118",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de commissie tot organisatie van de gewapende burgermacht, 1796-1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B092E6B52C9F44CDA77FED54D593FC00",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1119. Publicaties betreffende het optreden van de nieuwe burgermacht, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B092E6B52C9F44CDA77FED54D593FC00",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicaties betreffende het optreden van de nieuwe burgermacht, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/82DE28053ABD4C0C8B3C23A6D45B9BC9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1120. Concept-reglement voor de schutterij, met aantekeningen, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/82DE28053ABD4C0C8B3C23A6D45B9BC9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concept-reglement voor de schutterij, met aantekeningen, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F363A5B4EA449BC8C68FC00B21A1EA1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1121. Quitanties van de respectieve secretarissen der schutterij voor de ontvangst uit handen van burgemeesteren van het archief en een aantal voorwerpen van de schutterij, met bijlagen, 1786-1788"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F363A5B4EA449BC8C68FC00B21A1EA1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Quitanties van de respectieve secretarissen der schutterij voor de ontvangst uit handen van burgemeesteren van het archief en een aantal voorwerpen van de schutterij, met bijlagen, 1786-1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/438F52FCE3CC44489F8D7D8E9E227853",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1122. Rekening van de schutterij over het jaar 1786-1787, concept of ongewaarmerkt afschrift, 1786-1787"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/438F52FCE3CC44489F8D7D8E9E227853",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening van de schutterij over het jaar 1786-1787, concept of ongewaarmerkt afschrift, 1786-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5A00266DD5B5429687F37D2A11A95D8B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1124. Extract uit de resoluties van de Weth d.d. 1788 december 30 over de vrijstelling van betaling van passagegeld bij de poorten voor de leden van de schutterij, 1788, 30 december 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5A00266DD5B5429687F37D2A11A95D8B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extract uit de resoluties van de Weth d.d. 1788 december 30 over de vrijstelling van betaling van passagegeld bij de poorten voor de leden van de schutterij, 1788, 30 december 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E0B2794BD394E079A98771A3F14852D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1125. Stukken betreffende het beroep ingesteld bij het Hof van Holland door med. dr. F.W. de Monchy, oud schepen, om vrijstelling van contributie voor de schutterij, 1789-1790"
+        ]
+      },
+      "navDate": "1789-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E0B2794BD394E079A98771A3F14852D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het beroep ingesteld bij het Hof van Holland door med. dr. F.W. de Monchy, oud schepen, om vrijstelling van contributie voor de schutterij, 1789-1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0AC9B44449464701B70F6A965376C462",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1126. Stukken betreffende de protesten c.q. bezwaren tegen de contributieheffing voor de gewapende burgermacht, 1795-1797"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0AC9B44449464701B70F6A965376C462",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de protesten c.q. bezwaren tegen de contributieheffing voor de gewapende burgermacht, 1795-1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/60CF41E035F44BCBA9877DFFC4D2707D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1127. Gebed aan het begin van de zittingen van de krijgsraad, 1655"
+        ]
+      },
+      "navDate": "1655-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/60CF41E035F44BCBA9877DFFC4D2707D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Gebed aan het begin van de zittingen van de krijgsraad, 1655"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C1AA799AB7A74A6BB19DC0013960A96D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1128. Instructies voor de stadsmajoor en voor de provoost van de schutterij van 1724 en 1737, afschriften, 1790 concept, 1793 origineel"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C1AA799AB7A74A6BB19DC0013960A96D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructies voor de stadsmajoor en voor de provoost van de schutterij van 1724 en 1737, afschriften, 1790 concept, 1793 origineel"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8FFCBCF3C1844B56917F00AE29A93DE8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1129. Lijsten met schutters die niet zelf in staat zijn hun gebrekkige bewapening te vervangen, 1747"
+        ]
+      },
+      "navDate": "1747-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8FFCBCF3C1844B56917F00AE29A93DE8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten met schutters die niet zelf in staat zijn hun gebrekkige bewapening te vervangen, 1747"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7B98C83426EF4584AC08202AE7B31CA5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1130. Verzoek van de collegianten om vrijstelling van de schutterij voor hun medebroeder Elias van Nijmegen, 1756"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7B98C83426EF4584AC08202AE7B31CA5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verzoek van de collegianten om vrijstelling van de schutterij voor hun medebroeder Elias van Nijmegen, 1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/399E3C7B3B8A4110BD184DCB52FCA157",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1131. Wachtrapporten van de schutterij, 1787-1793"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/399E3C7B3B8A4110BD184DCB52FCA157",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Wachtrapporten van de schutterij, 1787-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B84C069D3A714C5BB6C012420C64A4FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1132. Rapport van de stadsbuskruitopzichter Andries van der Valk over de munitievoorraad in de kruittoren, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B84C069D3A714C5BB6C012420C64A4FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rapport van de stadsbuskruitopzichter Andries van der Valk over de munitievoorraad in de kruittoren, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/77A615126862415291A867BD02D87D8D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1133. Lijst van burgers uit het korps artilleristen die de belofte op de constitutie hebben gedaan, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/77A615126862415291A867BD02D87D8D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van burgers uit het korps artilleristen die de belofte op de constitutie hebben gedaan, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CBA2C499C2054D2B81A7E73DC206210E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1136. Akten houdende aanstelling en instructie van de secretarisrentmeester en de bode van de gewapende burgerwacht, 1807-1811"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CBA2C499C2054D2B81A7E73DC206210E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten houdende aanstelling en instructie van de secretarisrentmeester en de bode van de gewapende burgerwacht, 1807-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209965.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kohieren van de belasting ter dekking van de onkosten voor het onderhoud van de Garde soldée, 1812-1813"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209969.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Staten van uitgaven en inkomsten voor de garde soldée, met bijlagen, 1812-1813"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7CFDBD7C29154863943459CC607917E5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1142. Staten van per deurwaarder geïnde aanslagen van de heffing ten behoeve van de garde soldée, 1813-1814"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7CFDBD7C29154863943459CC607917E5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Staten van per deurwaarder geïnde aanslagen van de heffing ten behoeve van de garde soldée, 1813-1814"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210512.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verpachting en verhuur"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210268.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendommen en bezittingen, niet vallend onder de bijzondere of heerlijke eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D7C9C2A81F244BB1B47E54130936A4E1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1482. Akten van de jaarlijkse verpachting van stedelijke eigendommen en rechten, met aantekeningen van betaling, 1476/77, 1480/81, 1481/82, 1486/ 87, 1492/93, 1495/96, 1496/97, 1498/99, 1570/71, 'Register van der stede goeden'"
+        ]
+      },
+      "navDate": "1476-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D7C9C2A81F244BB1B47E54130936A4E1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van de jaarlijkse verpachting van stedelijke eigendommen en rechten, met aantekeningen van betaling, 1476/77, 1480/81, 1481/82, 1486/ 87, 1492/93, 1495/96, 1496/97, 1498/99, 1570/71, 'Register van der stede goeden'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8B7E491C4B3844CBAAF5D08662F73EAA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1483. Register houdende akten van verpachting en verhuur van stedelijke rechten en eigendommen, zowel afschriften als grossen, met eigentijdse alfabetische index op zaaknamen, 1746-1785"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8B7E491C4B3844CBAAF5D08662F73EAA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende akten van verpachting en verhuur van stedelijke rechten en eigendommen, zowel afschriften als grossen, met eigentijdse alfabetische index op zaaknamen, 1746-1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2A81FC8E4ACB4BDEBA77D80B517273D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1484. Register houdende akten van verpachting en verhuur van stedelijke rechten en eigendommen, ten dele met akten van borgstelling en eigentijdse index op zaaknamen, 1786-1812, afschriften en grossen, met aantekeningen terzake tot 1826"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2A81FC8E4ACB4BDEBA77D80B517273D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende akten van verpachting en verhuur van stedelijke rechten en eigendommen, ten dele met akten van borgstelling en eigentijdse index op zaaknamen, 1786-1812, afschriften en grossen, met aantekeningen terzake tot 1826"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F51C6EAB33584C36BAED5FE392490680",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1485. Akte van verpachting van perceeltjes land bewesten de Zoutkeet buitendijks, 1602"
+        ]
+      },
+      "navDate": "1602-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F51C6EAB33584C36BAED5FE392490680",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verpachting van perceeltjes land bewesten de Zoutkeet buitendijks, 1602"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D68F3383502A4F989DA170017044D15C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1486. Akte van verhuur van de Blauwe Toren bij de kraan op de Vismarkt door de stad aan Reinier Borremans, 1620"
+        ]
+      },
+      "navDate": "1620-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D68F3383502A4F989DA170017044D15C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur van de Blauwe Toren bij de kraan op de Vismarkt door de stad aan Reinier Borremans, 1620"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3358E6BF72784915B4DB0AC67A675BE7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1487. Dossier van het proces tussen Rotterdam en Nicolaas Ruysch, griffier van de Staten- Generaal, voor het Hof en de Hoge Raad over het door hem gehuurde latere stadslogement te Den Haag, 1652"
+        ]
+      },
+      "navDate": "1652-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3358E6BF72784915B4DB0AC67A675BE7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van het proces tussen Rotterdam en Nicolaas Ruysch, griffier van de Staten- Generaal, voor het Hof en de Hoge Raad over het door hem gehuurde latere stadslogement te Den Haag, 1652"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9B2B7044DED04FB2924A20AF5AAE4A7C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1488. Akten van verhuur van percelen aan de Schiedamse dijk ontruimd door de Merchant Adventurers, aan Ewout Prins, Cornelia Musch weduwe Casembroot en mr. Johan van Yck, 1656"
+        ]
+      },
+      "navDate": "1656-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9B2B7044DED04FB2924A20AF5AAE4A7C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van percelen aan de Schiedamse dijk ontruimd door de Merchant Adventurers, aan Ewout Prins, Cornelia Musch weduwe Casembroot en mr. Johan van Yck, 1656"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CC979715280140A88257E1810BF76DE1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1489. Akten van verhuur van het pand naast de Prinsenkerk aan de schoolmeesters Andries Boom, 1657-1663"
+        ]
+      },
+      "navDate": "1657-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CC979715280140A88257E1810BF76DE1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van het pand naast de Prinsenkerk aan de schoolmeesters Andries Boom, 1657-1663"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F64663AEB11C4CCB9DBB40FCE05FF7BF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1490. Akte van verhuur van een bleekveld met opstallen buiten de Schiedamse Poort aan de Singel, aan Tonis Tonisz. de Kuiper, bleker, 1689"
+        ]
+      },
+      "navDate": "1689-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F64663AEB11C4CCB9DBB40FCE05FF7BF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur van een bleekveld met opstallen buiten de Schiedamse Poort aan de Singel, aan Tonis Tonisz. de Kuiper, bleker, 1689"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5AF803C6A4C341BA94BFF0B5E9C75CBD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1491. Akte van verhuur van een pand aan het Haringvliet naast het Timmerhuis aan Floris van der Weijden, chirurgijn, 1695"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5AF803C6A4C341BA94BFF0B5E9C75CBD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur van een pand aan het Haringvliet naast het Timmerhuis aan Floris van der Weijden, chirurgijn, 1695"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2142F376C50047C9A53F81A2009741B6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1492. Akten waarbij het stadsbestuur aan inwoners de vrije bewoning vergunt van overschietende pandjes of gedeelten daarvan, 1713-1813"
+        ]
+      },
+      "navDate": "1713-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2142F376C50047C9A53F81A2009741B6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten waarbij het stadsbestuur aan inwoners de vrije bewoning vergunt van overschietende pandjes of gedeelten daarvan, 1713-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/26CB3BDEDB8649E2B2CAD20161EABAD2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1493. Akte, houdende overeenkomst tussen de stad en de Commissarissen tot de Directie van de Posterijen over het gebruik van de stadswoning op de zuidhoek van de Vissersdijk tot postkantoor, concept en minuut, 1754"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/26CB3BDEDB8649E2B2CAD20161EABAD2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende overeenkomst tussen de stad en de Commissarissen tot de Directie van de Posterijen over het gebruik van de stadswoning op de zuidhoek van de Vissersdijk tot postkantoor, concept en minuut, 1754"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC27BB83E60A471CBF4A941AD293A3E8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1494. Polis van de brandverzekering van het gemenelandshuis van Schieland voor de stad Rotterdam, 1799"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC27BB83E60A471CBF4A941AD293A3E8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Polis van de brandverzekering van het gemenelandshuis van Schieland voor de stad Rotterdam, 1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

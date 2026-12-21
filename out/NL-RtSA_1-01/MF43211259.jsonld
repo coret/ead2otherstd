@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211259.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Onderwijs en armenzorg"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211172.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het bestuur van het ambacht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ED1931E5339040748364CB29DFDF8510",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1999. Ordonnanties betreffende schoolgeld en -tijden, vastgesteld door schout, ambachtsbewaarders en schepenen, 1655-1662"
+        ]
+      },
+      "navDate": "1655-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ED1931E5339040748364CB29DFDF8510",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnanties betreffende schoolgeld en -tijden, vastgesteld door schout, ambachtsbewaarders en schepenen, 1655-1662"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/69046D0F371F4380810B884374A01A5E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2000. Lijst houdende voordracht tot benoeming van een schoolmeester/voorzanger/doodgraver, door schout, ambachtsbewaarders, schepenen, predikant, kerkeraad en kerkmeesters, 1717"
+        ]
+      },
+      "navDate": "1717-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/69046D0F371F4380810B884374A01A5E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst houdende voordracht tot benoeming van een schoolmeester/voorzanger/doodgraver, door schout, ambachtsbewaarders, schepenen, predikant, kerkeraad en kerkmeesters, 1717"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/70D370B7A3FC414BA8041771565553B4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2001. Stukken betreffende de benoeming van een schoolmeester, 1707-1756"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/70D370B7A3FC414BA8041771565553B4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de benoeming van een schoolmeester, 1707-1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D4B3C261833045C2AF98B2C5FB0F1FED",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2002. Stukken betreffende de onderhoudsplicht der armen wonende aan de Slakade, 1722-1792"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D4B3C261833045C2AF98B2C5FB0F1FED",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de onderhoudsplicht der armen wonende aan de Slakade, 1722-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0CA6CEFB04E74013AFAB345B252D8ED7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2003. Stukken betreffende personen die aan de Lijnbanen werken, 1731"
+        ]
+      },
+      "navDate": "1731-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0CA6CEFB04E74013AFAB345B252D8ED7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende personen die aan de Lijnbanen werken, 1731"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D9AA435EF8E5401CB8DFF4F9DF384355",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2004. Request van schout en regenten van Heilige-Geestarmen van Kralingen aan de regering van Rotterdam tot het bouwen van een nieuwe, stenen asschuur aan de Kortekade, 1770"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D9AA435EF8E5401CB8DFF4F9DF384355",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van schout en regenten van Heilige-Geestarmen van Kralingen aan de regering van Rotterdam tot het bouwen van een nieuwe, stenen asschuur aan de Kortekade, 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/40B4ABFC85D743F3BEFCE61DA1719EF7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2005. Request van L. van Aerssen tot het houden van een school aan de Slakade, voorzien van een bericht van schout en ambachtsbewaarders, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/40B4ABFC85D743F3BEFCE61DA1719EF7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van L. van Aerssen tot het houden van een school aan de Slakade, voorzien van een bericht van schout en ambachtsbewaarders, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

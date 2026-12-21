@@ -1,0 +1,68 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209574.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Vervallen akten van aanstelling, ter secretarie ingeleverd, 1758-1841"
+    ]
+  },
+  "navDate": "1758-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209542.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het vergeven van zowel betrekkingen van ambtenaren als tal van andere functies en beneficies"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209575.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Geordend naar datum van verval, 1798 -1840"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209579.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Geordend naar ambt, 1758 -1841"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z"
+    }
+  ]
+}

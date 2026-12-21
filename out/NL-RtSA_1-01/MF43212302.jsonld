@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212302.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De waalse, schotse en engelse diakonieen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212268.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kerkelijke armenzorg en liefdadigheid"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9ACB53E7E335451092A137240E18ED70",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2812. Lijsten van personen in bedeling bij de Waalse diakonie, 1743-1751"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9ACB53E7E335451092A137240E18ED70",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van personen in bedeling bij de Waalse diakonie, 1743-1751"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/266FFA54C04C4CA9A38FC1EABA9826BD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2815. Missiven en requesten van Schotse en Engelse kerk- en diakoniebesturen, 1768-1776"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/266FFA54C04C4CA9A38FC1EABA9826BD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven en requesten van Schotse en Engelse kerk- en diakoniebesturen, 1768-1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

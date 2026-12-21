@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209725.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van personen aan wie het poorterschap verleend is, 1699-1811"
+    ]
+  },
+  "navDate": "1699-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209724.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Poorterschap"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AFAFD93C9E7C45B1A59A5FFD0C073304",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "930. 1699-1729, 1699-1729"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AFAFD93C9E7C45B1A59A5FFD0C073304",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1699-1729, 1699-1729"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/126F6C7579F04AD88671D3BE4BB444E7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "931. 1729-1750, 1729-1750"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/126F6C7579F04AD88671D3BE4BB444E7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1729-1750, 1729-1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9EAC3B411BAE47899783FBE47F3CFB7E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "932. 1750-1772, 1750-1772"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9EAC3B411BAE47899783FBE47F3CFB7E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1750-1772, 1750-1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/88EEFD559A364EDB88C988B237ECDF14",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "933. 1772-1803, 1772-1803"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/88EEFD559A364EDB88C988B237ECDF14",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1772-1803, 1772-1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F89C5A2CAF2430F9109716FF59EEDFA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "934. 1803-1811.Dit deel bevat tevens de aantekening van het verleend ereburgerschap aan de Engelsen Charles Grant en William Wager in 1814, 1816, 1803-1816"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F89C5A2CAF2430F9109716FF59EEDFA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1803-1811.Dit deel bevat tevens de aantekening van het verleend ereburgerschap aan de Engelsen Charles Grant en William Wager in 1814, 1816, 1803-1816"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209815.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Vestiging en volkstelling"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209814.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bevolking"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209816.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van personen aan wie door burgemeesteren een akte van indemniteit verstrekt is, 1743-1812"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209819.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Vervallen en niet afgehaalde akten van indemniteit en van poorterschap, 1720-1824"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4C480DBB540645A79A2F219B58C9EAD8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1007. Elders afgegeven akten van indemniteit, 1765-1811"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4C480DBB540645A79A2F219B58C9EAD8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Elders afgegeven akten van indemniteit, 1765-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EB90EC9F19C14A1EABBEE7FA4054DCFE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1020. Stukken betreffende personen wier admissie aanhangig is, 1725-1811"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EB90EC9F19C14A1EABBEE7FA4054DCFE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende personen wier admissie aanhangig is, 1725-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A8624B8D87934581AD49EBB273937AB3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1021. Lijsten met personen, onder andere opgemaakt ingevolge een generale controle op de wijken (besluit Raad 1797 december 29), over de admissie van welke personen beslist moet worden, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A8624B8D87934581AD49EBB273937AB3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten met personen, onder andere opgemaakt ingevolge een generale controle op de wijken (besluit Raad 1797 december 29), over de admissie van welke personen beslist moet worden, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/11389D15CBF047B2A391F72C3DEC76F9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1024. Formulieren betreffende de admissie, alsmede vervallen en niet afgehaalde akten van provisionele en finale admissie, 1735-1811"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/11389D15CBF047B2A391F72C3DEC76F9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Formulieren betreffende de admissie, alsmede vervallen en niet afgehaalde akten van provisionele en finale admissie, 1735-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9B50D4DBDC2149839BE96139B3747AA7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1025. Register van inwonende vreemdelingen, wijksgewijze geregistreerd naar de opgaven van verhuurders, op grond van de publicatie van de Raad 1803 februari 24, met aantekening in de marge van de beslissing omtrent admissie, 1803, 1803"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9B50D4DBDC2149839BE96139B3747AA7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van inwonende vreemdelingen, wijksgewijze geregistreerd naar de opgaven van verhuurders, op grond van de publicatie van de Raad 1803 februari 24, met aantekening in de marge van de beslissing omtrent admissie, 1803, 1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6671E3BD09EE40DE819E0CBF1BA9DF35",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1028. Register houdende aantekening van: <br/>1. ingekomen indemniteitsakten, waar nadere reflexie op zou kunnen vallen, <br/>2. resoluties genomen door wijkmeesters of burgemeesteren bij overtreding van de ordonnanties, 1743-1806"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6671E3BD09EE40DE819E0CBF1BA9DF35",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende aantekening van: <br/>1. ingekomen indemniteitsakten, waar nadere reflexie op zou kunnen vallen, <br/>2. resoluties genomen door wijkmeesters of burgemeesteren bij overtreding van de ordonnanties, 1743-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA643AF66CEB411EA49465D3B6B2D113",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1029. Cahiers houdende opgave van de aangestelde wijkmeesters, met plakaten terzake, 1806-1814"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA643AF66CEB411EA49465D3B6B2D113",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Cahiers houdende opgave van de aangestelde wijkmeesters, met plakaten terzake, 1806-1814"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA67AF243A9C43C0953794CF7184E496",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1039. Verzamelstaten van de wijktelling van 1811, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA67AF243A9C43C0953794CF7184E496",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verzamelstaten van de wijktelling van 1811, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

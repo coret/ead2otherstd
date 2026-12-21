@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210849.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Ambtenaren en functionarissen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/30D4DDA0C29944FB88A2138CE8FB26B3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1701. (2604) Stukken betreffende een conflict tussen ambachtsbewaarders, achtemannen en vele notabelen enerzijds en de schout Joris de Gruter anderzijds wegens de door de schout gepubliceerde instructie, 1618-1619"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/30D4DDA0C29944FB88A2138CE8FB26B3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2604) Stukken betreffende een conflict tussen ambachtsbewaarders, achtemannen en vele notabelen enerzijds en de schout Joris de Gruter anderzijds wegens de door de schout gepubliceerde instructie, 1618-1619"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F722E08FC9DA428CB2EF1AC2AFD3BB82",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1702. (2605) Requesten houdende verzoek tot aanstelling van Pouwel Leendertsz. Uytenbrouck tot secretaris van het ambacht, 1619"
+        ]
+      },
+      "navDate": "1619-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F722E08FC9DA428CB2EF1AC2AFD3BB82",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2605) Requesten houdende verzoek tot aanstelling van Pouwel Leendertsz. Uytenbrouck tot secretaris van het ambacht, 1619"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/38DC61E01BAE47988CCAA8C93FA62AE1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1704. (2607) Publicatiën houdende bekendmaking van de regering van Hillegersberg en Rotteban, 1768-1774"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/38DC61E01BAE47988CCAA8C93FA62AE1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2607) Publicatiën houdende bekendmaking van de regering van Hillegersberg en Rotteban, 1768-1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2CAE75BBD4614997B1042EDFCC301C70",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1705. (2608) Lijst en reglement van het salaris van de schout, secretaris en bode van de heerlijkheid van Hillegersberg, 1665"
+        ]
+      },
+      "navDate": "1665-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2CAE75BBD4614997B1042EDFCC301C70",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2608) Lijst en reglement van het salaris van de schout, secretaris en bode van de heerlijkheid van Hillegersberg, 1665"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E57B2EFABE5B4381B65F7FD1801CA874",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1706. (2609) Memorie der vaste tractementen van de schout, secretaris, ambachtsbewaarders, achtemannen, turfmeters en bode van het ambacht, 1769"
+        ]
+      },
+      "navDate": "1769-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E57B2EFABE5B4381B65F7FD1801CA874",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2609) Memorie der vaste tractementen van de schout, secretaris, ambachtsbewaarders, achtemannen, turfmeters en bode van het ambacht, 1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/52CE14ABE2204D7C8A054C9098C4F18E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1707. (2611) Memorie van de regenten van Hillegersberg van 1680 tot het vertrek van mr. Leonard Verboom, 1686-1697"
+        ]
+      },
+      "navDate": "1686-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/52CE14ABE2204D7C8A054C9098C4F18E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2611) Memorie van de regenten van Hillegersberg van 1680 tot het vertrek van mr. Leonard Verboom, 1686-1697"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/42F64A9C3DF445DE89B14C61301E97ED",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1708. (2612) Stukken betreffende de processen aanhangig gemaakt door schout en ambachtsbewaarders en door het merendeel der ingelanden wegens het financiële wanbeheer van de gewezen secretaris en schout mr. Leonard Verboom, 1688-1692"
+        ]
+      },
+      "navDate": "1688-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/42F64A9C3DF445DE89B14C61301E97ED",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2612) Stukken betreffende de processen aanhangig gemaakt door schout en ambachtsbewaarders en door het merendeel der ingelanden wegens het financiële wanbeheer van de gewezen secretaris en schout mr. Leonard Verboom, 1688-1692"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

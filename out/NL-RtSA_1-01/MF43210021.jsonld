@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210021.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Notulen van de zogenaamde gecombineerde vergadering, een commissie van onderzoek samengesteld uit een deputatie vanwege de Staten van Holland en de Weth te Rotterdam, 1784-1786"
+    ]
+  },
+  "navDate": "1784-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210015.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De patriottentijd"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/237DF95C7C1C4C9195E576D411CAE04A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1161. 1784 augustus 10-1785 januari 14, 1784-1785"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/237DF95C7C1C4C9195E576D411CAE04A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1784 augustus 10-1785 januari 14, 1784-1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76EDA78469954BABA8A0A56CEA4831B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1162. 1785 januari 18-1785 augustus 19, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76EDA78469954BABA8A0A56CEA4831B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785 januari 18-1785 augustus 19, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/19CFDDA94A29463EA86A1A50BD428629",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1163. 1785 augustus 23-1786 juni 24, 1785-1786"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/19CFDDA94A29463EA86A1A50BD428629",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785 augustus 23-1786 juni 24, 1785-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D1D821B21E8B4618B1B8D65D64E63C53",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1164. Index 1784-1786, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D1D821B21E8B4618B1B8D65D64E63C53",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Index 1784-1786, 1784-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

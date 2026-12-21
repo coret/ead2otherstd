@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209370.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers, 1270-1704"
+    ]
+  },
+  "navDate": "1270-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209369.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Privilegeregisters"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6EC525AC9198499E80663D96A9590E03",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "686. 1270-1521, 1270-1521"
+        ]
+      },
+      "navDate": "1270-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6EC525AC9198499E80663D96A9590E03",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1270-1521, 1270-1521"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BC70B2CA054148838C2BB58ABE7C713E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "687. 1522-1704, 1522-1704"
+        ]
+      },
+      "navDate": "1522-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BC70B2CA054148838C2BB58ABE7C713E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1522-1704, 1522-1704"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

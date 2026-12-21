@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211780.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Overzetveren"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211596.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verkeer en vervoer"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/31CE7846FA4F417A917227B627813E6A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2408. Contract gesloten ten overstaan van burgemeesteren van Rotterdam tussen Cent Huybrechtsz., veerman aan de nieuwe herberg te Capelle aan de IJssel, en Jan van Santen wonende aan de overzijde van de IJssel, over het gebruik van diens hoofd en erf door de veerman, 1601"
+        ]
+      },
+      "navDate": "1601-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/31CE7846FA4F417A917227B627813E6A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract gesloten ten overstaan van burgemeesteren van Rotterdam tussen Cent Huybrechtsz., veerman aan de nieuwe herberg te Capelle aan de IJssel, en Jan van Santen wonende aan de overzijde van de IJssel, over het gebruik van diens hoofd en erf door de veerman, 1601"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8FC2FE9AD96647D9BB47EFB4DAB254A4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2410. Akte houdende garantie van Johan Baptista Kind, heer van Capelle en Nieuwerkerk aan de IJssel, voor het onderhoud van het veer te Capelle, alsmede van de veerschipper voor het onderhoud van de door Rotterdam geleverde pont, 1624"
+        ]
+      },
+      "navDate": "1624-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8FC2FE9AD96647D9BB47EFB4DAB254A4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende garantie van Johan Baptista Kind, heer van Capelle en Nieuwerkerk aan de IJssel, voor het onderhoud van het veer te Capelle, alsmede van de veerschipper voor het onderhoud van de door Rotterdam geleverde pont, 1624"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

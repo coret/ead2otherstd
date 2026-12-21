@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214225.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Grootboeken van het beheer der stadssecretarissen van geconsigneerde gelden, 1648-1811"
+    ]
+  },
+  "navDate": "1648-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214224.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Boekhouding"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73F5A35196C44D7E86D3CF3E284C7C34",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4389. Secretaris mr. Willem van der Aa, index op voornamen, 1648-1663"
+        ]
+      },
+      "navDate": "1648-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73F5A35196C44D7E86D3CF3E284C7C34",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Secretaris mr. Willem van der Aa, index op voornamen, 1648-1663"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4D17F0097E6B48B3B85FFC5DEBFE1466",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4390. Secretarissen mr. W. van der Aa, 1656-1657, mr. Pieter Verschuur.1656-1664, mr. Adriaan Vroesen, 1664-1669, mr. Willebrord Vroesen, 1669-1671, gedeeltelijke index op voornamen, 1656-1671"
+        ]
+      },
+      "navDate": "1656-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4D17F0097E6B48B3B85FFC5DEBFE1466",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Secretarissen mr. W. van der Aa, 1656-1657, mr. Pieter Verschuur.1656-1664, mr. Adriaan Vroesen, 1664-1669, mr. Willebrord Vroesen, 1669-1671, gedeeltelijke index op voornamen, 1656-1671"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

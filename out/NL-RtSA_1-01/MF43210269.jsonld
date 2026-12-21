@@ -1,0 +1,266 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210269.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Eigendomsbewijzen en rechtstitels"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210268.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendommen en bezittingen, niet vallend onder de bijzondere of heerlijke eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/09441607ED5647F1BB4962AFE9FBA19E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1286. (4) Akte van verkoop door Jan Hughe 's Rodenz. aan de stad van 13 hont land in het ambacht van Schie aan de oostzijde van de vaart, welk land eertijds leenplichtig was aan de abt van Egmond, beleend ten oosten Philips van Spangen en ten westen Louwerus Pouwelsz., 1376, vidimus van notaris H.A. Schadee ter verwisseling van het origineel, 1812, en gewaarmerkte copie, 1511"
+        ]
+      },
+      "navDate": "1376-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/09441607ED5647F1BB4962AFE9FBA19E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(4) Akte van verkoop door Jan Hughe 's Rodenz. aan de stad van 13 hont land in het ambacht van Schie aan de oostzijde van de vaart, welk land eertijds leenplichtig was aan de abt van Egmond, beleend ten oosten Philips van Spangen en ten westen Louwerus Pouwelsz., 1376, vidimus van notaris H.A. Schadee ter verwisseling van het origineel, 1812, en gewaarmerkte copie, 1511"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/420585117D7E4417B7C1C461D8144687",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1291. (4b) Akte van transport van een perceel tuin in het Westvierendeel op de dijk door Heer Aryaen Jansz. priester aan Block Jansz. Gewaarmerkt, echter ongedateerd afschrift, 1486"
+        ]
+      },
+      "navDate": "1486-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/420585117D7E4417B7C1C461D8144687",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(4b) Akte van transport van een perceel tuin in het Westvierendeel op de dijk door Heer Aryaen Jansz. priester aan Block Jansz. Gewaarmerkt, echter ongedateerd afschrift, 1486"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1E81DCCADA1E4FCCB01B612C7D896E38",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1298. (19) Akte van transport van de kerk en het erf van Jan de Witte aan het westeinde binnendijks, belend Jan Ariensz. aan de oostzijde en Jan de Witten 'cameren' aan de westzijde, de watering aan de noordzijde en Willem Aertsz. de timmerman met de Heilige Geest aan de zuidzijde, door Arent Pietersz. uit Den Haag en Arent van Diemen c.s, 1515"
+        ]
+      },
+      "navDate": "1515-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1E81DCCADA1E4FCCB01B612C7D896E38",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(19) Akte van transport van de kerk en het erf van Jan de Witte aan het westeinde binnendijks, belend Jan Ariensz. aan de oostzijde en Jan de Witten 'cameren' aan de westzijde, de watering aan de noordzijde en Willem Aertsz. de timmerman met de Heilige Geest aan de zuidzijde, door Arent Pietersz. uit Den Haag en Arent van Diemen c.s, 1515"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A0D8CD5FF0934FC1949145D887A06D53",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1299. (12) Vonnis van het Hof van Holland waarbij een terrein in het westen van de stad nabij de Wagenstraat en St. Jacobssteeg wordt toegewezen aan de stad in plaats van aan Aernt Pietersz., buurman van Den Haag, opvolger in rechten van mr. Simon van der Sluys, die opvolger was van Jan de Witte, die sinds 1448 opvolger was van Willem Jansz. van Haerwaerden, 1504, 1504"
+        ]
+      },
+      "navDate": "1504-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A0D8CD5FF0934FC1949145D887A06D53",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(12) Vonnis van het Hof van Holland waarbij een terrein in het westen van de stad nabij de Wagenstraat en St. Jacobssteeg wordt toegewezen aan de stad in plaats van aan Aernt Pietersz., buurman van Den Haag, opvolger in rechten van mr. Simon van der Sluys, die opvolger was van Jan de Witte, die sinds 1448 opvolger was van Willem Jansz. van Haerwaerden, 1504, 1504"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210274.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(10-15c) Akten betreffende verkoop en transport van gronden langs de vaart naar Overschie, 1466-1522"
+        ]
+      },
+      "navDate": "1466-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/91F88391FDAC4F5EA6DBAE0B3A8C6160",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1310. (27) Akte van transport van een haringplaats met loods in het Westnieuwland, belend ten zuiden de Zijlsloot, tegenover de oude Draaibrug, door Cornelis Jansz. c.s. aan de stad, 1536"
+        ]
+      },
+      "navDate": "1536-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/91F88391FDAC4F5EA6DBAE0B3A8C6160",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(27) Akte van transport van een haringplaats met loods in het Westnieuwland, belend ten zuiden de Zijlsloot, tegenover de oude Draaibrug, door Cornelis Jansz. c.s. aan de stad, 1536"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76FE8B0C6AD34F4C8E8C0495B76C7892",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1313. (31) Akte van transport van een uiterland tussen de Oostpoort en de Hoofdpoort aan de 'cingel', zo breed als de boomgaarden van verkoopster en Pieter Willemsz. brouwer zijn, door Clara van Noorden, 1547"
+        ]
+      },
+      "navDate": "1547-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76FE8B0C6AD34F4C8E8C0495B76C7892",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(31) Akte van transport van een uiterland tussen de Oostpoort en de Hoofdpoort aan de 'cingel', zo breed als de boomgaarden van verkoopster en Pieter Willemsz. brouwer zijn, door Clara van Noorden, 1547"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B441A336C8E643229364389FC6B9B47B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1419. (174) Akte van transport van een perceel met opstallen aan de oostzijde van de Leuvehaven tot achter in de Jufferstraat (prot. nrs. 4204, 4205 en 4913 A3) door mr. Jacob van Zuylen van Nijevelt, 1694"
+        ]
+      },
+      "navDate": "1694-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B441A336C8E643229364389FC6B9B47B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(174) Akte van transport van een perceel met opstallen aan de oostzijde van de Leuvehaven tot achter in de Jufferstraat (prot. nrs. 4204, 4205 en 4913 A3) door mr. Jacob van Zuylen van Nijevelt, 1694"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210330.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(187, 192-197, 199, 201-205), Akten van verkoop en van transport van panden in de <br/>omgeving van de oude Beurs, Westnieuwland, Vissersdijk, Blaak, ten behoeve van de bouw van een nieuwe Beurs, 1612-1734"
+        ]
+      },
+      "navDate": "1612-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CE6FD97C6FC547C08359A6CF7E39BB07",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1458. (224) Akte van transport voor het gerecht van Kralingen van drie buitengrienden, belend stadseigendom, uit de boedel van Hendrik Geerlof, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CE6FD97C6FC547C08359A6CF7E39BB07",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(224) Akte van transport voor het gerecht van Kralingen van drie buitengrienden, belend stadseigendom, uit de boedel van Hendrik Geerlof, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/55C86F44FAA84FDC9239FFEC724E8587",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1467. (23la) Akte van transport voor schepenen van Delft van een erf met huis en opstallen in de Drogen Hoek onder de Delftse Poorterij te Overschie, gelegen van de weg tot aan de Schie, belend ten zuiden Hendrik Vorster en ten noorden Okken van Munster, door Aart Ouweleen c.s, 1808"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/55C86F44FAA84FDC9239FFEC724E8587",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(23la) Akte van transport voor schepenen van Delft van een erf met huis en opstallen in de Drogen Hoek onder de Delftse Poorterij te Overschie, gelegen van de weg tot aan de Schie, belend ten zuiden Hendrik Vorster en ten noorden Okken van Munster, door Aart Ouweleen c.s, 1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

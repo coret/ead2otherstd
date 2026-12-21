@@ -1,0 +1,146 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209918.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Naturalisatie en diversen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209814.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bevolking"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B8CFEE0FD5134D1E973DD41C5A0CDEED",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1090. Resoluties van de Staten van Holland betreffende naturalisaties in het algemeen, 1681, en van Thimon van Schoonhoven in het bijzonder, 1697, eigentijdse afschriften, 1681, 1697"
+        ]
+      },
+      "navDate": "1681-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B8CFEE0FD5134D1E973DD41C5A0CDEED",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resoluties van de Staten van Holland betreffende naturalisaties in het algemeen, 1681, en van Thimon van Schoonhoven in het bijzonder, 1697, eigentijdse afschriften, 1681, 1697"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/97120CC36FE849CE96AA3EAA17B3C142",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1091. Register van refugié's (vluchtelingen), die genaturaliseerd zijn door middel van aangifte ter secretarie van Rotterdam, op grond van het plakaat van de Staten van Holland d.d. 1709 juli 18, 1709-1714, 1709-1714"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/97120CC36FE849CE96AA3EAA17B3C142",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van refugié's (vluchtelingen), die genaturaliseerd zijn door middel van aangifte ter secretarie van Rotterdam, op grond van het plakaat van de Staten van Holland d.d. 1709 juli 18, 1709-1714, 1709-1714"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A753A02607754BAE93DB51C9BD61C4B2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1092. Losse stukken bij het register van vluchtelingen, 1709-1710"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A753A02607754BAE93DB51C9BD61C4B2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Losse stukken bij het register van vluchtelingen, 1709-1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209919.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van ter secretarie geregistreerde huwelijkse voorwaarden respectievelijk op grond van het plakaat van de Staten van Holland d.d. 1624 juli 30 en van de artikelen 93-98 van het wetboek Napoleon ingericht voor het koninkrijk Holland, 1625-1811"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F09776EF43694C7FB738F4D0C31792AD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1095. Verklaring van Jan van Munster dat hij ter secretarie de zakboekjes ontvangen heeft van zijn overleden zoon, de matroos Robbert van Munster, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F09776EF43694C7FB738F4D0C31792AD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verklaring van Jan van Munster dat hij ter secretarie de zakboekjes ontvangen heeft van zijn overleden zoon, de matroos Robbert van Munster, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

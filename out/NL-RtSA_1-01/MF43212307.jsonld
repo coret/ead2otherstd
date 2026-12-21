@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212307.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Overige armbezorgers"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212268.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kerkelijke armenzorg en liefdadigheid"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B2F406603FA94D9C96BC55B7E5A3E653",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2820. Missiven ingekomen van Rooms-Katholieke parochiebesturen betreffende hun kerkelijke armenzorg, 1729-1807"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B2F406603FA94D9C96BC55B7E5A3E653",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven ingekomen van Rooms-Katholieke parochiebesturen betreffende hun kerkelijke armenzorg, 1729-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211112.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Beleningen door de ambachtsheren"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211069.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Beheer van goederen en rechten van de ambachtsheren"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D0BCD6F6701946F4968164DB39006D16",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1890. Leenregister van het huis Honingen, 1400-1646"
+        ]
+      },
+      "navDate": "1400-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D0BCD6F6701946F4968164DB39006D16",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Leenregister van het huis Honingen, 1400-1646"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9485F49B4E3342E6BDA0865C9FD408A7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1891. Register van de onroerende goederen van het leengoed, houdende grootte, ligging en inlijving van de percelen vanaf 1646, opgemaakt 1723, bijgehouden tot ca. 1765"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9485F49B4E3342E6BDA0865C9FD408A7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van de onroerende goederen van het leengoed, houdende grootte, ligging en inlijving van de percelen vanaf 1646, opgemaakt 1723, bijgehouden tot ca. 1765"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/791D04C127934A8782D3D5B9B7E594B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1892. Lijsten van de lenen, horende aan het huis Honingen, 1710"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/791D04C127934A8782D3D5B9B7E594B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van de lenen, horende aan het huis Honingen, 1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4BCD1805D85E436AB7C79E3E7590598E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1893. Akte, waarbij Gerrit van Zoelen, schout van Kralingen, verklaart door Gerrit van Assendelft opnieuw te zijn beleend met een uiterdijk, 1536-1700"
+        ]
+      },
+      "navDate": "1536-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4BCD1805D85E436AB7C79E3E7590598E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, waarbij Gerrit van Zoelen, schout van Kralingen, verklaart door Gerrit van Assendelft opnieuw te zijn beleend met een uiterdijk, 1536-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1837E57A62EC4002A83A9A303C3B361F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1895. Akte van belening, verleden voor notaris J. van Coulster, van Willem Schoeck Thielmanszoon door Johan van Assendelft met een perceel land gelegen in het ambacht van Capelle, 1584-1650"
+        ]
+      },
+      "navDate": "1584-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1837E57A62EC4002A83A9A303C3B361F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van belening, verleden voor notaris J. van Coulster, van Willem Schoeck Thielmanszoon door Johan van Assendelft met een perceel land gelegen in het ambacht van Capelle, 1584-1650"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E9F6D3C7AE29456184FB48DF784AAAA1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1896. Akte van belening van Pieter Maertensz. Uytenbroek door de regering van Rotterdam met 7 1/2 hond land aan de Veenweg, 1684"
+        ]
+      },
+      "navDate": "1684-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E9F6D3C7AE29456184FB48DF784AAAA1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van belening van Pieter Maertensz. Uytenbroek door de regering van Rotterdam met 7 1/2 hond land aan de Veenweg, 1684"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2B82FD4D7D794224AB2F12EBDEE5E8BB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1897. Requesten aan de regering van Rotterdam tot ontheffing uit het leenverband van diverse landerijen, opdat deze verveend kunnen worden, 1713-1784"
+        ]
+      },
+      "navDate": "1713-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2B82FD4D7D794224AB2F12EBDEE5E8BB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten aan de regering van Rotterdam tot ontheffing uit het leenverband van diverse landerijen, opdat deze verveend kunnen worden, 1713-1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

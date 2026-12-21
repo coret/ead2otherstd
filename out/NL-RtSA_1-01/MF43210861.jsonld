@@ -1,0 +1,196 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210861.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Financiën"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FE5BAB5A2D5749FF9F916456FC522FFF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1711. (2615) Aanmerkingen op de rekeningen van Hillegersberg over 1770, 1770"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FE5BAB5A2D5749FF9F916456FC522FFF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2615) Aanmerkingen op de rekeningen van Hillegersberg over 1770, 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210862.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(2616-2618) Rekeningen van schout en ambachtsbewaarders wegens het grafelijkheids- lastgeld en het lastgeld en de boeten over 1712-1792, afschriften"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210866.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(2620-2623) Rekeningen van schout en ambachtsbewaarders wegens de afkooppenningen, de penningen geprocedeerd bij verkoping van de geabandonneerde landen en de interessen van de rentebrieven, obligatiën en schuldbrieven over 1715-1792, afschriften"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210871.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(2624-2626) Rekeningen van schout en ambachtsbewaarders wegens de verhoging der afkooppenningen over 1717-1792, afschriften"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210875.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(2627-2630) Rekeningen van de administrerend armmeester van de Politieke Armen (sedert 1767/1768 van de regenten van het Armhuis) over 1713/1714 -1792/1793, afschriften"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210880.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(2631-2634) Rekeningen van de administrerend kerkmeester van de kerk van Hillegersberg over 1683/1684, 1713-1793"
+        ]
+      },
+      "navDate": "1713-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210885.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(2635-2637) Rekeningen van de administrerend kerkmeester van de kerk van Bergschenhoek over 1683/1684, 1691-1793"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D009142866354DE6AC3D3AC245782745",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1734. (2638) Rekeningen van de administrerend kerkmeester van de kerk van Bergschenhoek over 1728/1729, 1731/1732, 1735/1736, 1738/1739-1740/ 1741, 1743/1744, 1745/1746- 1749/1750, 1753/1754-1755/1756, afschriften"
+        ]
+      },
+      "navDate": "0172-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D009142866354DE6AC3D3AC245782745",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2638) Rekeningen van de administrerend kerkmeester van de kerk van Bergschenhoek over 1728/1729, 1731/1732, 1735/1736, 1738/1739-1740/ 1741, 1743/1744, 1745/1746- 1749/1750, 1753/1754-1755/1756, afschriften"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/67E8F6751F0D47C09D6BA34D27AE9D0C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1735. (2639) Rekeningen van de administrerend armmeester over 1732/1733, van de administrerend kerkmeester van Hillegersberg over 1732/1733, van de administrerend kerkmeester van Bergschenhoek over 1732/1733, van schout en ambachtsbewaarders wegens het grafelijkheidslastgeld, het lastgeld en de boeten over 1732, wegens de afkooppenningen enz. over 1732 en wegens de verhoging der afkooppenningen over 1732, afschriften"
+        ]
+      },
+      "navDate": "1732-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/67E8F6751F0D47C09D6BA34D27AE9D0C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2639) Rekeningen van de administrerend armmeester over 1732/1733, van de administrerend kerkmeester van Hillegersberg over 1732/1733, van de administrerend kerkmeester van Bergschenhoek over 1732/1733, van schout en ambachtsbewaarders wegens het grafelijkheidslastgeld, het lastgeld en de boeten over 1732, wegens de afkooppenningen enz. over 1732 en wegens de verhoging der afkooppenningen over 1732, afschriften"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C4D8B2B98A6E4A67A50A619E0FFA5DBA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1736. (2641) Stukken betreffende de heffing van een personele last over de ingezetenen, 1721-1722"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C4D8B2B98A6E4A67A50A619E0FFA5DBA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2641) Stukken betreffende de heffing van een personele last over de ingezetenen, 1721-1722"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

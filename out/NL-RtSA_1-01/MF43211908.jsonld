@@ -1,0 +1,78 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211908.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De vaart op de rivieren en naar zee"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211786.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Goederenvervoer"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211909.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211921.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De haven"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De rivieren"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

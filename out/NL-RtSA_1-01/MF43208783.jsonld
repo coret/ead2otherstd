@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208783.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van de vroedschap, 1721-1733"
+    ]
+  },
+  "navDate": "1721-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208608.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vroedschap, 1495-1795"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BB76FE0434B04646A2BA630A96E54CBE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "181. 1721-1728, 1721-1728"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BB76FE0434B04646A2BA630A96E54CBE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1721-1728, 1721-1728"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0005232496CC440FA6579C3B7BB9B576",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "182. 1729-1733, 1729-1733"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0005232496CC440FA6579C3B7BB9B576",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1729-1733, 1729-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

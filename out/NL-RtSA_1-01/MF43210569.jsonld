@@ -1,0 +1,290 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210569.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Wena"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210542.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bijzondere eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FDEFA2A6DEFA49DEB0BAFCD56042A651",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1529. Inventaris van het loket 14a 'Het Hoff van Wena'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FDEFA2A6DEFA49DEB0BAFCD56042A651",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van het loket 14a 'Het Hoff van Wena'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/488A313D624C4302BC281A7446C2F0BD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1535. Akte van verkoop door Jacob van Almonde aan de stad van de hofstede Wena ten noorden van de stad, begrensd door Schie en Rotte, leenroerig aan de graven van Holland als heren van Putten, groot 7 morgen, 1590-1591"
+        ]
+      },
+      "navDate": "1590-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/488A313D624C4302BC281A7446C2F0BD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door Jacob van Almonde aan de stad van de hofstede Wena ten noorden van de stad, begrensd door Schie en Rotte, leenroerig aan de graven van Holland als heren van Putten, groot 7 morgen, 1590-1591"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F3682DCDB1664A8CA1AC8A71BF55C8DB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1536. Stukken betreffende het ontslag uit het leenverband van de hofstede Wena ten behoeve van de stad Rotterdam, 1591-1611"
+        ]
+      },
+      "navDate": "1591-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F3682DCDB1664A8CA1AC8A71BF55C8DB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het ontslag uit het leenverband van de hofstede Wena ten behoeve van de stad Rotterdam, 1591-1611"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/114462CD9AA94833B2167D69B7F73A3F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1537. Accoord tussen de stad en Pieter de Hinoiosa, president van het Hof van Holland, als man en voogd van Elizabeth van Almonde, universeel erfgenaam van Jacob van Almonde, waarbij de stad de wederpartij erkent in haar dominium directum van de hofstede van Wena onder betaling van een jaarlijkse erfpacht van 240 gulden 12 stuivers en waarbij de wederpartij afstand doet van ieder recht tot uitoefening van jurisdictie over Wena, 1610"
+        ]
+      },
+      "navDate": "1610-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/114462CD9AA94833B2167D69B7F73A3F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Accoord tussen de stad en Pieter de Hinoiosa, president van het Hof van Holland, als man en voogd van Elizabeth van Almonde, universeel erfgenaam van Jacob van Almonde, waarbij de stad de wederpartij erkent in haar dominium directum van de hofstede van Wena onder betaling van een jaarlijkse erfpacht van 240 gulden 12 stuivers en waarbij de wederpartij afstand doet van ieder recht tot uitoefening van jurisdictie over Wena, 1610"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CF42032530D54457A5C469AABEFD1B23",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1538. Akte verleden voor schepenen van Rotterdam houdende transport van het dominium directum over de hofstede Wena door jonkheer Abel van Hesse, erfgenaam van Johan Van Hesse, aan de stad Rotterdam, 1661, met kwitantie en retroacta van 1620 en (1635/38)"
+        ]
+      },
+      "navDate": "1620-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CF42032530D54457A5C469AABEFD1B23",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte verleden voor schepenen van Rotterdam houdende transport van het dominium directum over de hofstede Wena door jonkheer Abel van Hesse, erfgenaam van Johan Van Hesse, aan de stad Rotterdam, 1661, met kwitantie en retroacta van 1620 en (1635/38)"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1AE13F222A16442FB25CA2D29164DC14",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1539. Akte van prolongatie door de stad van de verhuur van een perceel op Wena aan Jan Jaspersz. van Goutvelt en zijn actie verkrijgenden voor 36 jaar, 1603-1616"
+        ]
+      },
+      "navDate": "1603-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1AE13F222A16442FB25CA2D29164DC14",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van prolongatie door de stad van de verhuur van een perceel op Wena aan Jan Jaspersz. van Goutvelt en zijn actie verkrijgenden voor 36 jaar, 1603-1616"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C7E4586276649A49A774111F6601BBE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1540. Akte van verhuur van een perceel gelegen tussen de Delftse Poort en het Hofpoortje aan Claes Gommersz. timmerman voor 9 jaar, 1609-1617"
+        ]
+      },
+      "navDate": "1609-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C7E4586276649A49A774111F6601BBE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur van een perceel gelegen tussen de Delftse Poort en het Hofpoortje aan Claes Gommersz. timmerman voor 9 jaar, 1609-1617"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/135ADF94C56C4EB5AA189FCCB79C7A2A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1541. Memorie over de raamgronden op het gebied van Wena met nadere aantekeningen, 1730"
+        ]
+      },
+      "navDate": "1730-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/135ADF94C56C4EB5AA189FCCB79C7A2A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie over de raamgronden op het gebied van Wena met nadere aantekeningen, 1730"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3FF9DB437F0E4877ABAA38FF6432E11C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1542. Akten van verhuur van gronden buiten de Hofpoort in de Hof van Wena als raamgronden, 1746-1807"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3FF9DB437F0E4877ABAA38FF6432E11C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van gronden buiten de Hofpoort in de Hof van Wena als raamgronden, 1746-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/555A576D896C4D2195ABD52607553C4B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1543. Stukken betreffende de verhuur der raamgronden, 1764-1806"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/555A576D896C4D2195ABD52607553C4B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de verhuur der raamgronden, 1764-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BBD0AAAEBBE048AABF8222498B486AE1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1544. Rapporten van de hoofdlieden en opzienders der droogramen over de gebruikssituatie, 1756-1808"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BBD0AAAEBBE048AABF8222498B486AE1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rapporten van de hoofdlieden en opzienders der droogramen over de gebruikssituatie, 1756-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

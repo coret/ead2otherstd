@@ -1,0 +1,78 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210812.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Financiële administratie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210790.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bleiswijk"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210813.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van het ambacht Bleiswijk, 1704-1792"
+        ]
+      },
+      "navDate": "1704-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210819.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van het mei- en herfstschot en van het karngeld of de binnenlandse kosten, 1703-1771"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210824.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van het lastgeld op de turf, 1689-1771"
+        ]
+      },
+      "navDate": "1689-01-01T00:00:00Z"
+    }
+  ]
+}

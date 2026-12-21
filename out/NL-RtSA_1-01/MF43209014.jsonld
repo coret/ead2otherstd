@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209014.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Overeenkomsten en attestaties"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208908.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Burgemeesteren en opvolgers"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/150075C1A2784B37AAE81065B60781FA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "359. Register van akten in origineel en in afschrift, houdende overeenkomsten van de stad met derden, 'Recueil van contracten en conventiën', 1644-1706"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/150075C1A2784B37AAE81065B60781FA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van akten in origineel en in afschrift, houdende overeenkomsten van de stad met derden, 'Recueil van contracten en conventiën', 1644-1706"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FEFFF03739244F5882CA74A0145433FE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "360. Protokol van door burgemeesteren aan particulieren verstrekte certificaten en attestaties betreffende poorterschap, inwoning, eigendom en fabrikaat, 1739-1812"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FEFFF03739244F5882CA74A0145433FE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Protokol van door burgemeesteren aan particulieren verstrekte certificaten en attestaties betreffende poorterschap, inwoning, eigendom en fabrikaat, 1739-1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

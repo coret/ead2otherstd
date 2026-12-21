@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211327.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211313.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Economische zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A4A2D01A7E424706A4EFAAD8CC1C356E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2035. Inventaris van de loketten 26 en 27 a en b, 'commercie, neringen, manufacturen etc.', begin en midden 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A4A2D01A7E424706A4EFAAD8CC1C356E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van de loketten 26 en 27 a en b, 'commercie, neringen, manufacturen etc.', begin en midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F4C3C154DCD94C619CF1856FB9E9084E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2038. Akte houdende de afspraak tussen de steden Delft, Rotterdam, Schiedam en den Briel dat zij geen vrijheden in de grafelijke tolheffing te Geervliet en Gouda zullen toelaten en dat zij zich met name verzetten tegen een tol op goederen de Maas inkomend van zee en vice versa, 1579"
+        ]
+      },
+      "navDate": "1579-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F4C3C154DCD94C619CF1856FB9E9084E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende de afspraak tussen de steden Delft, Rotterdam, Schiedam en den Briel dat zij geen vrijheden in de grafelijke tolheffing te Geervliet en Gouda zullen toelaten en dat zij zich met name verzetten tegen een tol op goederen de Maas inkomend van zee en vice versa, 1579"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/18A5DB9198C7406CA6050486450E7D3A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2039. Resoluties van het college van commissarissen voor de handel, 1677-1683"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/18A5DB9198C7406CA6050486450E7D3A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resoluties van het college van commissarissen voor de handel, 1677-1683"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B538D627E004476D8D2B3B6363DF6E09",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2040. Concept-resoluties en enkele losse stukken, 1678"
+        ]
+      },
+      "navDate": "1678-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B538D627E004476D8D2B3B6363DF6E09",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concept-resoluties en enkele losse stukken, 1678"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

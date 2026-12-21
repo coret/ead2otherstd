@@ -1,0 +1,188 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210702.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210701.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Heerlijke goederen en rechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210703.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van burgemeesteren ten aanzien van de heerlijkheden de stad in eigendom toebehorende, 1705-1849"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210708.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met de benoemingen van dorpsfunctionarissen in deze heerlijkheden, 1592-1826"
+        ]
+      },
+      "navDate": "1592-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210714.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verbalen van door burgemeesters als gecommitteerden voor de verschillende heerlijkheden verrichte handelingen, voornamelijk het afhoren van rekeningen, alsmede van enige door hen gevoerde besprekingen met burgemeesters van Delft, 1676-1686"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6F61140D1AF140A6A403037877DFFFB0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1612. Instructie voor de gecommitteerden tot de zaken der ambachtsheerlijkheden, 1701"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6F61140D1AF140A6A403037877DFFFB0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructie voor de gecommitteerden tot de zaken der ambachtsheerlijkheden, 1701"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CB263CBBCE6F473A87C651E2BCE8D372",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1613. Inventarissen van de loketten 9 t/m 17, heerlijke goederen, 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CB263CBBCE6F473A87C651E2BCE8D372",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van de loketten 9 t/m 17, heerlijke goederen, 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F5A2063DEEDA4511ADA2DAC61F4B4C13",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1614. Aantekeningen van de hand van secretaris J. van Belle over de stads-heerlijkheden, ca. 1750, alsmede ambtelijke aantekeningen van ca. 1790-1820"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F5A2063DEEDA4511ADA2DAC61F4B4C13",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen van de hand van secretaris J. van Belle over de stads-heerlijkheden, ca. 1750, alsmede ambtelijke aantekeningen van ca. 1790-1820"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/872EE73672BB4C329B44503112141851",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1615. Stukken betreffende de staving van de eigendom van heerlijkheden en heerlijke goederen, 1796-1799"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/872EE73672BB4C329B44503112141851",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de staving van de eigendom van heerlijkheden en heerlijke goederen, 1796-1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/43627B01105F4FECB8D4EE58A3A732DF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1617. Request van de kerkeraden in een aantal Rotterdamse ambachtsheerlijkheden om intrekking van een besluit van burgemeesteren dat te beroepen predikanten in Rotterdam moeten preken alvorens approbatie verleend wordt, 1749"
+        ]
+      },
+      "navDate": "1749-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/43627B01105F4FECB8D4EE58A3A732DF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van de kerkeraden in een aantal Rotterdamse ambachtsheerlijkheden om intrekking van een besluit van burgemeesteren dat te beroepen predikanten in Rotterdam moeten preken alvorens approbatie verleend wordt, 1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210982.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verwerving en leenverband"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210973.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Cool"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE0C24A6AE7946308C1D71042B7593FA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1791. Akte van verkoop door jonker Jacob van Almonde Abrahamsz. aan de stad Rotterdam van de ambachtsheerlijkheid Beukelsdijk, Blommersdijk en Cool (in het vervolg Cool te noemen), 1596"
+        ]
+      },
+      "navDate": "1596-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE0C24A6AE7946308C1D71042B7593FA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door jonker Jacob van Almonde Abrahamsz. aan de stad Rotterdam van de ambachtsheerlijkheid Beukelsdijk, Blommersdijk en Cool (in het vervolg Cool te noemen), 1596"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210983.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van belening door de Staten van Holland van de stad Rotterdam met het ambacht Cool, 1612-1789"
+        ]
+      },
+      "navDate": "1612-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/263343B5F3BB453886CD0B811372D23E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1804. Akte van de Staten van Holland van reliëf van verzuimde leenverheffing voor de stad Rotterdam als ambachtsheer van Cool, 1788-1789"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/263343B5F3BB453886CD0B811372D23E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van de Staten van Holland van reliëf van verzuimde leenverheffing voor de stad Rotterdam als ambachtsheer van Cool, 1788-1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4AF7D12B856B40C19240C280CCC788FF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1805. Afschriften van de koop- en leenakten van Cool van 1596, ca. 1700 en gewaarmerkte extracten uit het repertorium D en register Hoge Overheid C van de Leenkamer van Holland van akten met betrekking tot Cool (1395 -1686), 1696"
+        ]
+      },
+      "navDate": "1395-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4AF7D12B856B40C19240C280CCC788FF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Afschriften van de koop- en leenakten van Cool van 1596, ca. 1700 en gewaarmerkte extracten uit het repertorium D en register Hoge Overheid C van de Leenkamer van Holland van akten met betrekking tot Cool (1395 -1686), 1696"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

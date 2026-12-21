@@ -1,0 +1,220 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209156.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stedelijke keuren en verordeningen ter publicatie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208897.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Dagelijks bestuur"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209157.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Register, houdende stedelijke keuren van ca. 1400 en ouder, aangelegd begin 15de eeuw, met aanvullingen en wijzigingen tot ca. 1470, 'Het perkamenten register van keuren'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/13C32BFE41E54D7E80997337BC0346A8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "493. Register houdende verdere stedelijke keuren, 'Supplement op het perkamenten register', 1457-1483"
+        ]
+      },
+      "navDate": "1457-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/13C32BFE41E54D7E80997337BC0346A8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende verdere stedelijke keuren, 'Supplement op het perkamenten register', 1457-1483"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/88CDC0D73DC9491EA3DF65DB66D3F519",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "494. Register van stedelijke keuren, midden 16de eeuw"
+        ]
+      },
+      "navDate": "1540-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/88CDC0D73DC9491EA3DF65DB66D3F519",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van stedelijke keuren, midden 16de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209164.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke keuren, vastgesteld 1638-1716, ca. 1675-1720, gedrukte exemplaren"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A2AE5D0FFAC8400691FEA8F0AB2C9D4D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "500. Tafels op de oude (geschreven) en nieuwe (gedrukte) keurboeken, met lijsten van keuren die niet in één van beide series voorkomen, 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A2AE5D0FFAC8400691FEA8F0AB2C9D4D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Tafels op de oude (geschreven) en nieuwe (gedrukte) keurboeken, met lijsten van keuren die niet in één van beide series voorkomen, 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BE25244E0A614F88B739584AD9294A89",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "501. Register met extracten uit de resoluties der verschillende colleges met aantekeningen van genomen besluiten ten aanzien van de uitgave van een nieuwe algemene stadskeur, 1709-1720"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BE25244E0A614F88B739584AD9294A89",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register met extracten uit de resoluties der verschillende colleges met aantekeningen van genomen besluiten ten aanzien van de uitgave van een nieuwe algemene stadskeur, 1709-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209170.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers, houdende de nieuwe algemene keur, 1720"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209174.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Register van geldende keuren samengevat in één algemene keur, gedrukt ca. 1730, met aanvullingen vanaf die datum tot 1810, met index (geschreven) op de eerste serie, 1730-1810"
+        ]
+      },
+      "navDate": "1730-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/04AA6369C66248999D255AC7984F701A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "530. Lijst van keuren, die zich bevonden hebben in een niet meer aanwezig pakket, en lopend van 1752-1777, 1780"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/04AA6369C66248999D255AC7984F701A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van keuren, die zich bevonden hebben in een niet meer aanwezig pakket, en lopend van 1752-1777, 1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F9A0380841548599484670CCDA581DB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "531. Stukken betreffende de inhoud van de ordonnantiekast, de te drukken ordonnanties en een gebruiksaanwijzing voor de hele serie, 1794"
+        ]
+      },
+      "navDate": "1794-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F9A0380841548599484670CCDA581DB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de inhoud van de ordonnantiekast, de te drukken ordonnanties en een gebruiksaanwijzing voor de hele serie, 1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

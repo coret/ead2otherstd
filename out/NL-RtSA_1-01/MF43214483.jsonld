@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214483.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "'Notulen van de Fabricage'. Notulen van fabriekmeesters, 1758-1855"
+    ]
+  },
+  "navDate": "1758-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214482.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E240F2DA9E154523B97294F97B30E16E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4588. 1758 mei 1-1772, 1758-1772"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E240F2DA9E154523B97294F97B30E16E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1758 mei 1-1772, 1758-1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210774.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de verpondingen, het morgengeld en de binnenlandse kosten van Benthuizen, 1703-1791"
+    ]
+  },
+  "navDate": "1703-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210773.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële administratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/26B31F792DB14920966BE18E7BA70449",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1658. 1703-1718, 1703-1718"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/26B31F792DB14920966BE18E7BA70449",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1703-1718, 1703-1718"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9EA3BEA9FC56472FA8329ED181D3B9E9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1659. 1719-1738, 1719-1738"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9EA3BEA9FC56472FA8329ED181D3B9E9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1719-1738, 1719-1738"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3E7853FDE242468699F185525DDA5818",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1660. 1739-1751, 1739-1751"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3E7853FDE242468699F185525DDA5818",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1739-1751, 1739-1751"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F8508BF78AC945C9B6D72595EB46F035",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1661. 1752-1791, 1752-1791"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F8508BF78AC945C9B6D72595EB46F035",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1752-1791, 1752-1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

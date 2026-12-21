@@ -1,0 +1,120 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212686.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De stadsrekeningen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212685.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/164D952D9B5B4A55BA21F48714DCA8A9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3085. Rekening van de raadsluiden Ghijsbrecht Willemsz. van Hamert en Hughe Nachtegaelszoon, 1426-1427"
+        ]
+      },
+      "navDate": "1426-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/164D952D9B5B4A55BA21F48714DCA8A9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening van de raadsluiden Ghijsbrecht Willemsz. van Hamert en Hughe Nachtegaelszoon, 1426-1427"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212687.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de tresorier ordinaris, 1644-1700"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212740.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de tresorier ordinaris, 1679-1700"
+        ]
+      },
+      "navDate": "1679-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212817.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de tresorier extra-ordinaris, 1674-1700"
+        ]
+      },
+      "navDate": "1674-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212840.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de tresoriers over de jaren 1701-1716"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212861.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de commiezen der Stadsthesaurie, 1717-1810"
+        ]
+      },
+      "navDate": "1717-01-01T00:00:00Z"
+    }
+  ]
+}

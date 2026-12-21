@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211729.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Contract tussen Maximiliaan van Cruiningen als heer van Hazerswoude en de stad Rotterdam voor een vrije doorvaart door het ambacht tot in de Rijn, 1590"
+    ]
+  },
+  "navDate": "1590-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211728.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hazerswoude"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/567BC6EBE0E34908A97D2E5C6CEA4AB7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2366. Voorlopige akte van overeenkomst, 1590 april, 1590"
+        ]
+      },
+      "navDate": "1590-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/567BC6EBE0E34908A97D2E5C6CEA4AB7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Voorlopige akte van overeenkomst, 1590 april, 1590"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

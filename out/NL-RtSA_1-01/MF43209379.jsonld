@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209379.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Aantekeningen uit de resoluties van vroedschap, burgemeesteren en Weth, alsmede uit de requesten aan de Weth, alphabetisch geordend op onderwerp, over de jaren 1574-1720, aangelegd ca. 1705"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209378.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Aantekenboeken der secretarissen en archiefinventarissen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/10B409F02D18464984DDF100F080A740",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "694. Vroedschap A-D, 1574-1720, ca. 1705"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/10B409F02D18464984DDF100F080A740",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vroedschap A-D, 1574-1720, ca. 1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ED2B9F938FB04F11B7A7B40F6399DEE0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "695. Vroedschap E-P, 1574-1720, ca. 1705"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ED2B9F938FB04F11B7A7B40F6399DEE0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vroedschap E-P, 1574-1720, ca. 1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/948650E2B64E4CB9B18623044523D56F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "696. Vroedschap R-W, 1574-1720, ca. 1705"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/948650E2B64E4CB9B18623044523D56F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vroedschap R-W, 1574-1720, ca. 1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C14EA3D5F0F64890B2315E00578CC765",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "697. Burgemeesteren, 1574-1720, ca. 1705"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C14EA3D5F0F64890B2315E00578CC765",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Burgemeesteren, 1574-1720, ca. 1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C7C59ACE09964CC2AC87EE2014C95FFC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "698. Res. Weth A-N., 1574-1720, ca. 1705"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C7C59ACE09964CC2AC87EE2014C95FFC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Res. Weth A-N., 1574-1720, ca. 1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F221E3EBCF5E4D7F88EB737B27242B62",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "699. Res. Weth P-IJ, 1574-1720, ca. 1705"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F221E3EBCF5E4D7F88EB737B27242B62",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Res. Weth P-IJ, 1574-1720, ca. 1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

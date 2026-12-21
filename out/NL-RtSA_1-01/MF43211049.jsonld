@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211049.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van belening van sterfmannen voor de stad Rotterdam door de Staten van Holland en West-Friesland met het huis en de ambachtsheerlijkheid van Kralingen, 1669-1792"
+    ]
+  },
+  "navDate": "1669-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211040.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verwerving, leenverband en begrenzing"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76BD6C315DB3437DB766320A6AEDB2EF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1843. Belening van Thomas Punt, 1669, met afschrift ca. 1700, 1669-1700"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76BD6C315DB3437DB766320A6AEDB2EF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Thomas Punt, 1669, met afschrift ca. 1700, 1669-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B8F5711D1FA54FF797CF223C351E45DF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1844. Belening van Leonard van Naerssen1674, met afschrift eind 17de eeuw, 1674-1676"
+        ]
+      },
+      "navDate": "1674-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B8F5711D1FA54FF797CF223C351E45DF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Leonard van Naerssen1674, met afschrift eind 17de eeuw, 1674-1676"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8EC54505F354411899AD25768734D13E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1845. Belening van Mr. Jacob Muys de Brauw, 1683, met afschrift (18de eeuw) en bijlage (specificatie/kwitantie leenrechten), 1683"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8EC54505F354411899AD25768734D13E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Mr. Jacob Muys de Brauw, 1683, met afschrift (18de eeuw) en bijlage (specificatie/kwitantie leenrechten), 1683"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7F1A55043C3B43DD8279F2EF4506691A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1846. Belening van Mr. Franco du Bois, 1703, met afschrift 18de eeuw, 1703"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7F1A55043C3B43DD8279F2EF4506691A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Mr. Franco du Bois, 1703, met afschrift 18de eeuw, 1703"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

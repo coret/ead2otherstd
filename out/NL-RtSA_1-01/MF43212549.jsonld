@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212549.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Ter zee"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212539.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Militaire zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F05939DE34AB468593468A45B6365178",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3018. Stukken betreffende de zeezaken en de Admiraliteit op de Maze (1586-1750), 1600-1750"
+        ]
+      },
+      "navDate": "1600-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F05939DE34AB468593468A45B6365178",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de zeezaken en de Admiraliteit op de Maze (1586-1750), 1600-1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/62E8EB9422FD4764ACB2016BFB8B9EC7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3019. Lijst van personen gevaren hebbend op Rotterdamse schepen die gevangen zitten in Spanje, Indië en andere gebieden van de koning van Spanje of die als vermist zijn aangegeven, 1608"
+        ]
+      },
+      "navDate": "1608-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/62E8EB9422FD4764ACB2016BFB8B9EC7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van personen gevaren hebbend op Rotterdamse schepen die gevangen zitten in Spanje, Indië en andere gebieden van de koning van Spanje of die als vermist zijn aangegeven, 1608"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/98303CC67B5F45BEBF73EA4891153495",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3020. Akte van overeenkomst tussen Delft, Dordrecht en Rotterdam over de vervulling bij tourbeurt van de plaats in de Admiraliteit van Middelburg, toekomende Hollands Zuiderkwartier, 1641"
+        ]
+      },
+      "navDate": "1641-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/98303CC67B5F45BEBF73EA4891153495",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van overeenkomst tussen Delft, Dordrecht en Rotterdam over de vervulling bij tourbeurt van de plaats in de Admiraliteit van Middelburg, toekomende Hollands Zuiderkwartier, 1641"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D7553BDBF9EA4DB5B8CB6E2B7E99AA2B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3021. Stukken betreffende de uitrusting van 7 oorlogsschepen door de Maassteden Dordrecht, Delft, Rotterdam, Schiedam en Den Briel, 1652"
+        ]
+      },
+      "navDate": "1652-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D7553BDBF9EA4DB5B8CB6E2B7E99AA2B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de uitrusting van 7 oorlogsschepen door de Maassteden Dordrecht, Delft, Rotterdam, Schiedam en Den Briel, 1652"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5AD1703F19674D5CBC6E5A037B44BB63",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3022. Aantekeningen over het verbod om buiten consent van de Staten-Generaal en de Staten van Holland dienst te nemen bij vreemde mogendheden of bij buitenlandse koopvaardij- en vissersschepen, 1734"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5AD1703F19674D5CBC6E5A037B44BB63",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen over het verbod om buiten consent van de Staten-Generaal en de Staten van Holland dienst te nemen bij vreemde mogendheden of bij buitenlandse koopvaardij- en vissersschepen, 1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CB62023D5F1644B687F88ACC0A10EFC9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3023. Lijst met beschrijving van plakaten, orders etc. zowel van de Staten-Generaal als van de Admiraliteit op de Maze betreffende zeezaken over de periode van 1591-1680, 1591-1680"
+        ]
+      },
+      "navDate": "1591-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CB62023D5F1644B687F88ACC0A10EFC9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst met beschrijving van plakaten, orders etc. zowel van de Staten-Generaal als van de Admiraliteit op de Maze betreffende zeezaken over de periode van 1591-1680, 1591-1680"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

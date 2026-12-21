@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212840.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de tresoriers over de jaren 1701-1716"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212686.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De stadsrekeningen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B199476FE6914A2A8468ECE8C61CB01F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3239. 1707, 1707"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B199476FE6914A2A8468ECE8C61CB01F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1707, 1707"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/10684BF883F040988F035224F01E68CB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3240. 1708, 1708"
+        ]
+      },
+      "navDate": "1708-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/10684BF883F040988F035224F01E68CB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1708, 1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BE3FFD59A1CC472DBBE6D896E99E31E6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3241. 1709, 1709"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BE3FFD59A1CC472DBBE6D896E99E31E6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1709, 1709"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BD46FFC0C52D4A2DA3076814E7DC0A56",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3242. 1710, 1710"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BD46FFC0C52D4A2DA3076814E7DC0A56",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1710, 1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A9EA8C528C2E4CFD9979C94B274D28FE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3248. 1716, 1716"
+        ]
+      },
+      "navDate": "1716-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A9EA8C528C2E4CFD9979C94B274D28FE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1716, 1716"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

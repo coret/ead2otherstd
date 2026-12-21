@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210714.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verbalen van door burgemeesters als gecommitteerden voor de verschillende heerlijkheden verrichte handelingen, voornamelijk het afhoren van rekeningen, alsmede van enige door hen gevoerde besprekingen met burgemeesters van Delft, 1676-1686"
+    ]
+  },
+  "navDate": "1676-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210702.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B4B1EB93361C4AEBBD609586D02D6351",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1610. Verbalen van door burgemeesters als gecommitteerden voor de verschillende heerlijkheden verrichte handelingen, voornamelijk het afhoren van rekeningen, alsmede van enige door hen gevoerde besprekingen met burgemeesters van Delft, 1676-1686"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B4B1EB93361C4AEBBD609586D02D6351",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verbalen van door burgemeesters als gecommitteerden voor de verschillende heerlijkheden verrichte handelingen, voornamelijk het afhoren van rekeningen, alsmede van enige door hen gevoerde besprekingen met burgemeesters van Delft, 1676-1686"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0921C60CA58A49529CBA48C23A0176B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1611. Verbalen van door burgemeesters als gecommitteerden voor de verschillende heerlijkheden verrichte handelingen, voornamelijk het afhoren van rekeningen, alsmede van enige door hen gevoerde besprekingen met burgemeesters van Delft, 1676-1686"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0921C60CA58A49529CBA48C23A0176B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verbalen van door burgemeesters als gecommitteerden voor de verschillende heerlijkheden verrichte handelingen, voornamelijk het afhoren van rekeningen, alsmede van enige door hen gevoerde besprekingen met burgemeesters van Delft, 1676-1686"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

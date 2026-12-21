@@ -1,0 +1,290 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211601.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De weg naar Overschie en de tol daarop"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211600.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Wegen en binnenvaarten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5428C930669E4F45863D2E8E4762B415",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2263. Inventaris van het loket 16 B 'De rijweg van de Heul tot de Schans te Overschie', aangelegd begin 18de eeuw, 1780"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5428C930669E4F45863D2E8E4762B415",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van het loket 16 B 'De rijweg van de Heul tot de Schans te Overschie', aangelegd begin 18de eeuw, 1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BCB84AAAE1824BD8B0061DC38373573D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2264. Inventaris van het loket 25 'de vaart door Overschie en de weg daarbenevens', begin en midden 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BCB84AAAE1824BD8B0061DC38373573D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van het loket 25 'de vaart door Overschie en de weg daarbenevens', begin en midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/962191A4F4F84CF7A7EBB7627BAC426C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2266. Uitspraken van hoogheemraden van Schieland in de kwestie tussen Rotterdam en het bestuur van de nieuwe Spaanse Polder over het onderhoud van de kade van de Bildersheul tot Overschie langs de nieuwe vaart, waarover proces is geweest tussen Delft en Rotterdam,(1514-1515) afschrift, midden 16de eeuw"
+        ]
+      },
+      "navDate": "1514-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/962191A4F4F84CF7A7EBB7627BAC426C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Uitspraken van hoogheemraden van Schieland in de kwestie tussen Rotterdam en het bestuur van de nieuwe Spaanse Polder over het onderhoud van de kade van de Bildersheul tot Overschie langs de nieuwe vaart, waarover proces is geweest tussen Delft en Rotterdam,(1514-1515) afschrift, midden 16de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/32D8DB3F47114AF8894D7E598AEA754C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2267. Akte houdende overeenkomst, gesloten voor schepenen van Rotterdam tussen de stad en Adriaan Willemsz. van der Chijs, met betrekking tot het gebruik voor het verkeer van en naar Rotterdam, van de zuidwestzijde van de zogenaamde Trekkade aan de Schie vanaf de Schans aan de Bildersheul tot en met de houten brug in Overschie, waarbij Van der Chijs in het eigendom van de kade en enkele rietvelden gesteld wordt, onder verplichting van onderhoud en met het recht van tolheffing, 1595, met gewaarmerkt afschrift van 1639 van een vidimus van dit contract van 1610"
+        ]
+      },
+      "navDate": "1595-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/32D8DB3F47114AF8894D7E598AEA754C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst, gesloten voor schepenen van Rotterdam tussen de stad en Adriaan Willemsz. van der Chijs, met betrekking tot het gebruik voor het verkeer van en naar Rotterdam, van de zuidwestzijde van de zogenaamde Trekkade aan de Schie vanaf de Schans aan de Bildersheul tot en met de houten brug in Overschie, waarbij Van der Chijs in het eigendom van de kade en enkele rietvelden gesteld wordt, onder verplichting van onderhoud en met het recht van tolheffing, 1595, met gewaarmerkt afschrift van 1639 van een vidimus van dit contract van 1610"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B6545318B14E45A487AEF61BBAEB995E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2268. Ordonnantie voor de toltarieven op de Trekkade, 1629"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B6545318B14E45A487AEF61BBAEB995E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnantie voor de toltarieven op de Trekkade, 1629"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/12475F17BF4E46B7A26F27F5B8BB66B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2269. Akte van transport, voor de colleges van Rotterdam en Cool gezamenlijk, van de tol op de Schiekade aan de stad Rotterdam, na openbare verkoop bij executie uit de boedel van Joachim Oudaen, 1676"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/12475F17BF4E46B7A26F27F5B8BB66B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport, voor de colleges van Rotterdam en Cool gezamenlijk, van de tol op de Schiekade aan de stad Rotterdam, na openbare verkoop bij executie uit de boedel van Joachim Oudaen, 1676"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E7A1DE2F67124287A841EC715E897152",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2270. Request aan hoogheemraden van Schieland, met appointement voor het bestraten van de weg buiten de Delftse Poort tot de Heul en het verbreden van het Coolse Heulbruggetje (1693), 1693"
+        ]
+      },
+      "navDate": "1693-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E7A1DE2F67124287A841EC715E897152",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request aan hoogheemraden van Schieland, met appointement voor het bestraten van de weg buiten de Delftse Poort tot de Heul en het verbreden van het Coolse Heulbruggetje (1693), 1693"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/31937BC179AB4FAAB890B0B08B40A9DA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2271. Akte houdende de condities waarop Arent Pinacker de pacht van de tol tot aan de Schiekade voor zes jaar aanneemt, 1716"
+        ]
+      },
+      "navDate": "1716-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/31937BC179AB4FAAB890B0B08B40A9DA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende de condities waarop Arent Pinacker de pacht van de tol tot aan de Schiekade voor zes jaar aanneemt, 1716"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9416231AA6C941C186448F9B2BAAFFB0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2272. Akte van verpachting van de tol aan de Schiekade aan Leendert Verbrugge voor 10 jaar, 1752"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9416231AA6C941C186448F9B2BAAFFB0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verpachting van de tol aan de Schiekade aan Leendert Verbrugge voor 10 jaar, 1752"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/01C756FBF37C40F5BBC591AEFE59A997",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2273. Aantekeningen van secretaris J. van Belle uit de resoluties van de vroedschap met betrekking tot de weg vanuit de stad tot de Schans, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/01C756FBF37C40F5BBC591AEFE59A997",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen van secretaris J. van Belle uit de resoluties van de vroedschap met betrekking tot de weg vanuit de stad tot de Schans, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9D6AA702FD6E4184A43D1A09CF817270",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2274. Stukken betreffende het gezamenlijke onderhoud van de Overschiese Rijweg van de Schans tot in het dorp van Overschie door Schiedam en Rotterdam, 1786-1808"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9D6AA702FD6E4184A43D1A09CF817270",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het gezamenlijke onderhoud van de Overschiese Rijweg van de Schans tot in het dorp van Overschie door Schiedam en Rotterdam, 1786-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

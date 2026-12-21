@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211147.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Recht op dijk en sluizen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE5FB6FB54364397B175B049B8568CEE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1914. Vidimus door Klaas van der Stege, pastoor van Rotterdam, van een akte van Albrecht hertog van Beieren anno 1384, houdende bevel aan de Hoogheemraden van Schieland om Oedsier van Kralingen niet te verkorten in zijn recht, dijk en sluis in het ambacht te gebruiken, 1425-1700"
+        ]
+      },
+      "navDate": "1425-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE5FB6FB54364397B175B049B8568CEE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vidimus door Klaas van der Stege, pastoor van Rotterdam, van een akte van Albrecht hertog van Beieren anno 1384, houdende bevel aan de Hoogheemraden van Schieland om Oedsier van Kralingen niet te verkorten in zijn recht, dijk en sluis in het ambacht te gebruiken, 1425-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3096422950094E7DB5320FE331B4F113",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1915. Akte van verhuur van de dijkzetting van de Hoge Zeedijk van Rotterdam tot Capelle door de regering van Rotterdam aan Ary Cornelisse Schenk, 1710"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3096422950094E7DB5320FE331B4F113",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur van de dijkzetting van de Hoge Zeedijk van Rotterdam tot Capelle door de regering van Rotterdam aan Ary Cornelisse Schenk, 1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

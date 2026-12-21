@@ -1,0 +1,224 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211173.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Functionarissen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211172.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het bestuur van het ambacht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F43B189C6DF46529B86E7D49BAFA739",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1934. Keur betreffende het salaris van schout, secretaris en bode, vastgesteld door W. van Alpen als voogd van Johan du Faget, 1666"
+        ]
+      },
+      "navDate": "1666-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F43B189C6DF46529B86E7D49BAFA739",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Keur betreffende het salaris van schout, secretaris en bode, vastgesteld door W. van Alpen als voogd van Johan du Faget, 1666"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C4423FDC99E748039A8DEBF930A515F2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1935. Instructies voor schout en secretaris, van de regering van Rotterdam, 1721-1746"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C4423FDC99E748039A8DEBF930A515F2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructies voor schout en secretaris, van de regering van Rotterdam, 1721-1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C1B89D91839F4407A96C512D8E0C37AD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1937. Akte van aanstelling van Willem Hendrik Schultz van Hagen tot schout en rentmeester/stadhouder van de lenen van Kralingen, door de regering van Rotterdam, 1721"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C1B89D91839F4407A96C512D8E0C37AD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanstelling van Willem Hendrik Schultz van Hagen tot schout en rentmeester/stadhouder van de lenen van Kralingen, door de regering van Rotterdam, 1721"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/02FB1A6CD1BF41389A37F42EB93710F2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1938. Akte van aanstelling van Dirk Cornelis van der Staal als secretaris door de regering van Rotterdam, 1724"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/02FB1A6CD1BF41389A37F42EB93710F2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanstelling van Dirk Cornelis van der Staal als secretaris door de regering van Rotterdam, 1724"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5DA794CA08524158947A63DEB49C53F9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1939. Stukken betreffende verantwoording aan de regering van Rotterdam van recognities van schout/burgemeester en secretaris (ingevolge de artikelen 13 en 14 van het Reglement op het bestuur ten plattelande 1825, en resolutie van de raad d.d. 3.1.1838), 1839-1847"
+        ]
+      },
+      "navDate": "1825-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5DA794CA08524158947A63DEB49C53F9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende verantwoording aan de regering van Rotterdam van recognities van schout/burgemeester en secretaris (ingevolge de artikelen 13 en 14 van het Reglement op het bestuur ten plattelande 1825, en resolutie van de raad d.d. 3.1.1838), 1839-1847"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3399EBBBB5504EF1AB6ECF5C952535E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1940. Stukken betreffende een proces voor het Hof van Holland en de Hoge Raad tussen W. van Alphen als voogd van de ambachtsheer enerzijds, en Dirk Cornelisz. Coel c.s. anderzijds over het recht om zonder voorafgaande voordracht dorpsregenten te benoemen, 1667"
+        ]
+      },
+      "navDate": "1667-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3399EBBBB5504EF1AB6ECF5C952535E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces voor het Hof van Holland en de Hoge Raad tussen W. van Alphen als voogd van de ambachtsheer enerzijds, en Dirk Cornelisz. Coel c.s. anderzijds over het recht om zonder voorafgaande voordracht dorpsregenten te benoemen, 1667"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E24F2474A0AF490CB55CB7AAF8B90177",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1941. Request van ingezetenen en ingelanden van Kralingen aan de regering van Rotterdam tot continuatie van het huidige regentenbestuur, 1769"
+        ]
+      },
+      "navDate": "1769-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E24F2474A0AF490CB55CB7AAF8B90177",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van ingezetenen en ingelanden van Kralingen aan de regering van Rotterdam tot continuatie van het huidige regentenbestuur, 1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/78475C7F2B4449F19CA17BF196B2B04B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1942. Lijst houdende voordracht tot benoeming van ambachtsbewaarders, schepenen, turfmeters, kerkmeesters en kroosheemraden, 1792"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/78475C7F2B4449F19CA17BF196B2B04B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst houdende voordracht tot benoeming van ambachtsbewaarders, schepenen, turfmeters, kerkmeesters en kroosheemraden, 1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

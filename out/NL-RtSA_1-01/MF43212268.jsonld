@@ -1,0 +1,68 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212268.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kerkelijke armenzorg en liefdadigheid"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212236.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Sociale en caritatieve aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212302.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De waalse, schotse en engelse diakonieen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212307.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Overige armbezorgers"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

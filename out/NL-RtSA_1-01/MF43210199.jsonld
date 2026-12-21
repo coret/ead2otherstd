@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210199.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Mandementen van cessie van de Hoge Raad van Holland, Zeeland en West-Friesland en van het Hof van Justitie van het voormalig gewest Holland met opdracht tot uitvoering aan het gerecht van Rotterdam, 1786-1800"
+    ]
+  },
+  "navDate": "1786-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210153.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Behandeling van failliete, verlaten en andere boedels"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0117402F15C54381B60415A7CC245C40",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1267b. Betreffende Herman van Houwelingen en Jaapje Boezemenaar, 1787, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0117402F15C54381B60415A7CC245C40",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Betreffende Herman van Houwelingen en Jaapje Boezemenaar, 1787, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A52DE270A34F4064AFA3A5A09DDDBD80",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1267d. Betreffende Cornelis Vink en Agnes Ooms, 1788, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A52DE270A34F4064AFA3A5A09DDDBD80",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Betreffende Cornelis Vink en Agnes Ooms, 1788, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ABD149D65E5A4C4FBBE4D71EB00763E1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1267f. Betreffende Dirk van Klaveren en Margaretha de Haas, 1800, 1800"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ABD149D65E5A4C4FBBE4D71EB00763E1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Betreffende Dirk van Klaveren en Margaretha de Haas, 1800, 1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

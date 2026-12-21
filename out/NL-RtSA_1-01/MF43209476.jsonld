@@ -1,0 +1,146 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209476.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Privileges inzake het bestuur"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209466.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bestuursvorm en bestuurders"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2BB9063412204EEF864F1F570C9517BC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "764. Akte van aartshertogen Maximiliaan en Philips houdende (opnieuw) vaststelling van regels voor onder meer het functioneren van de vroedschap, het eligeren van burgemeesters en schepenen en het verkiezen van thesauriers, 1483 (dit ter vervanging van een soortgelijke akte van 1479 die vanwege ongeregeldheden niet in werking getreden is); met kwitantie voor de betaling van 1000 ponden terzake, 1483; alsmede een gewaarmerkt extract uit de vorstelijke rekening van 1483 betreffende deze betaling, 1519, 1483-1519"
+        ]
+      },
+      "navDate": "1483-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2BB9063412204EEF864F1F570C9517BC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aartshertogen Maximiliaan en Philips houdende (opnieuw) vaststelling van regels voor onder meer het functioneren van de vroedschap, het eligeren van burgemeesters en schepenen en het verkiezen van thesauriers, 1483 (dit ter vervanging van een soortgelijke akte van 1479 die vanwege ongeregeldheden niet in werking getreden is); met kwitantie voor de betaling van 1000 ponden terzake, 1483; alsmede een gewaarmerkt extract uit de vorstelijke rekening van 1483 betreffende deze betaling, 1519, 1483-1519"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A0D119B566F64A60B4423AC33DA99E5A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "768. Akten van non-prejuditie van de stadhouders Frederik Hendrik, Willem II en Willem V ten aanzien van het privilege van 1615 november 15, aan de stad verstrekt na hun aanvaarding van het aanbod om uit een nominatie nieuwe leden van de vroedschap te eligeren, 1625-1786"
+        ]
+      },
+      "navDate": "1625-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A0D119B566F64A60B4423AC33DA99E5A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van non-prejuditie van de stadhouders Frederik Hendrik, Willem II en Willem V ten aanzien van het privilege van 1615 november 15, aan de stad verstrekt na hun aanvaarding van het aanbod om uit een nominatie nieuwe leden van de vroedschap te eligeren, 1625-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C81D97F0233B4B56B56E962C64A0A5DD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "770. Akte van de Staten van Holland houdende toestemming om de jaarlijkse nominatie aan en electie door de stadhouder van de burgemeesteren en schepenen te vervangen door interne loting onder dubbeltallen, 1650-1702"
+        ]
+      },
+      "navDate": "1650-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C81D97F0233B4B56B56E962C64A0A5DD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van de Staten van Holland houdende toestemming om de jaarlijkse nominatie aan en electie door de stadhouder van de burgemeesteren en schepenen te vervangen door interne loting onder dubbeltallen, 1650-1702"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209480.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van de Staten van Holland betreffende het reglement van de Weeskamer, 1593-1618"
+        ]
+      },
+      "navDate": "1593-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/80F1C38C72D04069A6F200D79BF06D1B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "776. Lijst met de privileges en octrooien betreffende de bestuursvorm of het bestuur van de stad, 1593-1618"
+        ]
+      },
+      "navDate": "1593-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/80F1C38C72D04069A6F200D79BF06D1B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst met de privileges en octrooien betreffende de bestuursvorm of het bestuur van de stad, 1593-1618"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

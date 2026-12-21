@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212740.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de tresorier ordinaris, 1679-1700"
+    ]
+  },
+  "navDate": "1679-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212686.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De stadsrekeningen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73188041E74D4B93894DF3323545C0CB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3148. 1689, 1689"
+        ]
+      },
+      "navDate": "1689-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73188041E74D4B93894DF3323545C0CB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1689, 1689"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

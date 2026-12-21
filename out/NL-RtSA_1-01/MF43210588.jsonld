@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210588.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van burgemeesteren en commissarissen tot de droogmaking, voorafgegaan door een verbaal van het gepasseerde vóór mei 1701, 1701-1702"
+    ]
+  },
+  "navDate": "1701-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210587.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De droogmaking van de Binnenwegse polder en De 140 Morgen onder Zegwaard en Bleiswijk"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BCAE27F9170A4576A2C2DD1EE4D729C1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1545. 1701, met afschriften vanaf 1698, 1698-1701"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BCAE27F9170A4576A2C2DD1EE4D729C1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1701, met afschriften vanaf 1698, 1698-1701"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EC3C36F6C4724A6A989AE9D276D930D6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1546. 1701 mei- 1702, 1701-1702"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EC3C36F6C4724A6A989AE9D276D930D6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1701 mei- 1702, 1701-1702"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212648.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Indices op de vroedschapsresoluties voor de rekenkamer over 1678-1781"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212637.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Notulen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4FBBFF622CBB4F8C97F54CEAD1ADB97A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3059. 1678-1740, 1678-1740"
+        ]
+      },
+      "navDate": "1678-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4FBBFF622CBB4F8C97F54CEAD1ADB97A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1678-1740, 1678-1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

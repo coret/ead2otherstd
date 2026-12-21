@@ -1,0 +1,186 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208608.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De vroedschap, 1495-1795"
+    ]
+  },
+  "navDate": "1495-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208603.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen bestuur"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208609.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de vroedschap, vanaf nr. 55 met bijlagen, 1495-1795"
+        ]
+      },
+      "navDate": "1495-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208766.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met tafels op de resoluties van de vroedschap over de periode 1495-1795, vervaardigd in de 2de helft van de 18de eeuw en het begin van de 19de eeuw"
+        ]
+      },
+      "navDate": "1495-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208775.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Minuut-resoluties van de vroedschap, 1656-1692"
+        ]
+      },
+      "navDate": "1656-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208783.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de vroedschap, 1721-1733"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BADD6D1819AA48FDB68EEE361B4B266C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "183. Agenda's van de vergaderingen van de vroedschap met marginale aantekening van de besluiten, afkomstig van de pensionarissen mr. C. Boeij en mr. L. van Neck, 1734-1740"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BADD6D1819AA48FDB68EEE361B4B266C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Agenda's van de vergaderingen van de vroedschap met marginale aantekening van de besluiten, afkomstig van de pensionarissen mr. C. Boeij en mr. L. van Neck, 1734-1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8C3F5C174D2A429B98D7DA97C4DF8D74",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "184. Index op onderwerpen met betrekking tot stedelijk en landelijk bestuur op de eerste tien registers met vroedschapsresoluties, 2de helft 18de eeuw"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8C3F5C174D2A429B98D7DA97C4DF8D74",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Index op onderwerpen met betrekking tot stedelijk en landelijk bestuur op de eerste tien registers met vroedschapsresoluties, 2de helft 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0AF368384CC543ADAC17FF4F973F7E24",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "185. Lijsten van commissoriaal gemaakte, maar door de vroedschap nog niet afgedane zaken, met aantekening door middel van een kras dat de behandeling beëindigd is, 1724-1787"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0AF368384CC543ADAC17FF4F973F7E24",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van commissoriaal gemaakte, maar door de vroedschap nog niet afgedane zaken, met aantekening door middel van een kras dat de behandeling beëindigd is, 1724-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0FFCAC32675B4E7DA8C4713A79B14A2B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "186. Register met geheime vroedschapsresoluties, 1770-1795"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0FFCAC32675B4E7DA8C4713A79B14A2B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register met geheime vroedschapsresoluties, 1770-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208786.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bijlagen bij de geheime vroedschapsresoluties, met tafels, 1771-1795"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z"
+    }
+  ]
+}

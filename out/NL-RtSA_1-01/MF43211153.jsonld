@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211153.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van belening van ambachtsheren van Kralingen door de proosdij van de kerk van St. Marie te Utrecht met een jaarlijkse onlosbare erfrente van 175 gulden ten laste van de halve tiende van Alblas, 1559-1653"
+    ]
+  },
+  "navDate": "1559-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211152.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Overige rechten van de ambachtsheren, zowel in als buiten Kralingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FC5DF34A8CAF44D5AE688ACC7CA69112",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1919. Belening van Nicolaas van Assendelft, 1559, met afschrift ca. 1700, 1559-1700"
+        ]
+      },
+      "navDate": "1559-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FC5DF34A8CAF44D5AE688ACC7CA69112",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Nicolaas van Assendelft, 1559, met afschrift ca. 1700, 1559-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214351.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Jaarstaten van ontvangst en verantwoording van de belasting op het trouwen en begraven alsmede de familieadvertenties bestemd voor het hoger gezag, 1801-1805"
+    ]
+  },
+  "navDate": "1801-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214326.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Impost op het trouwen en begraven"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6D45A7ADDB984D2297C62780D4196420",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4500. Deel 1, 1801-1805"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6D45A7ADDB984D2297C62780D4196420",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 1, 1801-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FEB5301EEA4949F6AC579040316CEC26",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4501. Deel 2, 1801-1805"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FEB5301EEA4949F6AC579040316CEC26",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 2, 1801-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

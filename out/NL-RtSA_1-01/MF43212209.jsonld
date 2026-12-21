@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212209.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De Waalse (Franse) kerk"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212174.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kerkelijke zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B6864D8DF8714C55A8170B5C8E310D31",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2749. Dossier betreffende de hugenote Françoise Julienne, die zonder toestemming van haar ouders naar Frankrijk is teruggekeerd en in een kloosterorde is ingetreden, 1717-1718"
+        ]
+      },
+      "navDate": "1717-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B6864D8DF8714C55A8170B5C8E310D31",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier betreffende de hugenote Françoise Julienne, die zonder toestemming van haar ouders naar Frankrijk is teruggekeerd en in een kloosterorde is ingetreden, 1717-1718"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

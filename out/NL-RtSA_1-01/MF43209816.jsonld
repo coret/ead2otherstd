@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209816.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van personen aan wie door burgemeesteren een akte van indemniteit verstrekt is, 1743-1812"
+    ]
+  },
+  "navDate": "1743-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209815.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Vestiging en volkstelling"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7839D0AA73F7456AA429500646A37562",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1003. 1743-1775 met eigentijdse index op achternaam, 1743-1775"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7839D0AA73F7456AA429500646A37562",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1743-1775 met eigentijdse index op achternaam, 1743-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AF4F67F0FCC447AFAF636B17714A7623",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1004. 1776-1812, 1776-1812"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AF4F67F0FCC447AFAF636B17714A7623",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1776-1812, 1776-1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

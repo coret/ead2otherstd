@@ -1,0 +1,98 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211069.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Beheer van goederen en rechten van de ambachtsheren"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211029.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kralingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211070.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rentmeesters-administratie"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211083.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het terrein van het slot Honingen; de Hoflaan met het tolhek; de kapel van het oude slot.<SUP>1</SUP>"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211100.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Andere terreinen in het ambacht Kralingen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211112.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Beleningen door de ambachtsheren"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

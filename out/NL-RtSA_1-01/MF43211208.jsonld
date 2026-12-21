@@ -1,0 +1,312 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211208.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Beheer van eigendommen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211172.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het bestuur van het ambacht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2CB6F209090B438F9E9161AE551B138A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1961. Notariële akte houdende schikking tussen Bartholomeus van Muyen enerzijds en schout en ambachtsbewaarders anderzijds in een proces over de onderhoudsplicht van het Kerkpad, 1670"
+        ]
+      },
+      "navDate": "1670-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2CB6F209090B438F9E9161AE551B138A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Notariële akte houdende schikking tussen Bartholomeus van Muyen enerzijds en schout en ambachtsbewaarders anderzijds in een proces over de onderhoudsplicht van het Kerkpad, 1670"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6FB5E89B495B4A2D95191C1787ACB683",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1962. Notariële akte houdende overeenkomst tussen de eigenaren der tuinen aan de Warmoezierlaan betreffende het onderhoud van de gemeenschappelijke laan en bruggen, 1673"
+        ]
+      },
+      "navDate": "1673-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6FB5E89B495B4A2D95191C1787ACB683",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Notariële akte houdende overeenkomst tussen de eigenaren der tuinen aan de Warmoezierlaan betreffende het onderhoud van de gemeenschappelijke laan en bruggen, 1673"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/766CAB97B64E489B966C561286D46B60",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1963. Lijsten houdende aantekening van transporten van huis en landen van Jaffa en Jeruzalem, met bijbehorende onderhoudsplicht van kaden etc, 1684-1808"
+        ]
+      },
+      "navDate": "1684-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/766CAB97B64E489B966C561286D46B60",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten houdende aantekening van transporten van huis en landen van Jaffa en Jeruzalem, met bijbehorende onderhoudsplicht van kaden etc, 1684-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7868E49AD5024AC4A38E9F09FF2A6DDF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1964. Request van schout en ambachtsbewaarders aan de regering van Rotterdam tot herstel van het ambachtshuis, 1734"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7868E49AD5024AC4A38E9F09FF2A6DDF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van schout en ambachtsbewaarders aan de regering van Rotterdam tot herstel van het ambachtshuis, 1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/47DB379711FB4ED6A18FF6BDF5E55834",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1965. Akte houdende overeenkomst van schout en ambachtsbewaarders enerzijds en Ary Backer anderzijds inzake de Ambachtskade, 1734"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/47DB379711FB4ED6A18FF6BDF5E55834",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst van schout en ambachtsbewaarders enerzijds en Ary Backer anderzijds inzake de Ambachtskade, 1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/09BC55EE6FEC4CE4895DE0231644E809",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1966. Akte houdende overeenkomst van schout en ambachtsbewaarders enerzijds en Maarten Noordhoek anderzijds inzake een steeg tussen diens huis en het ambachtshuis, 1740"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/09BC55EE6FEC4CE4895DE0231644E809",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst van schout en ambachtsbewaarders enerzijds en Maarten Noordhoek anderzijds inzake een steeg tussen diens huis en het ambachtshuis, 1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/967979F095724BC2977E281D79693160",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1967. Memorie van stadssecretaris Van Belle betreffende de eigendomsrechten van Kralingen en Capelle a.d. IJssel op de Oostkade, in verband met de voorgenomen plaatsing van een hek, 1747"
+        ]
+      },
+      "navDate": "1747-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/967979F095724BC2977E281D79693160",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van stadssecretaris Van Belle betreffende de eigendomsrechten van Kralingen en Capelle a.d. IJssel op de Oostkade, in verband met de voorgenomen plaatsing van een hek, 1747"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/208EC2217C2646CB971EBEDBB4C5489C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1968. Resolutiën van Fabriekmeesteren van Rotterdam betreffende aankoop van een stuk grond aan de Oostkade, het maken van een oprit hierop en verhuur hiervan aan Cornelis Visscher, 1747-1749"
+        ]
+      },
+      "navDate": "1747-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/208EC2217C2646CB971EBEDBB4C5489C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resolutiën van Fabriekmeesteren van Rotterdam betreffende aankoop van een stuk grond aan de Oostkade, het maken van een oprit hierop en verhuur hiervan aan Cornelis Visscher, 1747-1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/04E5789C14234C8D96417537A258FF41",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1969. Memorie van de secretaris van Kralingen voor secretaris Van Belle betreffende verhuur van de weide en het hek van de Oostkade, en de reparatiekosten van de Jaffabrug, 1752"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/04E5789C14234C8D96417537A258FF41",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van de secretaris van Kralingen voor secretaris Van Belle betreffende verhuur van de weide en het hek van de Oostkade, en de reparatiekosten van de Jaffabrug, 1752"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/75ECDE284E7F4039B0AD70FBEECB88F6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1970. Request van schout en ambachtsbewaarders enerzijds en Cornelis van Tol en Simon Dekker anderzijds aan de regering van Rotterdam tot goedkeuring van de verkoop resp. koop van een stuk erfpachtsgrond aan de Langekade, 1756"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/75ECDE284E7F4039B0AD70FBEECB88F6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van schout en ambachtsbewaarders enerzijds en Cornelis van Tol en Simon Dekker anderzijds aan de regering van Rotterdam tot goedkeuring van de verkoop resp. koop van een stuk erfpachtsgrond aan de Langekade, 1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FBF5BF19C5174831A61A97EB9355F724",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1971. Notariële akte houdende schikking tussen schout en ambachtsbewaarders enerzijds en François Beudt anderzijds terzake van geschillen over het onderhoud van een brug, verplaatsen van een hek e.a., 1762"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FBF5BF19C5174831A61A97EB9355F724",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Notariële akte houdende schikking tussen schout en ambachtsbewaarders enerzijds en François Beudt anderzijds terzake van geschillen over het onderhoud van een brug, verplaatsen van een hek e.a., 1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CCFEEEB33E414E1CB3B7D1461C17B2F4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1972. Akte van transport van een stuk land naast het ambachtshuis door Gerrit Langevelt aan schout en ambachtsbewaarders, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CCFEEEB33E414E1CB3B7D1461C17B2F4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport van een stuk land naast het ambachtshuis door Gerrit Langevelt aan schout en ambachtsbewaarders, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

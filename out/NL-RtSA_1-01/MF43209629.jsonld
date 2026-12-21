@@ -1,0 +1,212 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209629.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Huishoudelijke zaken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209537.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Betrekkingen, ambtenaren en huishoudelijke zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/788D2307C3AF435A92120B71C623AAE8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "878. Register met formulieren van ambtseden, midden 18de eeuw, midden 18de eeuw"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/788D2307C3AF435A92120B71C623AAE8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register met formulieren van ambtseden, midden 18de eeuw, midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F70BB20026BC468BB529A1FD931CDA42",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "879. Losse formulieren van ambtseden, gebeden en huwelijkssluitingen, midden 18de eeuw, midden 18de eeuw"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F70BB20026BC468BB529A1FD931CDA42",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Losse formulieren van ambtseden, gebeden en huwelijkssluitingen, midden 18de eeuw, midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209630.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Register met formulieren van akten en brieven, 1810"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/34AD832B4151466088F5679C7790B90A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "883. Losse stukken bij nummer 881, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/34AD832B4151466088F5679C7790B90A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Losse stukken bij nummer 881, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A1D8A4FABDA9411489C7EAA346A415EA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "884. Adressenlijst van overheidspersonen voornamelijk buiten Rotterdam, opgemaakt uit de missiveboeken, 1777"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A1D8A4FABDA9411489C7EAA346A415EA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Adressenlijst van overheidspersonen voornamelijk buiten Rotterdam, opgemaakt uit de missiveboeken, 1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/50E06E82D7FC4F8194A71D6C4E198292",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "885. Voor ontvangst gequiteerde declaraties voor de levering van memorieboekjes of almanakken aan burgemeesteren, 1719-1730"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/50E06E82D7FC4F8194A71D6C4E198292",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Voor ontvangst gequiteerde declaraties voor de levering van memorieboekjes of almanakken aan burgemeesteren, 1719-1730"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B5ED149E5D08456898A8A3CA02FE5B0E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "886. Verschottenboekje van de klerken Cornelis en Carolus van den Abeele voor de porti- en zegelkosten van de secretarie, 1781-1825"
+        ]
+      },
+      "navDate": "1781-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B5ED149E5D08456898A8A3CA02FE5B0E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verschottenboekje van de klerken Cornelis en Carolus van den Abeele voor de porti- en zegelkosten van de secretarie, 1781-1825"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BA6025E149134935A52E324BB94EE25C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "887. Aantekenboekje van het verschuldigde zegelrecht of leges voor akten of handelingen uitgegeven of verricht ter secretarie, 2de helft 18de eeuw, 2de helft 18de eeuw"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BA6025E149134935A52E324BB94EE25C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekenboekje van het verschuldigde zegelrecht of leges voor akten of handelingen uitgegeven of verricht ter secretarie, 2de helft 18de eeuw, 2de helft 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

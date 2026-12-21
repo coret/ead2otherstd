@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210798.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Belening"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210790.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bleiswijk"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BF7CBBF960CB4AF9914EE01D35BB5CF4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1670. Akte van de Staten van Holland houdende reliëf van verzuimde leenverheffing alsmede belening van Dirk Lodewijk van Cattenburg met het ambacht Bleiswijk als sterfheer van Rotterdam, 1789"
+        ]
+      },
+      "navDate": "1789-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BF7CBBF960CB4AF9914EE01D35BB5CF4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van de Staten van Holland houdende reliëf van verzuimde leenverheffing alsmede belening van Dirk Lodewijk van Cattenburg met het ambacht Bleiswijk als sterfheer van Rotterdam, 1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

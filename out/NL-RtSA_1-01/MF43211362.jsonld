@@ -1,0 +1,542 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211362.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Markten, waag, ijk en ambulante handel"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211313.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Economische zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3187451505A1485DAF4CA9ED5AD32510",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2071. Missive van het Hof van Holland ter begeleiding van een request van Goes aan het Hof met een klacht over de Rotterdamse zaadmarkt, 1580"
+        ]
+      },
+      "navDate": "1580-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3187451505A1485DAF4CA9ED5AD32510",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van het Hof van Holland ter begeleiding van een request van Goes aan het Hof met een klacht over de Rotterdamse zaadmarkt, 1580"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/71ECEB436C6F4A61A2A6C67464012514",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2072. Vonnis van de Hoge Raad in de zaak tussen de schoenmakersgilden van Rotterdam en Den Briel, gesterkt door hun beider stadsbesturen, ten voordele van de Rotterdammers die met hun waren de Brielse weekmarkt mogen blijven bezoeken, 1597"
+        ]
+      },
+      "navDate": "1597-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/71ECEB436C6F4A61A2A6C67464012514",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vonnis van de Hoge Raad in de zaak tussen de schoenmakersgilden van Rotterdam en Den Briel, gesterkt door hun beider stadsbesturen, ten voordele van de Rotterdammers die met hun waren de Brielse weekmarkt mogen blijven bezoeken, 1597"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F071C0073BCD44E1AD25FBE64241E996",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2073. Gewaarmerkt extract uit het keurboek van de stad d.d. 1677 september 14 over de maten van het vaatwerk te hanteren op de oestermarkt, 1677, 14-9-1677"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F071C0073BCD44E1AD25FBE64241E996",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Gewaarmerkt extract uit het keurboek van de stad d.d. 1677 september 14 over de maten van het vaatwerk te hanteren op de oestermarkt, 1677, 14-9-1677"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3C86D0A42CBA4059BACFDA4FE8692121",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2074. Stukken betreffende de opzichter en schoonhouder van het boterhuis (waag) en de boterkelder, 1677-1793"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3C86D0A42CBA4059BACFDA4FE8692121",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de opzichter en schoonhouder van het boterhuis (waag) en de boterkelder, 1677-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C3751EC102504C4A8353B5B7B281AB82",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2075. Extract uit de resoluties van de Weth d.d. 1706 juni 5 houdende reglement op het waakloon van de leer- en jaarmarkt, 1706, gedrukt, 5-6-1706"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C3751EC102504C4A8353B5B7B281AB82",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extract uit de resoluties van de Weth d.d. 1706 juni 5 houdende reglement op het waakloon van de leer- en jaarmarkt, 1706, gedrukt, 5-6-1706"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/53273681BE714A669CC85B2EE4839921",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2076. Gewaarmerkt extract uit de resoluties van burgemeesters d.d. 1710 augustus 10, betreffende de plaats van de vreemde posteleinverkopers tijdens de jaarmarkt op de Vlasmarkt, 1721"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/53273681BE714A669CC85B2EE4839921",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Gewaarmerkt extract uit de resoluties van burgemeesters d.d. 1710 augustus 10, betreffende de plaats van de vreemde posteleinverkopers tijdens de jaarmarkt op de Vlasmarkt, 1721"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3EC8F4560097485F8A7F60556ADA97C1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2077. Stukken betreffende de zeevismarkt en de niet gepermitteerde verkoop van vis langs de deur, 1739-1794"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3EC8F4560097485F8A7F60556ADA97C1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de zeevismarkt en de niet gepermitteerde verkoop van vis langs de deur, 1739-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B31671547DEE4AAFAD03FDA525C2A193",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2078. Lijsten van de afgeslagen en verkochte vis, 1767-1787"
+        ]
+      },
+      "navDate": "1767-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B31671547DEE4AAFAD03FDA525C2A193",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van de afgeslagen en verkochte vis, 1767-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE2B626D3A3A4DAB9BD23B8E31491512",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2079. Ordonnantie voor het tarra dat berekend mag worden voor de kersen en krieken die op de Blaak verkocht worden, 1754"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE2B626D3A3A4DAB9BD23B8E31491512",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnantie voor het tarra dat berekend mag worden voor de kersen en krieken die op de Blaak verkocht worden, 1754"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0FAE93F7CDBD4576A006920FEFC13AD7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2080. Concept-instructie voor de opzichter van de aardappelmarkt, 1799"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0FAE93F7CDBD4576A006920FEFC13AD7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concept-instructie voor de opzichter van de aardappelmarkt, 1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EF0169B42F1646C08CC59D9884A77FAD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2081. Concept-reglement voor de kermis (jaarmarkt) in de zomer van 1813, 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EF0169B42F1646C08CC59D9884A77FAD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concept-reglement voor de kermis (jaarmarkt) in de zomer van 1813, 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FF3C7B870E3A417C9E41106A0FB9C020",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2082. Stukken betreffende de turftonsters, waaronder naamlijsten, 1753-1800"
+        ]
+      },
+      "navDate": "1753-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FF3C7B870E3A417C9E41106A0FB9C020",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de turftonsters, waaronder naamlijsten, 1753-1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F44C5BE3BF25467896EAE3370068B898",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2083. Stukken betreffende de herziening van de ordonnantie inzake het roeien van de wijnen, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F44C5BE3BF25467896EAE3370068B898",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de herziening van de ordonnantie inzake het roeien van de wijnen, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EE2D6E9FEEF34F0C82F244B12BD36EF9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2084. Stukken betreffende een beraamde verbetering van de inkomsten der extra-ordinaire waagmeters, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EE2D6E9FEEF34F0C82F244B12BD36EF9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een beraamde verbetering van de inkomsten der extra-ordinaire waagmeters, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/30B81F2F52234CF3B230013BCD75FA33",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2085. Lijst van graan- en kolenmeters, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/30B81F2F52234CF3B230013BCD75FA33",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van graan- en kolenmeters, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A2095EBA333741A498EFF99D37F15445",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2086. Stukken betreffende de onenigheid tussen de graanmeter J. Kieboom en de hoofdgaarder J. Janszen, 1803"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A2095EBA333741A498EFF99D37F15445",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de onenigheid tussen de graanmeter J. Kieboom en de hoofdgaarder J. Janszen, 1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/68981139E76A47B28C7B7AD23E1EF924",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2087. Lijsten van de mosselkruisters, de hoofdvrouwen en de commissarissen, 1808-1810"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/68981139E76A47B28C7B7AD23E1EF924",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van de mosselkruisters, de hoofdvrouwen en de commissarissen, 1808-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/960268C49D56438BA2FABF830CD99DB7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2088. Akte van aanstelling door de maire van Daniël Twiss tot directeur van de Waag, 1812, en van François Twiss ad idem in 1813, in 1812 onder approbatie van de prefect, 1812/13"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/960268C49D56438BA2FABF830CD99DB7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanstelling door de maire van Daniël Twiss tot directeur van de Waag, 1812, en van François Twiss ad idem in 1813, in 1812 onder approbatie van de prefect, 1812/13"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E108372AB53D40E8A15D69FBD5E220C8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2089. Stukken betreffende het geschil tussen de grutters in de stad en die van Overschie over het venten van laatstgenoemden in de stad, 1675"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E108372AB53D40E8A15D69FBD5E220C8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het geschil tussen de grutters in de stad en die van Overschie over het venten van laatstgenoemden in de stad, 1675"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/789A3062134A41A0850F7DB1F67CCAAA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2090. Stukken betreffende de behandeling van een klacht over de praktijken van de rafactiemeesters van de tabak, 1742-1777"
+        ]
+      },
+      "navDate": "1742-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/789A3062134A41A0850F7DB1F67CCAAA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de behandeling van een klacht over de praktijken van de rafactiemeesters van de tabak, 1742-1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B81A44F0F69B4853A840A9785E6DC93A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2091. Memorie van de vendumeester Van Rijp met klachten over de makelaars terzake van de openbare verkoop van manufacturen van geringe waarde buiten hem om, 1791"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B81A44F0F69B4853A840A9785E6DC93A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van de vendumeester Van Rijp met klachten over de makelaars terzake van de openbare verkoop van manufacturen van geringe waarde buiten hem om, 1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211368.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van de gelden geïnd bij de ijkschouw, 1644-1803"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/320A874BBE0C4770817184F86E016C52",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2120. Stukken betreffende de ijkschouw, 1790-1802"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/320A874BBE0C4770817184F86E016C52",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de ijkschouw, 1790-1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

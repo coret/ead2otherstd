@@ -1,0 +1,420 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211744.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De vaart van de Rotte over de Donderdam door Waddinxveen naar de Gouwe"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211656.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De binnenvaart naar Amsterdam"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B3A0A8217C6742BD9E5A47617DDA342D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2377. Inventaris van loket no. 23, 'Vaart door Waddinxveen en de Gouwe', begin en midden 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B3A0A8217C6742BD9E5A47617DDA342D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van loket no. 23, 'Vaart door Waddinxveen en de Gouwe', begin en midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/026CB1D8F900482083020CFCB6381316",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2378. Verslag van een inspectie van de vaarroute van de Rotte naar de Oude Rijn, via de Wilde Veenen, Waddinxveen en de Gouwe, met een kaartje (primitieve tekening) waar zowel deze route als die via Hildam en de Hoo-geveense Vaart op staat, 1628"
+        ]
+      },
+      "navDate": "1628-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/026CB1D8F900482083020CFCB6381316",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verslag van een inspectie van de vaarroute van de Rotte naar de Oude Rijn, via de Wilde Veenen, Waddinxveen en de Gouwe, met een kaartje (primitieve tekening) waar zowel deze route als die via Hildam en de Hoo-geveense Vaart op staat, 1628"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9D268AC1F4E84A25B6FBB2F32EC9CCC7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2379. Consent van hoogheemraden van Schieland aan inwoners van Waddinxveen, Boskoop, Zwammerdam en Bodegraven voor de aanleg van een overtoom op de Schielandse Landscheiding, onder het ambacht van de Wilde Veenen, ten noorden van de Dorrekade, tegenover het huis van Jacob Lenerts. Jonck, 1627-1634"
+        ]
+      },
+      "navDate": "1627-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9D268AC1F4E84A25B6FBB2F32EC9CCC7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Consent van hoogheemraden van Schieland aan inwoners van Waddinxveen, Boskoop, Zwammerdam en Bodegraven voor de aanleg van een overtoom op de Schielandse Landscheiding, onder het ambacht van de Wilde Veenen, ten noorden van de Dorrekade, tegenover het huis van Jacob Lenerts. Jonck, 1627-1634"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211745.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten waarbij Jacob Lenerts Jonck de vrije doorvaart van en naar Rotterdam toestaat door zijn bezit bij de Donderdam, 1631-1650"
+        ]
+      },
+      "navDate": "1631-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B62A9BF0F1BC4C87845BC4CD16106E82",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2384. Akte houdende de toestemming van Diederik van Schagen, als heer van Hubrechtsgerecht en Noord-Waddinxveen, aan de stad Rotterdam voor de overtocht bij de Donderdam, en de vaart door het ambacht tot in de Gouwe bij het verlaat in de Goudkade, 1635"
+        ]
+      },
+      "navDate": "1635-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B62A9BF0F1BC4C87845BC4CD16106E82",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende de toestemming van Diederik van Schagen, als heer van Hubrechtsgerecht en Noord-Waddinxveen, aan de stad Rotterdam voor de overtocht bij de Donderdam, en de vaart door het ambacht tot in de Gouwe bij het verlaat in de Goudkade, 1635"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A8BD5EDD411442B38173534693213CE2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2385. Akte van overdracht door Diederik van Schagen mede optredend voor Joris Donder, zijn baljuw en schout in het Hubrechtsgerecht en Noord-Waddinxveen, aan de stad Rotterdam, van de Donderdam met het recht van overtoom onder continuatie van het huidige pachtcontract met Jacob Lenerts Jonck als damhouder, minuut, 1637, met ongewaarmerkt afschrift van de grosse, en afschrift van het contract onder nr. 2381, 1631"
+        ]
+      },
+      "navDate": "1631-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A8BD5EDD411442B38173534693213CE2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van overdracht door Diederik van Schagen mede optredend voor Joris Donder, zijn baljuw en schout in het Hubrechtsgerecht en Noord-Waddinxveen, aan de stad Rotterdam, van de Donderdam met het recht van overtoom onder continuatie van het huidige pachtcontract met Jacob Lenerts Jonck als damhouder, minuut, 1637, met ongewaarmerkt afschrift van de grosse, en afschrift van het contract onder nr. 2381, 1631"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7169DF6EF9744E5CA9BFCFEC5901E261",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2386. Akte waarbij Joris Adriaansz. Donder de vrije doorvaart van en naar Rotterdam toestaat over zijn bezit in de Wilde Veenen bij de Donderdam, 1639"
+        ]
+      },
+      "navDate": "1639-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7169DF6EF9744E5CA9BFCFEC5901E261",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte waarbij Joris Adriaansz. Donder de vrije doorvaart van en naar Rotterdam toestaat over zijn bezit in de Wilde Veenen bij de Donderdam, 1639"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F79B74D9B708407B9E3740E161C3CEE1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2387. Request aan burgemeesteren van Jacob Lenerts Jonck, damhouder, om de hypotheek, door de stad gevestigd in zijn huis en land aan de Donderdam, in verband met verkoop hiervan aan Willem Harmens C(h)ris, scheepmaker, op diens naam te stellen, op bepaalde voorwaarden, 1645"
+        ]
+      },
+      "navDate": "1645-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F79B74D9B708407B9E3740E161C3CEE1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request aan burgemeesteren van Jacob Lenerts Jonck, damhouder, om de hypotheek, door de stad gevestigd in zijn huis en land aan de Donderdam, in verband met verkoop hiervan aan Willem Harmens C(h)ris, scheepmaker, op diens naam te stellen, op bepaalde voorwaarden, 1645"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AAC7E833C18B4760A4C515A354F12DF4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2389. Verdere stukken met betrekking tot de overtocht bij de Donderdam en de damhouder, 1660-1681"
+        ]
+      },
+      "navDate": "1660-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AAC7E833C18B4760A4C515A354F12DF4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verdere stukken met betrekking tot de overtocht bij de Donderdam en de damhouder, 1660-1681"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/081F5560F7A140AFA4F9D00E51400D70",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2390. Stukken betreffende het geschil tussen de damhouder Cris en schippers van het Rotterdamse en Amsterdamse binnenveer over hun betalingen voor de overtocht, 1680, met ongewaarmerkte declaratie van de damhouder aan dezelven over de periode 1685 -1691"
+        ]
+      },
+      "navDate": "1680-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/081F5560F7A140AFA4F9D00E51400D70",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het geschil tussen de damhouder Cris en schippers van het Rotterdamse en Amsterdamse binnenveer over hun betalingen voor de overtocht, 1680, met ongewaarmerkte declaratie van de damhouder aan dezelven over de periode 1685 -1691"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6807FBA03ECC481B8BEBE8013C15F97A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2391. Akte van garantie vanwege de ingelanden van Noord-Waddinxveen voor de doorvaart ten behoeve van Rotterdam in geval het ambacht drooggemaakt gaat worden, 1665"
+        ]
+      },
+      "navDate": "1665-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6807FBA03ECC481B8BEBE8013C15F97A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van garantie vanwege de ingelanden van Noord-Waddinxveen voor de doorvaart ten behoeve van Rotterdam in geval het ambacht drooggemaakt gaat worden, 1665"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73EB725F08C047E5861EB2996BC9A18C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2392. Stukken betreffende onderhandelingen tussen Gouda en Rotterdam over de vaart door Waddinxveen, 1677"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73EB725F08C047E5861EB2996BC9A18C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende onderhandelingen tussen Gouda en Rotterdam over de vaart door Waddinxveen, 1677"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211750.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken met betrekking tot processen over de vaart door Waddinxveen bij Huybregtsverlaat, waarbij de stad Rotterdam zich in 1691 voegde aan de zijde van de ambachtsheer Jozua van Belle contra enige inwoners van Waddinxveen en Gouda, 1551-1697"
+        ]
+      },
+      "navDate": "1551-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BF1F888C43AA4083A4F4AE4025E0D2E4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2395. Stukken betreffende de onderhandelingen tussen Rotterdam en Gouda over de vaart door Waddinxveen in verband met de droogmaking aldaar, 1699-1700"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BF1F888C43AA4083A4F4AE4025E0D2E4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de onderhandelingen tussen Rotterdam en Gouda over de vaart door Waddinxveen in verband met de droogmaking aldaar, 1699-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9A69A0EC065C4E3EB8608E3E6FE084BE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2396. Akkoord tussen Rotterdam en de bedijkers en ingelanden van de Wilde Veenen met betrekking tot de doorvaart, 1657, en aanvulling met betrekking tot het jaagpad, (1671), afschrift"
+        ]
+      },
+      "navDate": "1657-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9A69A0EC065C4E3EB8608E3E6FE084BE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akkoord tussen Rotterdam en de bedijkers en ingelanden van de Wilde Veenen met betrekking tot de doorvaart, 1657, en aanvulling met betrekking tot het jaagpad, (1671), afschrift"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE53994B96BE4C5A8CCD6B9F2E764343",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2397. Contract tussen Rotterdam en de ingelanden van Moerkapelle (de Wilde Veenen) over de aanleg en onderhoud van een nieuw verlaat bij de Holvoeterbrug, 1680, met concept en afschrift van het bestek, 1680, 1680"
+        ]
+      },
+      "navDate": "1680-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE53994B96BE4C5A8CCD6B9F2E764343",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen Rotterdam en de ingelanden van Moerkapelle (de Wilde Veenen) over de aanleg en onderhoud van een nieuw verlaat bij de Holvoeterbrug, 1680, met concept en afschrift van het bestek, 1680, 1680"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D80C0062DD0141B19EA5766A97134F64",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2399. Rekening van de bruggelden van de schepen die gevaren zijn door het verlaat aan de Holvoeterbrug van 1 mei 1681-25 juni 1683, door de ontvanger Cornelis van den Bosch, 1683"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D80C0062DD0141B19EA5766A97134F64",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening van de bruggelden van de schepen die gevaren zijn door het verlaat aan de Holvoeterbrug van 1 mei 1681-25 juni 1683, door de ontvanger Cornelis van den Bosch, 1683"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5AC5A9EC0EF94D958F1E7A33695C8509",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2399a. Resolutie van het stadsbestuur van Gouda waarbij aan leden en ministers van het stadsbestuur van Rotterdam tolvrijheid bij de gabelle op de Dorrekade wordt verleend, 1792"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5AC5A9EC0EF94D958F1E7A33695C8509",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resolutie van het stadsbestuur van Gouda waarbij aan leden en ministers van het stadsbestuur van Rotterdam tolvrijheid bij de gabelle op de Dorrekade wordt verleend, 1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

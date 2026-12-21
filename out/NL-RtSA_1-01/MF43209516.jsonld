@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209516.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers houdende aantekening van de bekleders van overheidsfuncties, alsmede van de door de stadsregering vergeven 'Smalle' ambten, 1555-1794"
+    ]
+  },
+  "navDate": "1555-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209515.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verkiezing, aanstelling en ontslag van bestuurders"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AFC535AA93C84D218C612BA252E22ABC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "798. 1555-1567, 1575-1629, 1555-1629"
+        ]
+      },
+      "navDate": "1555-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AFC535AA93C84D218C612BA252E22ABC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1555-1567, 1575-1629, 1555-1629"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/40EFEFE51D294A489379411C47A4B0FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "799. 1630-1678, 1630-1678"
+        ]
+      },
+      "navDate": "1630-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/40EFEFE51D294A489379411C47A4B0FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1630-1678, 1630-1678"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/21845ACA983F42219E2B108CCA10680C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "800. 1679-1724, 1679-1724"
+        ]
+      },
+      "navDate": "1679-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/21845ACA983F42219E2B108CCA10680C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1679-1724, 1679-1724"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CCCAC43877F748C587A17B378D4E371E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "801. 1725-1767, 1725-1767"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CCCAC43877F748C587A17B378D4E371E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1725-1767, 1725-1767"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0F929F3DFBC14FBB8605F81B8C6FAB41",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "802. 1768-1792, 1768-1792"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0F929F3DFBC14FBB8605F81B8C6FAB41",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1768-1792, 1768-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F80522E8E0F843098F084B5FBBCA687F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "803. 1792-1794, 1792-1794"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F80522E8E0F843098F084B5FBBCA687F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1792-1794, 1792-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

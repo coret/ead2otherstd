@@ -1,0 +1,332 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209378.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Aantekenboeken der secretarissen en archiefinventarissen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208576.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5B47B39B4ADD4A0CBDD1B37DA764A76A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "690. Register, houdende afschriften van privileges, sententiën en andere akten, en aantekeningen van ambtelijke en niet-ambtelijke aard. Aangelegd ca. 1460 door secretaris Jan Allertsz., aangevuld door diens zoon Cornelis Jansz. en bijgehouden tot ca. 1590, 'Oud-memoriaal van schepenen', 1460-1590"
+        ]
+      },
+      "navDate": "1460-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5B47B39B4ADD4A0CBDD1B37DA764A76A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register, houdende afschriften van privileges, sententiën en andere akten, en aantekeningen van ambtelijke en niet-ambtelijke aard. Aangelegd ca. 1460 door secretaris Jan Allertsz., aangevuld door diens zoon Cornelis Jansz. en bijgehouden tot ca. 1590, 'Oud-memoriaal van schepenen', 1460-1590"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0D5F49C9E83342E7AE7613BBB56F8B6E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "691. Aantekenregister van de stadssecretarissen, bevattende een instructie voor de secretaris van de schepenkamer met lijst van de salarissen der stadsfunctionarissen (1602); afschriften van privileges en keuren; en de inventaris van de stukken berustende in kisten en dozen op de kamer van burgemeesters, vervaardigd naar aanleiding van het vertrek van secretaris mr. Cornelis Musch, 1628-1636"
+        ]
+      },
+      "navDate": "1628-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0D5F49C9E83342E7AE7613BBB56F8B6E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekenregister van de stadssecretarissen, bevattende een instructie voor de secretaris van de schepenkamer met lijst van de salarissen der stadsfunctionarissen (1602); afschriften van privileges en keuren; en de inventaris van de stukken berustende in kisten en dozen op de kamer van burgemeesters, vervaardigd naar aanleiding van het vertrek van secretaris mr. Cornelis Musch, 1628-1636"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F0B5FAB377CA4E13B1449E105F323080",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "692. Aantekenregister van mr. Willem van der Aa, met een enkel stuk in het handschrift van zijn vader secretaris Anthony Willemsz. (van der Aa), bevattende afschriften van ordonnanties en keuren, formulieren van akten en brieven, stukken betreffende stadsfunctionarissen, en de inventaris van de loketkas voor privileges, octrooien en verdere charters, staande in de burgemeesterskamer, 1658"
+        ]
+      },
+      "navDate": "1658-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F0B5FAB377CA4E13B1449E105F323080",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekenregister van mr. Willem van der Aa, met een enkel stuk in het handschrift van zijn vader secretaris Anthony Willemsz. (van der Aa), bevattende afschriften van ordonnanties en keuren, formulieren van akten en brieven, stukken betreffende stadsfunctionarissen, en de inventaris van de loketkas voor privileges, octrooien en verdere charters, staande in de burgemeesterskamer, 1658"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/68F426594E6143079809004D4A835618",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "693. Aantekenboekje van de secretarissen, bevattende een lijst met adressen van functionarissen, formulieren, en een lijst met papieren in het vertrek van het secretariepersoneel aanwezig, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/68F426594E6143079809004D4A835618",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekenboekje van de secretarissen, bevattende een lijst met adressen van functionarissen, formulieren, en een lijst met papieren in het vertrek van het secretariepersoneel aanwezig, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209379.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Aantekeningen uit de resoluties van vroedschap, burgemeesteren en Weth, alsmede uit de requesten aan de Weth, alphabetisch geordend op onderwerp, over de jaren 1574-1720, aangelegd ca. 1705"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3B500775D85744A7A3FA4CD0AD273AD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "702. Inventaris van de loketkas der privileges, vrijwel gelijk aan de lijst in inventaris nr. 692, 1675"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3B500775D85744A7A3FA4CD0AD273AD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van de loketkas der privileges, vrijwel gelijk aan de lijst in inventaris nr. 692, 1675"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E65B0A4B4A5B4DF3ACCBEA14C98F0ECF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "703. Inventaris van de charters van Rotterdam, met hun indeling in de rubrieken van de loketkast, 1704, met de aangevulde heruitgave 1766, gedrukt"
+        ]
+      },
+      "navDate": "1704-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E65B0A4B4A5B4DF3ACCBEA14C98F0ECF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van de charters van Rotterdam, met hun indeling in de rubrieken van de loketkast, 1704, met de aangevulde heruitgave 1766, gedrukt"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209387.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inventaris van de charters, 1766, afzonderlijk, gedrukte exemplaren, ieder voorzien van onderling verschillende aantekeningen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C4CCA1A70A34359ABD541A2C1620167",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "708. Lijst van de papieren liggend in de kastjes 'onder de lessenaard' in het kantoor van burgemeesteren, 1767"
+        ]
+      },
+      "navDate": "1767-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C4CCA1A70A34359ABD541A2C1620167",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van de papieren liggend in de kastjes 'onder de lessenaard' in het kantoor van burgemeesteren, 1767"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/33826466185844DFAF9D8292CE52BA76",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "709. Lijst van stukken op de kamer van secretaris van schepenen betreffende de keuren, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/33826466185844DFAF9D8292CE52BA76",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van stukken op de kamer van secretaris van schepenen betreffende de keuren, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/328494B2E62C4748AEC5BFA7C2CD5ADD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "709a. Lijsten van stukken betreffende Rotterdamse aangelegenheden, hoofdzakelijk woelingen in 1786 en 1787, 1786-1787"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/328494B2E62C4748AEC5BFA7C2CD5ADD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van stukken betreffende Rotterdamse aangelegenheden, hoofdzakelijk woelingen in 1786 en 1787, 1786-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0197C0F2DB654C56A03678EE682D2587",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "710. Lijst van doop-, trouw- en begraaf registers in het jaar 1811 aanwezig, mogelijk dienende tot invoering van de burgerlijke stand van Rotterdam, ca. 1811, ca. 1811"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0197C0F2DB654C56A03678EE682D2587",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van doop-, trouw- en begraaf registers in het jaar 1811 aanwezig, mogelijk dienende tot invoering van de burgerlijke stand van Rotterdam, ca. 1811, ca. 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A58735DFC9E24DB8AA6E7DDB3C415663",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "711a. Register, houdende opgave van alle 'boeken, chartres en papieren' in het kantoor van de wethouders alsmede in het logement van de stad Rotterdam te 's-Gravenhage, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A58735DFC9E24DB8AA6E7DDB3C415663",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register, houdende opgave van alle 'boeken, chartres en papieren' in het kantoor van de wethouders alsmede in het logement van de stad Rotterdam te 's-Gravenhage, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/42FFFC14F0DA4AE7A7D62B2C92B68E81",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "781a. Processen-verbaal van de ontzegeling van de archieven der voormalige colleges van schepenen, vredemakers en Hoge Vierschaar van Schieland door de adjunct-maire van Rotterdam en van de overdracht aan de griffier van de rechtbank, met opgaaf van de daar aangetroffen stukken. Afschriften, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/42FFFC14F0DA4AE7A7D62B2C92B68E81",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Processen-verbaal van de ontzegeling van de archieven der voormalige colleges van schepenen, vredemakers en Hoge Vierschaar van Schieland door de adjunct-maire van Rotterdam en van de overdracht aan de griffier van de rechtbank, met opgaaf van de daar aangetroffen stukken. Afschriften, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

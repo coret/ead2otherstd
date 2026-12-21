@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212489.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Extracten uit de resoluties van de vroedschap houdende de lastgevingen voor de gedeputeerden ter Statenvergadering, ongewaarmerkt, 1669-1672"
+    ]
+  },
+  "navDate": "1669-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212386.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemene stukken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/06C56EE4FBBB45F3AD5EAA0F6ECD9E13",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2975. april 1669-april 1671, 1669-1671"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/06C56EE4FBBB45F3AD5EAA0F6ECD9E13",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "april 1669-april 1671, 1669-1671"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B2D685B8513C47C696D551581B5B48C5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2976. juli 1671-januari 1672, 1671-1672"
+        ]
+      },
+      "navDate": "1671-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B2D685B8513C47C696D551581B5B48C5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "juli 1671-januari 1672, 1671-1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F394FECD54C0479684FFB08CE51985AD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2977. januari 1672-april 1672, 1672"
+        ]
+      },
+      "navDate": "1672-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F394FECD54C0479684FFB08CE51985AD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "januari 1672-april 1672, 1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ADB5E487D88A4DB28EBC93A77002979C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2978. april 1672-augustus 1672, 1672"
+        ]
+      },
+      "navDate": "1672-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ADB5E487D88A4DB28EBC93A77002979C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "april 1672-augustus 1672, 1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

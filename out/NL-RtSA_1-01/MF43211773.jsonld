@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211773.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De route tussen de Oude Rijn en Amsterdam"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211656.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De binnenvaart naar Amsterdam"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B93941700E624F0EA09FB926228B581B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2400. Accoord tussen de overluiden van het Amsterdamse Veer en het ambachtsbestuur van Vriesekoop over het herstel en onderhoud van de brug aldaar, 1648-1649"
+        ]
+      },
+      "navDate": "1648-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B93941700E624F0EA09FB926228B581B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Accoord tussen de overluiden van het Amsterdamse Veer en het ambachtsbestuur van Vriesekoop over het herstel en onderhoud van de brug aldaar, 1648-1649"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8D8B443AF0F9404AAD27D10DEB2974CE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2401. Stukken betreffende een geschil tussen Haarlem en Rotterdam, Delft, 's-Gravenhage over het gebruik van de nieuwe vaart tussen Amsterdam en Gouda, aangelegd met octrooi van de Staten van Holland d.d. 1656 voor het vervoer van koopmanschappen, 1559-1700"
+        ]
+      },
+      "navDate": "1559-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8D8B443AF0F9404AAD27D10DEB2974CE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen Haarlem en Rotterdam, Delft, 's-Gravenhage over het gebruik van de nieuwe vaart tussen Amsterdam en Gouda, aangelegd met octrooi van de Staten van Holland d.d. 1656 voor het vervoer van koopmanschappen, 1559-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DF54FF549BFE42C4831FA19C80AB68F2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2402. Contract tussen het ambachtsbestuur van Langeraar en de marktschippers van Rotterdam, Delft en 's-Gravenhage op Amsterdam over het onderhoud van de Korte Aar vanaf de Oude Rijn tot de nieuwe vaart (1686), ongewaarmerkt afschrift voor de gedeputeerde mr. Marinus Groeninx, 1695"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DF54FF549BFE42C4831FA19C80AB68F2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen het ambachtsbestuur van Langeraar en de marktschippers van Rotterdam, Delft en 's-Gravenhage op Amsterdam over het onderhoud van de Korte Aar vanaf de Oude Rijn tot de nieuwe vaart (1686), ongewaarmerkt afschrift voor de gedeputeerde mr. Marinus Groeninx, 1695"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208786.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bijlagen bij de geheime vroedschapsresoluties, met tafels, 1771-1795"
+    ]
+  },
+  "navDate": "1771-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208608.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vroedschap, 1495-1795"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/70689B919A1B40889861B5C1B9786CCC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "187. bijlagen (band), 1771-1795"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/70689B919A1B40889861B5C1B9786CCC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "bijlagen (band), 1771-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/46B6BA9B92044FCCA7FBBF55EDAF775A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "188. fragment eigentijdse tafel alsmede moderne tafels, 1771-1795"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/46B6BA9B92044FCCA7FBBF55EDAF775A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "fragment eigentijdse tafel alsmede moderne tafels, 1771-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

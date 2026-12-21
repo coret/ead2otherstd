@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212261.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Behoeftigen buiten de stad"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212246.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke armenzorg en liefdadigheid"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2C7013EE927E4EEB82D1B67699252D44",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2782. Dossier betreffende de hulp verleend door de Staten van Holland via het Rotterdamse stadsbestuur inzake de vestiging van Salzburgers in Zeeuws-Vlaanderen, 1732-1733"
+        ]
+      },
+      "navDate": "1732-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2C7013EE927E4EEB82D1B67699252D44",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier betreffende de hulp verleend door de Staten van Holland via het Rotterdamse stadsbestuur inzake de vestiging van Salzburgers in Zeeuws-Vlaanderen, 1732-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7307F305E86343219BF6D7F65B2B47B6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2783. Stukken betreffende de hulp aan landverhuizers in verband met hun transport naar Amerika, 1722-1769"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7307F305E86343219BF6D7F65B2B47B6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de hulp aan landverhuizers in verband met hun transport naar Amerika, 1722-1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

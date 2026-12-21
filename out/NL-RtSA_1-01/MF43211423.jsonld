@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211423.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Prijsbeheersing en controle levensmiddelen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211313.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Economische zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FA914351B7AB4AA39265F3ED0292AAD5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2121. Register van de wekelijks vastgestelde broodprijzen, 'broodzetting', 1609-1612"
+        ]
+      },
+      "navDate": "1609-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FA914351B7AB4AA39265F3ED0292AAD5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van de wekelijks vastgestelde broodprijzen, 'broodzetting', 1609-1612"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2A245F61603B4753973527AE3EBDA2EF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2122. Stukken betreffende de behandeling van het request van de broodbakkers in Schieland over de broodzetting in hun gebied, 1755"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2A245F61603B4753973527AE3EBDA2EF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de behandeling van het request van de broodbakkers in Schieland over de broodzetting in hun gebied, 1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/85555841396D478AA88A98C42227BD5C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2123. Stukken betreffende de uitvoering van een plakaat van de Staten van Holland d.d. 1771 december 20 betreffende de beperking van het graanverbruik in mouterijen en stokerijen, 1771/1772"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/85555841396D478AA88A98C42227BD5C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de uitvoering van een plakaat van de Staten van Holland d.d. 1771 december 20 betreffende de beperking van het graanverbruik in mouterijen en stokerijen, 1771/1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/666C78E371144B04B3685FABB73F52E3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2124. Stukken betreffende de in het brood te verwerken grondstoffen, en de invloed daarvan op de opbrengst der accijnzen, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/666C78E371144B04B3685FABB73F52E3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de in het brood te verwerken grondstoffen, en de invloed daarvan op de opbrengst der accijnzen, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C33C5E63488D4773A49AD72E4592E5EB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2125. Dossier inzake de prijsbeheersing van het brood en de aan- en verkoop van granen door de stad, 1789-1791"
+        ]
+      },
+      "navDate": "1789-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C33C5E63488D4773A49AD72E4592E5EB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier inzake de prijsbeheersing van het brood en de aan- en verkoop van granen door de stad, 1789-1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/570031C2C20B4A87824D3398ECB7ACF2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2126. Rekening en verantwoording van Pieter Baelde van voor de stad in 1795 ingekochte en in 1796 verkochte granen, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/570031C2C20B4A87824D3398ECB7ACF2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening en verantwoording van Pieter Baelde van voor de stad in 1795 ingekochte en in 1796 verkochte granen, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B86D508ABFD449229EDFBC5B8968D8B9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2127. Stukken bettreffende de zetting van de brandewijnen en het gedistilleerd, kort na 1791, 1791"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B86D508ABFD449229EDFBC5B8968D8B9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken bettreffende de zetting van de brandewijnen en het gedistilleerd, kort na 1791, 1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

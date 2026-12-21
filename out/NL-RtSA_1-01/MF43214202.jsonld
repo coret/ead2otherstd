@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214202.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van het beheer van de geconsigneerde gelden, door stadssecretarissen gedaan ter rekenkamer, 1684-1816"
+    ]
+  },
+  "navDate": "1684-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214201.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekening en verantwoording"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC248C350716426081F9CF5D81547FA6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4379. Secretaris mr. J. Timmers, 1721-1725, afgehoord 1737"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC248C350716426081F9CF5D81547FA6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Secretaris mr. J. Timmers, 1721-1725, afgehoord 1737"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C2E41E8CFAD44081926FC4367B91C888",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4380. Secretaris mr. J. Timmers, 1725-1731, afgehoord 1738"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C2E41E8CFAD44081926FC4367B91C888",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Secretaris mr. J. Timmers, 1725-1731, afgehoord 1738"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AEC36AA55B97471297BB68689CBC1DE3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4382. Secretaris mr. H. Gevers, 1738-1743, afgehoord 1743"
+        ]
+      },
+      "navDate": "1738-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AEC36AA55B97471297BB68689CBC1DE3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Secretaris mr. H. Gevers, 1738-1743, afgehoord 1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

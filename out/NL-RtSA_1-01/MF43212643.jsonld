@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212643.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van de vroedschap en opvolgende colleges geëxtraheerd ten behoeve van de rekenkamer, 1691-1810"
+    ]
+  },
+  "navDate": "1691-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212637.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Notulen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B88B90B5364946FE87278F69A0692D29",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3055. 1691-1711, 1691-1711"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B88B90B5364946FE87278F69A0692D29",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1691-1711, 1691-1711"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F337EB6162894ED5A0A74FCEBA135622",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3056. 1705-1740, 1705-1740"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F337EB6162894ED5A0A74FCEBA135622",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1705-1740, 1705-1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

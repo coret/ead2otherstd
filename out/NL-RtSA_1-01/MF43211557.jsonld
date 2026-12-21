@@ -1,0 +1,312 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211557.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken van algemene aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211556.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Haringvisserij (Grote Visserij)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ABDAC21B584543029173D420DB231763",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2231. Akte houdende verklaring van het stadsbestuur van Den Briel, dat men vrij is daar ter plaatse gekochte vis met schepen naar eigen keuze te vervoeren, 1535"
+        ]
+      },
+      "navDate": "1535-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ABDAC21B584543029173D420DB231763",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende verklaring van het stadsbestuur van Den Briel, dat men vrij is daar ter plaatse gekochte vis met schepen naar eigen keuze te vervoeren, 1535"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3168339140F44680B46563406C7506E4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2233. Overeenkomst tussen Keulen als stapelplaats enerzijds en Delft, Rotterdam en Schiedam anderzijds over het prepareren en verpakken van de haring, 1565-1700"
+        ]
+      },
+      "navDate": "1565-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3168339140F44680B46563406C7506E4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Overeenkomst tussen Keulen als stapelplaats enerzijds en Delft, Rotterdam en Schiedam anderzijds over het prepareren en verpakken van de haring, 1565-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC23D56E6B20468AAEAC103A54422185",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2234. Stukken betreffende een proces voor het Hof tussen Rotterdam en Dordrecht over het inspecteren van de haringtonnen, 1582"
+        ]
+      },
+      "navDate": "1582-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC23D56E6B20468AAEAC103A54422185",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces voor het Hof tussen Rotterdam en Dordrecht over het inspecteren van de haringtonnen, 1582"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B18B5FC934284B43A02AB00192A36E4A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2235. Formulier voor de ondervraging van haringvissers, eind 16de eeuw, gedrukt, met later daarin aangebrachte correcties in handschrift"
+        ]
+      },
+      "navDate": "1575-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B18B5FC934284B43A02AB00192A36E4A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Formulier voor de ondervraging van haringvissers, eind 16de eeuw, gedrukt, met later daarin aangebrachte correcties in handschrift"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8C02BA701F3A4BA882F73B95E8C97A5E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2236. Stukken betreffende het proces gevoerd voor het Hof van Holland en de Hoge Raad tussen de steden Amsterdam en Rotterdam over de Rotterdamse keuren inzake de bewerking en verpakking van de aldaar aangevoerde haring, 1599-1603"
+        ]
+      },
+      "navDate": "1599-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8C02BA701F3A4BA882F73B95E8C97A5E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het proces gevoerd voor het Hof van Holland en de Hoge Raad tussen de steden Amsterdam en Rotterdam over de Rotterdamse keuren inzake de bewerking en verpakking van de aldaar aangevoerde haring, 1599-1603"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5E219B6AFC124413A25A97ACDB938795",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2237. Contracten gesloten door de stad met haringreders uit Delfshaven inzake hun overkomst naar Rotterdam, 1638"
+        ]
+      },
+      "navDate": "1638-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5E219B6AFC124413A25A97ACDB938795",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contracten gesloten door de stad met haringreders uit Delfshaven inzake hun overkomst naar Rotterdam, 1638"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/530F5BF195D847E1992533F4C206DEEF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2238. Stukken betreffende klachten van Duitse steden over misbruiken in de haringhandel, 1683-1715"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/530F5BF195D847E1992533F4C206DEEF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende klachten van Duitse steden over misbruiken in de haringhandel, 1683-1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6156B783CFAD42A087F268620AB88535",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2239. Register van verleende permissie voor ventjagers en schippers die op verse haring uitvaren, 1717-1751"
+        ]
+      },
+      "navDate": "1717-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6156B783CFAD42A087F268620AB88535",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van verleende permissie voor ventjagers en schippers die op verse haring uitvaren, 1717-1751"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E0A977A77BB54AE9BD3A3F958DD66812",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2240. Register van beëdiging van te Rotterdam uitgevaren haringvissers en van binnengebrachte haring, 1754-1782"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E0A977A77BB54AE9BD3A3F958DD66812",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van beëdiging van te Rotterdam uitgevaren haringvissers en van binnengebrachte haring, 1754-1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5D63796689C746F584826A7CEC18393B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2241. Akte van verhuur door Jan Coning aan de stad van een huisje in de Jufferstraat voor een viskeuring, 1720"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5D63796689C746F584826A7CEC18393B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur door Jan Coning aan de stad van een huisje in de Jufferstraat voor een viskeuring, 1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B1AF7437C5F34BB9B7FD22F14F7000D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2242. Aantekeningen betreffende de handel in bokking, 1733-1735"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B1AF7437C5F34BB9B7FD22F14F7000D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen betreffende de handel in bokking, 1733-1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F3046B3C39D4F91B6D27135DFB430CD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2243. Memorie van de bokkingrooksters en de kooplieden in bokking over de zware concurrentie van de vissers uit de kustdorpen, 2de helft 18de eeuw"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F3046B3C39D4F91B6D27135DFB430CD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van de bokkingrooksters en de kooplieden in bokking over de zware concurrentie van de vissers uit de kustdorpen, 2de helft 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211077.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "'Blaffert van de incomsten van Cralingen', 1722-1810"
+    ]
+  },
+  "navDate": "1722-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211070.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rentmeesters-administratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EBF02350B79A41A0B8CF3AEF508AB6E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1862. Deel 1, 1722-1810"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EBF02350B79A41A0B8CF3AEF508AB6E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 1, 1722-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BDAA59986A8340C5B64C4DD7A87A0295",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1863. Deel 2, 1722-1810"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BDAA59986A8340C5B64C4DD7A87A0295",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 2, 1722-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/47091B0E8D8448B1999F09B8EF4D1158",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1864. Deel 3, 1722-1810"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/47091B0E8D8448B1999F09B8EF4D1158",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 3, 1722-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

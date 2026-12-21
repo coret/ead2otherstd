@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210858.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bevolking"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EBA570E91B304471BD9D5E32589E177C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1709. (2613) Waarschouwinge betreffende de vestiging van vreemdelingen binnen het ambacht, 1687"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EBA570E91B304471BD9D5E32589E177C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2613) Waarschouwinge betreffende de vestiging van vreemdelingen binnen het ambacht, 1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BB588DE2F6E94DF6BACEBB4D4C08ED89",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1710. (2614) Keur van schout en regenten betreffende de vestiging van vreemdelingen binnen het ambacht, 1756"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BB588DE2F6E94DF6BACEBB4D4C08ED89",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2614) Keur van schout en regenten betreffende de vestiging van vreemdelingen binnen het ambacht, 1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

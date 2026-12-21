@@ -1,0 +1,102 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209724.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Poorterschap"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209723.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Burgerschap"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209725.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van personen aan wie het poorterschap verleend is, 1699-1811"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DB8BB01BD84C44798394EA2DD90722CF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "935. Formulieren van poortereed, concepten in het Nederlands, Frans en Engels, en onbeschreven akten van poorterschap, 1690-1798"
+        ]
+      },
+      "navDate": "1690-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DB8BB01BD84C44798394EA2DD90722CF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Formulieren van poortereed, concepten in het Nederlands, Frans en Engels, en onbeschreven akten van poorterschap, 1690-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B40F1DBDE55940DDABAE74BD1FD6E3E6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "936. Kwartaaloverzichten van de gelden, betaald door nieuwe poorters over de periode november 1748-november 1768, 1770"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B40F1DBDE55940DDABAE74BD1FD6E3E6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kwartaaloverzichten van de gelden, betaald door nieuwe poorters over de periode november 1748-november 1768, 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

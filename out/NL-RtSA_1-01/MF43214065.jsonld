@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214065.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verklaringen van door de stad met een ambt begiftigden over hun genoten tractementen en emolumenten, voorzien van het kleinzegel in de deswege vereiste hoogte, 1807-1809"
+    ]
+  },
+  "navDate": "1807-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214040.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Klein zegel op de neringen of patentrecht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A6B451FA2B494EA2984C37CCF668349C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4265. Pak 1, 1807-1809"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A6B451FA2B494EA2984C37CCF668349C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Pak 1, 1807-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/03D9732C10AE4462BEFBF07D65A43A87",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4266. Pak 2, 1807-1809"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/03D9732C10AE4462BEFBF07D65A43A87",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Pak 2, 1807-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/488B59C886014368B5DEA317F54AB619",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4267. Pak 3, 1807-1809"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/488B59C886014368B5DEA317F54AB619",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Pak 3, 1807-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209245.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties, missiven en requesten"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208897.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Dagelijks bestuur"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F46802F214604EB0A474E162F3E2D888",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "569. Aantekenboekje met besluiten van het College van de Weth, 1631-1640"
+        ]
+      },
+      "navDate": "1631-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F46802F214604EB0A474E162F3E2D888",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekenboekje met besluiten van het College van de Weth, 1631-1640"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209246.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de Weth, 1702-1795"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA16F32FC70B41F493BA95E3E4E0B0B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "654. Bijlagen bij de resoluties houdende stukken omtrent de juistheid der resoluties en daarin opgenomen verklaringen, 1785-1786"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA16F32FC70B41F493BA95E3E4E0B0B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen bij de resoluties houdende stukken omtrent de juistheid der resoluties en daarin opgenomen verklaringen, 1785-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209335.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Minuut-resoluties van de Weth, 1657/1658, 1688, 1695/1698, 1705-1709, 1717-1742, 1746-1753, 1769-1792, 1794-1795, 'Quaterns van de resolutiën'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209354.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met afschriften van ingekomen en minuten van uitgaande brieven, 1676-1794"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209359.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ingekomen requesten 1665-1794"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209363.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met de ingekomen requesten en daarop genomen besluiten, 1778-1796"
+        ]
+      },
+      "navDate": "1778-01-01T00:00:00Z"
+    }
+  ]
+}

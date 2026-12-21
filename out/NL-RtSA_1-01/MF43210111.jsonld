@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210111.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Privileges"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210105.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rechtspraak en andere juridische aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87C7F92E717041FD84679886538DF23F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1225. Akte van keizer Karel V houdende nadere bepalingen voor het verkrijgen van brieven van cessie door failliete personen, 1519, met twee aantekeningen over de publieke afkondiging vanaf het stadhuis, 1522 en 1554"
+        ]
+      },
+      "navDate": "1519-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87C7F92E717041FD84679886538DF23F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van keizer Karel V houdende nadere bepalingen voor het verkrijgen van brieven van cessie door failliete personen, 1519, met twee aantekeningen over de publieke afkondiging vanaf het stadhuis, 1522 en 1554"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4D8678BF18E641D9B2F47DC6FF4B720C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1232. Octrooi van de Staten van Holland op de keur, houdende de vervaardiging van een register van alle onroerende goederen met aantekening van de daarop rustende hypotheken, renten etc. ter bevordering van de rechtszekerheid, welk register het stadsprotocol genoemd wordt, 1622, met aantekening van de verlenging van het octrooi, 1626, 1627, 1622-1627"
+        ]
+      },
+      "navDate": "1622-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4D8678BF18E641D9B2F47DC6FF4B720C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Octrooi van de Staten van Holland op de keur, houdende de vervaardiging van een register van alle onroerende goederen met aantekening van de daarop rustende hypotheken, renten etc. ter bevordering van de rechtszekerheid, welk register het stadsprotocol genoemd wordt, 1622, met aantekening van de verlenging van het octrooi, 1626, 1627, 1622-1627"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/46B0E0DB082B4643A2DB158BC87C2AD8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1233. Akte van prolongatie van het octrooi op het stadsprotocol, 1629"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/46B0E0DB082B4643A2DB158BC87C2AD8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van prolongatie van het octrooi op het stadsprotocol, 1629"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

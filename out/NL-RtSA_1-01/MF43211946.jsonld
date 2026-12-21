@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211946.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Dordrecht en omstreken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De rivieren"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DB931FA237674CB6958E9600001F5BBF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2545. Stukken betreffende de verzanding van de Werkendamse killen in de Biesbos, 1699-1710"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DB931FA237674CB6958E9600001F5BBF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de verzanding van de Werkendamse killen in de Biesbos, 1699-1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7ADCBD2365844689B18C36532A92374C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2546. Rapporten van deskundigen, onder andere Cruquius betreffende de verbetering van de rivier tussen Gorinchem en Dordrecht, 1731-1742"
+        ]
+      },
+      "navDate": "1731-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7ADCBD2365844689B18C36532A92374C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rapporten van deskundigen, onder andere Cruquius betreffende de verbetering van de rivier tussen Gorinchem en Dordrecht, 1731-1742"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208984.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Requesten, vóór afdoening behandeld in de vergadering der vroedschap, 1707-1795"
+    ]
+  },
+  "navDate": "1707-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208969.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Requesten en beschikkingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8A00E79036EB4640BB191CD35098BDC0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "337. 1707-1733, 1707-1733"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8A00E79036EB4640BB191CD35098BDC0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1707-1733, 1707-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6F2A5E542C2147AB82BBE002E9A84143",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "338. 1734-1745, 1734-1745"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6F2A5E542C2147AB82BBE002E9A84143",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1734-1745, 1734-1745"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7741459CE0264E2B9924D8AA5016B2D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "339. 1746-1755, 1746-1755"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7741459CE0264E2B9924D8AA5016B2D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1746-1755, 1746-1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CC18C4DB706A4CE7929BE67AA044985E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "340. 1756-1779, 1756-1779"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CC18C4DB706A4CE7929BE67AA044985E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1756-1779, 1756-1779"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/89CB9122F91D44FA8BA9766FD15C026C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "341. 1782-1789, 1782-1789"
+        ]
+      },
+      "navDate": "1782-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/89CB9122F91D44FA8BA9766FD15C026C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1782-1789, 1782-1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3EC7EE287EF3435FB64B602DF7BEA994",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "342. 1790-1795, 1790-1795"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3EC7EE287EF3435FB64B602DF7BEA994",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1790-1795, 1790-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

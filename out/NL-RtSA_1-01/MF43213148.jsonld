@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213148.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van rekenplichtige officieren en colleges voorzover niet van ambachtsheerlijke aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213124.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hoofdstukken van de inkomsten en uitgaven"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/95301C1A0B0249EFA14F6DA5561DF8C6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3524. Stuk behorende tot de rekening van de baljuw, 1742-1743"
+        ]
+      },
+      "navDate": "1742-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/95301C1A0B0249EFA14F6DA5561DF8C6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stuk behorende tot de rekening van de baljuw, 1742-1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

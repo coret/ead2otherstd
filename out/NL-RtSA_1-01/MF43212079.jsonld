@@ -1,0 +1,58 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212079.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bestuurlijke kwesties, geschillen, financiële bescheiden"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212068.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Relaties met het hoogheemraadschap van Schieland"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212097.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van het Wierikkerdijkgeld, 1684-1812"
+        ]
+      },
+      "navDate": "1684-01-01T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215288.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Inventaris"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215274.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de commissarissen c.q. Het bureau belast met de inkwartiering, verzorging en kazernering van militairen 1795-1896"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E4128EE85530493BB3DDD2D7D028C00C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5229. Notulen van de commissie uit de Raad ter verzorging der Franse troepen binnen Rotterdam, 1804-1806, en van heren commissarissen tot de inkwartiering en kazernering der stad Rotterdam, 1816-1834"
+        ]
+      },
+      "navDate": "1804-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E4128EE85530493BB3DDD2D7D028C00C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Notulen van de commissie uit de Raad ter verzorging der Franse troepen binnen Rotterdam, 1804-1806, en van heren commissarissen tot de inkwartiering en kazernering der stad Rotterdam, 1816-1834"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

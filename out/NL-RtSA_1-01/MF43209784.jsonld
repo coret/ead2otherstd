@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209784.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de verkiezingen voor het provinciaal bestuur in februari 1797"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209778.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Nationaal burgerrecht en verkiezingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C071999471794903855E38005499DFD8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "983. Processen-verbaal van het verhandelde in de Grondvergaderingen, 16 februari 1797, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C071999471794903855E38005499DFD8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Processen-verbaal van het verhandelde in de Grondvergaderingen, 16 februari 1797, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0B9DFE619E434D6C83366FDEF285D80E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "984. Einduitslag, lijsten van de stembureaus met hun bezetting, voorschriften en formulieren, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0B9DFE619E434D6C83366FDEF285D80E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Einduitslag, lijsten van de stembureaus met hun bezetting, voorschriften en formulieren, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

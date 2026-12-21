@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210928.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verwerving, eigendom en belening"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210923.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hogenban (onder overschie)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6892564075E54E41A3382F9B6682B095",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1763. (533) Register van de goederen verbonden aan de heerlijkheid van de Hogenban, met aantekeningen van daaraan verbonden inkomsten, alsmede aantekeningen van kosten van koop in 1510 en verkoop in 1538"
+        ]
+      },
+      "navDate": "1510-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6892564075E54E41A3382F9B6682B095",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(533) Register van de goederen verbonden aan de heerlijkheid van de Hogenban, met aantekeningen van daaraan verbonden inkomsten, alsmede aantekeningen van kosten van koop in 1510 en verkoop in 1538"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/467484B229264B569841B58099A4ACC5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1764. (533) Stukken betreffende de geschillen van de stad met de familie van Assen-Delft over de Hogenban, 1565-1700"
+        ]
+      },
+      "navDate": "1565-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/467484B229264B569841B58099A4ACC5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(533) Stukken betreffende de geschillen van de stad met de familie van Assen-Delft over de Hogenban, 1565-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3573939AFBAD45C4A8A6E0CEABF9A54F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1765. (533) Extracten uit de stadsrekeningen van Rotterdam 1512-1520, 1534-1565"
+        ]
+      },
+      "navDate": "1534-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3573939AFBAD45C4A8A6E0CEABF9A54F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(533) Extracten uit de stadsrekeningen van Rotterdam 1512-1520, 1534-1565"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1AAE596E60D849B0AA62DF968B97BCFB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1766. (542) Akte van keizer Maximiliaan en aartshertog Karel, houdende belening van Jan Pieter Jansz., burgemeester van Rotterdam, als sterfheer van de stad, met een deel van de ambachtsheerlijkheid van Overschie, in opdracht van Aleid van Kijfhoek, vrouwe van Assendelft 1511, 1643"
+        ]
+      },
+      "navDate": "1643-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1AAE596E60D849B0AA62DF968B97BCFB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(542) Akte van keizer Maximiliaan en aartshertog Karel, houdende belening van Jan Pieter Jansz., burgemeester van Rotterdam, als sterfheer van de stad, met een deel van de ambachtsheerlijkheid van Overschie, in opdracht van Aleid van Kijfhoek, vrouwe van Assendelft 1511, 1643"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C9F73229940F4AECA2A87D83F2BD621C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1768. (544) Akte van koning Philips, houdende belening met een deel van de ambachtsheerlijkheid Overschie van Pieter Allartsz., poorter en vroedschap van Rotterdam, 1565, gewaarmerkt extract 1643"
+        ]
+      },
+      "navDate": "1565-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C9F73229940F4AECA2A87D83F2BD621C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(544) Akte van koning Philips, houdende belening met een deel van de ambachtsheerlijkheid Overschie van Pieter Allartsz., poorter en vroedschap van Rotterdam, 1565, gewaarmerkt extract 1643"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/620BBE6F75F748F588A80DBCF7B577D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1771. (547) Request van Rotterdam aan de Staten van Holland tot conversie van het leenperceel van Overschie de stad toekomend in een onversterflijk erfleen, 1664-1668"
+        ]
+      },
+      "navDate": "1664-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/620BBE6F75F748F588A80DBCF7B577D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(547) Request van Rotterdam aan de Staten van Holland tot conversie van het leenperceel van Overschie de stad toekomend in een onversterflijk erfleen, 1664-1668"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8733048EC74B403BB595FFFCBAD03641",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1773. (547) Akte houdende specificatie van de leenrechten bij de verheffing onder vorig nummer, 1668"
+        ]
+      },
+      "navDate": "1668-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8733048EC74B403BB595FFFCBAD03641",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(547) Akte houdende specificatie van de leenrechten bij de verheffing onder vorig nummer, 1668"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

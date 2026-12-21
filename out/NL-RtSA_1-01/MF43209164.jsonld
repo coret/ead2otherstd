@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209164.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stedelijke keuren, vastgesteld 1638-1716, ca. 1675-1720, gedrukte exemplaren"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209156.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke keuren en verordeningen ter publicatie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6EDD4CC83B3C4AA88CC9D20C1D3A2EC1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "495. Band 1, 1675-1720"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6EDD4CC83B3C4AA88CC9D20C1D3A2EC1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 1, 1675-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ACB3E867A6AC47C7B7E77F4063D18B6A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "496. Band 2, 1675-1720"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ACB3E867A6AC47C7B7E77F4063D18B6A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 2, 1675-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B70B6DB7A06F480C80EF43E3E50DB343",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "497. Band 3, 1675-1720"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B70B6DB7A06F480C80EF43E3E50DB343",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 3, 1675-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/325024EAC9AF44B1B050914880D54EB3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "498. Band 4, 1675-1720"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/325024EAC9AF44B1B050914880D54EB3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 4, 1675-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C87F83744FD4E4E8C72FE0A8C3BA106",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "499. Band 5, 1675-1720"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C87F83744FD4E4E8C72FE0A8C3BA106",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 5, 1675-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214178.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Liquidatieboeken van de stadssecretarissen belast met het beheer van de geconsigneerde gelden, 1710-1811"
+    ]
+  },
+  "navDate": "1710-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214176.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Liquidatie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/464CA0C738D7421393623D0129ABBAB9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4352. 1738-1743, 1738-1743"
+        ]
+      },
+      "navDate": "1738-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/464CA0C738D7421393623D0129ABBAB9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1738-1743, 1738-1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E212DB8D2FB46D49546013C603E9DE8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4353. 1744-1753, 1744-1753"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E212DB8D2FB46D49546013C603E9DE8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1744-1753, 1744-1753"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/32A06790DE7A4AF6B55978856B55232F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4354. 1753-1758, 1753-1758"
+        ]
+      },
+      "navDate": "1753-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/32A06790DE7A4AF6B55978856B55232F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1753-1758, 1753-1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/61CE543E05EE45BD999582AFCB92D054",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4361. 1785-1787, 1785-1787"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/61CE543E05EE45BD999582AFCB92D054",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785-1787, 1785-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

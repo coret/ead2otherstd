@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209663.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende een geschil met Delft over het recht van visserij in de Schie van de Bildersheul tot het dorp van Overschie, 1512"
+    ]
+  },
+  "navDate": "1512-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209662.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7BB3EC1A2F55491A94DA25B0E9F69258",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "900. Akten onder het vorige nummer, afschrift begin 17de eeuw, begin 17de eeuw"
+        ]
+      },
+      "navDate": "1600-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7BB3EC1A2F55491A94DA25B0E9F69258",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten onder het vorige nummer, afschrift begin 17de eeuw, begin 17de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

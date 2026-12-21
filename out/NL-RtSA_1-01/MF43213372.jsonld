@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213372.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Overige"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213357.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Leningen en subsidies verstrekt door de stad aan derden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F8AB0CAB04E49DB837AF0F0D1619903",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3709. Stukken betreffende de verstrekking van hypotheken aan particulieren onder verband van enige plantages in de kolonie Suriname, 1754-1788"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F8AB0CAB04E49DB837AF0F0D1619903",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de verstrekking van hypotheken aan particulieren onder verband van enige plantages in de kolonie Suriname, 1754-1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

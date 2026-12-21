@@ -1,0 +1,1410 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211805.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Binnenlandse beurtvaart (per plaats)"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211798.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schippersbeurtvaart"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4206BFCB52884BEFB8DF68B1DA8B1D95",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2423. Conventie tussen Alkmaar en Rotterdam houdende herzien reglement met vrachtlijst voor het beurtveer tussen beide steden, 1775-1776"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4206BFCB52884BEFB8DF68B1DA8B1D95",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Conventie tussen Alkmaar en Rotterdam houdende herzien reglement met vrachtlijst voor het beurtveer tussen beide steden, 1775-1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4CF1F0BC1562449FB64470746B68949A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2424. Stukken betreffende de regelingen voor het beurtveer tussen Amsterdam en Rotterdam en de toepassing daarvan, 1609-1616"
+        ]
+      },
+      "navDate": "1609-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4CF1F0BC1562449FB64470746B68949A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de regelingen voor het beurtveer tussen Amsterdam en Rotterdam en de toepassing daarvan, 1609-1616"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1B20F7089DF14BB48DDC8FA729065BF2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2426. Request van overluiden van de Amsterdamse veerschippers aan burgemeesteren om bepaalde verbeteringen te mogen doorvoeren, 1641"
+        ]
+      },
+      "navDate": "1641-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1B20F7089DF14BB48DDC8FA729065BF2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van overluiden van de Amsterdamse veerschippers aan burgemeesteren om bepaalde verbeteringen te mogen doorvoeren, 1641"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E8DA84DB1E124E0C80550D612A89AD03",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2427. Missive van D.A. Meerman van der Goes aan pensionaris G.K. van Ho-gendorp over de ordonnantie voor het beurtveer Amsterdam-Rotterdam v.v, 1789"
+        ]
+      },
+      "navDate": "1789-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E8DA84DB1E124E0C80550D612A89AD03",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van D.A. Meerman van der Goes aan pensionaris G.K. van Ho-gendorp over de ordonnantie voor het beurtveer Amsterdam-Rotterdam v.v, 1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4861879EDD824CAEA03DD0CFC4779790",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2428. Concept van een aanvulling op de ordonnantie voor het Amsterdamse beurtveer, 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4861879EDD824CAEA03DD0CFC4779790",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concept van een aanvulling op de ordonnantie voor het Amsterdamse beurtveer, 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D20951C86AE64147B5E9CF7679EA9796",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2429. Missive van de Kamer van Koophandel, Zeevaart en Fabrieken der stad Rotterdam aan de raadscommissie voor handel en verkeer aldaar over de ordonnantie voor het beurtvaartverkeer tussen Amsterdam en Rotterdam, met 2 bijlagen, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D20951C86AE64147B5E9CF7679EA9796",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van de Kamer van Koophandel, Zeevaart en Fabrieken der stad Rotterdam aan de raadscommissie voor handel en verkeer aldaar over de ordonnantie voor het beurtvaartverkeer tussen Amsterdam en Rotterdam, met 2 bijlagen, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211806.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de regeling van het beurtveer Arnhem-Rotterdam v.v, 1792"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/409C5AF9F6BB417ABBE3761B082BEFEC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2432. Stukken betreffende de bestelmeester van het veer op Arnhem, Nijmegen, Emmerik en steden van Culemborg tot Arnhem, 1771-1805"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/409C5AF9F6BB417ABBE3761B082BEFEC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de bestelmeester van het veer op Arnhem, Nijmegen, Emmerik en steden van Culemborg tot Arnhem, 1771-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4693EAC73A0041D59B200333C1EB8F41",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2433. Missive van Bergen op Zoom aan Rotterdam met het verzoek om hun schippers vrij te laten laden, zoals dat aan Rotterdammers te Bergen op Zoom wordt toegestaan, 1477"
+        ]
+      },
+      "navDate": "1477-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4693EAC73A0041D59B200333C1EB8F41",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Bergen op Zoom aan Rotterdam met het verzoek om hun schippers vrij te laten laden, zoals dat aan Rotterdammers te Bergen op Zoom wordt toegestaan, 1477"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E19FE1A656B745B19F599526FE056382",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2434. Stukken betreffende regeling van het beurtveer Bergen op Zoom-Rotterdam v.v., naar aanleiding van het geschil tussen Jan Claesz, alias Dikke Jan, marktschipper van Rotterdam op Bergen op Zoom, met het schippers-gilde aldaar, 1477-1628"
+        ]
+      },
+      "navDate": "1477-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E19FE1A656B745B19F599526FE056382",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende regeling van het beurtveer Bergen op Zoom-Rotterdam v.v., naar aanleiding van het geschil tussen Jan Claesz, alias Dikke Jan, marktschipper van Rotterdam op Bergen op Zoom, met het schippers-gilde aldaar, 1477-1628"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4C47A0B2CA1B4AC8A3541EE9722D9DAC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2435. Missiven van Bergen op Zoom over het beurtveer met Rotterdam, 1718-1720"
+        ]
+      },
+      "navDate": "1718-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4C47A0B2CA1B4AC8A3541EE9722D9DAC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven van Bergen op Zoom over het beurtveer met Rotterdam, 1718-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AD5FD6EE4E2D46EEB1830ECA37603AF8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2436. Missive van Breda verklarende dat ter stede de vrije lading gebruik is, met het verzoek om gelijk recht voor hun schippers te Rotterdam, 1543"
+        ]
+      },
+      "navDate": "1543-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AD5FD6EE4E2D46EEB1830ECA37603AF8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Breda verklarende dat ter stede de vrije lading gebruik is, met het verzoek om gelijk recht voor hun schippers te Rotterdam, 1543"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/16DF971A36B247A282E70A97FC70C84C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2437. Stukken betreffende de overeenkomst gesloten tussen de schippersgilden van Breda en Rotterdam over het beurtveer op beide steden, 1600"
+        ]
+      },
+      "navDate": "1600-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/16DF971A36B247A282E70A97FC70C84C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de overeenkomst gesloten tussen de schippersgilden van Breda en Rotterdam over het beurtveer op beide steden, 1600"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/755C3A538BA44FE9B2F0A8493A8DE260",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2438. Missive van Breda over het beurtveer met Rotterdam, 1644"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/755C3A538BA44FE9B2F0A8493A8DE260",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Breda over het beurtveer met Rotterdam, 1644"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/95F83A7FBF5A4638A09C61CA774D1DCA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2439. Dossier van pensionaris I. van Hoornbeeck over het opstellen van een nieuwe ordonnantie voor het beurtveer van Breda naar Rotterdam v.v, 1543-1719"
+        ]
+      },
+      "navDate": "1543-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/95F83A7FBF5A4638A09C61CA774D1DCA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van pensionaris I. van Hoornbeeck over het opstellen van een nieuwe ordonnantie voor het beurtveer van Breda naar Rotterdam v.v, 1543-1719"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D4B65C18463D4A2E9E0F5709EF1006F9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2440. Missive van de rentmeester-generaal van Voorne over de vrije lading van Rotterdamse schippers op de marktdagen te Den Briel, mits onder wederkerigheid, 1526"
+        ]
+      },
+      "navDate": "1526-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D4B65C18463D4A2E9E0F5709EF1006F9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van de rentmeester-generaal van Voorne over de vrije lading van Rotterdamse schippers op de marktdagen te Den Briel, mits onder wederkerigheid, 1526"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1926A12C48D14F7CB31499B72F9F00B1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2442. Stukken ingekomen over het beurtveer Rotterdam -Den Briel, 1719-1783"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1926A12C48D14F7CB31499B72F9F00B1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken ingekomen over het beurtveer Rotterdam -Den Briel, 1719-1783"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/436D0DBC5C0A4B72A2BC3419E8665FAD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2443. Conventie tussen de steden Buren en Rotterdam over de vervulling van de beurtschippersplaats tussen beide steden, 1751"
+        ]
+      },
+      "navDate": "1751-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/436D0DBC5C0A4B72A2BC3419E8665FAD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Conventie tussen de steden Buren en Rotterdam over de vervulling van de beurtschippersplaats tussen beide steden, 1751"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2761EB4D37624530B90A65EDAB5CB12E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2444. Akte van aanstelling door de Staten van het kwartier van Nijmegen, als overheren van de stad en het graafschap Culemborg, voor Reinier van Wulfsweerd als marktschipper van Culemborg op Rotterdam, 1733"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2761EB4D37624530B90A65EDAB5CB12E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanstelling door de Staten van het kwartier van Nijmegen, als overheren van de stad en het graafschap Culemborg, voor Reinier van Wulfsweerd als marktschipper van Culemborg op Rotterdam, 1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3A59D011E00C46538B698C20D677977E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2445. Akten houdende de ordonnanties en de aanvullingen daarop, overeengekomen tussen Delft en Rotterdam voor de veren tussen beide steden, met bijlagen, 1654-1794"
+        ]
+      },
+      "navDate": "1654-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3A59D011E00C46538B698C20D677977E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten houdende de ordonnanties en de aanvullingen daarop, overeengekomen tussen Delft en Rotterdam voor de veren tussen beide steden, met bijlagen, 1654-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E71FAD0C350489B965E7F2F21F3698E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2446. Verdere stukken ingekomen met betrekking tot de veren op Delft, 1670-1784"
+        ]
+      },
+      "navDate": "1670-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E71FAD0C350489B965E7F2F21F3698E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verdere stukken ingekomen met betrekking tot de veren op Delft, 1670-1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C98BF15D1F5486288B0D23B0372CBD8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2447. Reglement voor de marktschuit tussen Delfshaven en Rotterdam en conceptinstructie voor de commissaris van het beurtveer tussen beide plaatsen, 1683-1806"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C98BF15D1F5486288B0D23B0372CBD8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement voor de marktschuit tussen Delfshaven en Rotterdam en conceptinstructie voor de commissaris van het beurtveer tussen beide plaatsen, 1683-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C816F92DF224F8E9D91C06610E27DE4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2448. Missive van de stad Deventer met het verzoek om de aangestelde veer-schippers tussen beide plaatsen te erkennen, 1698"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C816F92DF224F8E9D91C06610E27DE4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van de stad Deventer met het verzoek om de aangestelde veer-schippers tussen beide plaatsen te erkennen, 1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ADEDA36243544CBBB25B5B1B9E8905F4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2449. Stukken betreffende de aanstelling van Teunis Schaasberg te 's-Gravenhage als markt- en beurtschipper van Rotterdam op Deventer en v.v, 1761"
+        ]
+      },
+      "navDate": "1761-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ADEDA36243544CBBB25B5B1B9E8905F4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de aanstelling van Teunis Schaasberg te 's-Gravenhage als markt- en beurtschipper van Rotterdam op Deventer en v.v, 1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AED40FDD192F4A65BB2ED4D111B665CB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2450. Akte van erkenning door Deventer van Barend Kobbe als veerschipper van Rotterdam (1789), afschrift, 1789"
+        ]
+      },
+      "navDate": "1789-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AED40FDD192F4A65BB2ED4D111B665CB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van erkenning door Deventer van Barend Kobbe als veerschipper van Rotterdam (1789), afschrift, 1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/53395943C22C401DAA38BA6A4541A5B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2451. Akte van attestatie van de 6 schippersgilden te Dordrecht over het aldaar geldende vrachtrecht met verzoek aan Rotterdam om hun poorters, en speciaal Jacob de Backer, van wie het schip in beslag genomen is, datzelfde recht te doen genieten, 1476"
+        ]
+      },
+      "navDate": "1476-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/53395943C22C401DAA38BA6A4541A5B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie van de 6 schippersgilden te Dordrecht over het aldaar geldende vrachtrecht met verzoek aan Rotterdam om hun poorters, en speciaal Jacob de Backer, van wie het schip in beslag genomen is, datzelfde recht te doen genieten, 1476"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/39C7DEE13AC14E16ADF7AA1999B84A8A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2452. Ordonnanties voor de veren tussen Dordrecht en Rotterdam, 1644"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/39C7DEE13AC14E16ADF7AA1999B84A8A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnanties voor de veren tussen Dordrecht en Rotterdam, 1644"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/21A7C39FD56742F29800CE1ECD900B2C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2453. Accoord tussen Enkhuizen en Rotterdam over de ladingsrechten van hun wederzijdse schippers (1574), 1706"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/21A7C39FD56742F29800CE1ECD900B2C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Accoord tussen Enkhuizen en Rotterdam over de ladingsrechten van hun wederzijdse schippers (1574), 1706"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5394030001FE4041A7D2D1AFE4C6678E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2454. Missiven van de stad Goes over de beurtvaart met Rotterdam v.v, 1708-1717"
+        ]
+      },
+      "navDate": "1708-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5394030001FE4041A7D2D1AFE4C6678E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven van de stad Goes over de beurtvaart met Rotterdam v.v, 1708-1717"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/021E40EAF68E400FA9F79BEF381B288A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2455. Stukken betreffende de beurtvaart Gorinchem-Rotterdam v.v, 1677-1807"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/021E40EAF68E400FA9F79BEF381B288A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de beurtvaart Gorinchem-Rotterdam v.v, 1677-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6F360D0EF5394506BD9897A99E6945EF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2458. Stukken betreffende de beurtvaart Gouda -Rotterdam v.v, 1627-1780"
+        ]
+      },
+      "navDate": "1627-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6F360D0EF5394506BD9897A99E6945EF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de beurtvaart Gouda -Rotterdam v.v, 1627-1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2DC54B55A8BB4369A03711A38F2D624D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2459. Stukken betreffende de beurtschipper op Groningen, 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2DC54B55A8BB4369A03711A38F2D624D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de beurtschipper op Groningen, 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8F04368A9E924EE4BA91431F5E32B7AD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2460. Stukken betreffende de vaart Grave-Rotterdam v.v, 1765-1790"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8F04368A9E924EE4BA91431F5E32B7AD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de vaart Grave-Rotterdam v.v, 1765-1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B36B1803DCB54B4DA45DE30945D85086",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2461. Stukken betreffende klachten over de schippers van de marktschuiten op 's- Gravenhage, 1677"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B36B1803DCB54B4DA45DE30945D85086",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende klachten over de schippers van de marktschuiten op 's- Gravenhage, 1677"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E326049C6F0E4807AF5F320CEA40B27F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2462. Ordonnantie op het beurtveer tussen Rotterdam en 's-Gravenhage, 1719"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E326049C6F0E4807AF5F320CEA40B27F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnantie op het beurtveer tussen Rotterdam en 's-Gravenhage, 1719"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211809.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende geschillen tussen Rotterdam en Haarlem mede optredend voor de schippersgilden in beide steden over de ladingsrechten van de schippers, 1628-1706"
+        ]
+      },
+      "navDate": "1628-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7E507EA7D1A14E5D848E59474390EE98",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2466. Correspondentie Haarlem-Rotterdam over de ligplaats voor Haarlemse schippers te Rotterdam, 1706"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7E507EA7D1A14E5D848E59474390EE98",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Correspondentie Haarlem-Rotterdam over de ligplaats voor Haarlemse schippers te Rotterdam, 1706"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/36AEB6F364D04DC3A051031FF3FE5EC3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2467. Conventie tussen de steden Haarlem en Rotterdam over een beurtveer tussen beide steden, met reglement, 1763-1765"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/36AEB6F364D04DC3A051031FF3FE5EC3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Conventie tussen de steden Haarlem en Rotterdam over een beurtveer tussen beide steden, met reglement, 1763-1765"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BD1D37C64EF64766AF13D885386118E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2468. Akte van attestatie, verleden voor het stadsbestuur van 's-Hertogenbosch, ten behoeve van de stad Rotterdam, door inwoners van 's-Hertogenbosch over het recht van vrije lading voor Rotterdamse schippers aldaar, 1509"
+        ]
+      },
+      "navDate": "1509-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BD1D37C64EF64766AF13D885386118E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie, verleden voor het stadsbestuur van 's-Hertogenbosch, ten behoeve van de stad Rotterdam, door inwoners van 's-Hertogenbosch over het recht van vrije lading voor Rotterdamse schippers aldaar, 1509"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9EB48AF231BF432483DDC99C598944FD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2469. Missive van 's-Hertogenbosch over de vrachtionen voor de beurtvaart tussen Den Bosch en Rotterdam, met een aantekening, 1719"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9EB48AF231BF432483DDC99C598944FD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van 's-Hertogenbosch over de vrachtionen voor de beurtvaart tussen Den Bosch en Rotterdam, met een aantekening, 1719"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C2153D641A4049C793DD967671828CFC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2470. Stukken betreffende een geschil tussen schippers van Rotterdam en 's-Hertogenbosch, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C2153D641A4049C793DD967671828CFC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen schippers van Rotterdam en 's-Hertogenbosch, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2EE7A38A19DC4F4881747A86C5F8103D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2471. Reglement en tarievenlijst voor het beurtveer Hulst-Rotterdam v.v. 1773, met ongedateerde tarievenlijst 17de eeuw"
+        ]
+      },
+      "navDate": "1600-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2EE7A38A19DC4F4881747A86C5F8103D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement en tarievenlijst voor het beurtveer Hulst-Rotterdam v.v. 1773, met ongedateerde tarievenlijst 17de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E6042BFA9C142B98AEBB7D3DA26315E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2472. Conventie tussen Leerdam en Rotterdam over het beurtveer tussen beide steden, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E6042BFA9C142B98AEBB7D3DA26315E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Conventie tussen Leerdam en Rotterdam over het beurtveer tussen beide steden, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B8A360AA91D94B5AB7E6415B6070C167",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2473. Stukken betreffende het beurtveer Leiden-Rotterdam v.v, 1615-1623"
+        ]
+      },
+      "navDate": "1615-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B8A360AA91D94B5AB7E6415B6070C167",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het beurtveer Leiden-Rotterdam v.v, 1615-1623"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE6F49F235FC4B059CE70A7F8ACFDB80",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2474. Akte van aanstelling, met instructie, van een commissaris te Leiden voor het beurtveer op Rotterdam, 1645"
+        ]
+      },
+      "navDate": "1645-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE6F49F235FC4B059CE70A7F8ACFDB80",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanstelling, met instructie, van een commissaris te Leiden voor het beurtveer op Rotterdam, 1645"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EC7DBEE5F07247128C04AE4AA722A4B7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2475. Missive van Leiden aan Rotterdam met een klacht over de particuliere vaart ten nadele van het beurtveer, met bijlagen in afschrift, 1762"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EC7DBEE5F07247128C04AE4AA722A4B7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Leiden aan Rotterdam met een klacht over de particuliere vaart ten nadele van het beurtveer, met bijlagen in afschrift, 1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BE9D4990A64C4E2AB7761327898B4D79",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2476. Reglement voor de vrachtprijzen van dit beurtveer door beide steden vastgesteld, 1774"
+        ]
+      },
+      "navDate": "1774-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BE9D4990A64C4E2AB7761327898B4D79",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement voor de vrachtprijzen van dit beurtveer door beide steden vastgesteld, 1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/38D28221F51A4C9A88C363B954F9F29B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2477. Stukken betreffende het beurtveer Middelburg-Rotterdam, 1606-1626"
+        ]
+      },
+      "navDate": "1606-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/38D28221F51A4C9A88C363B954F9F29B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het beurtveer Middelburg-Rotterdam, 1606-1626"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0C1519470AB44FB1861EB620149AE863",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2478. Conventie met reglement en lijst van vrachtprijzen tussen Middelburg en Rotterdam over het beurtveer tussen beide steden, 1720-1721, met bijlage 1720, en stukken betreffende een voorgenomen wijziging, 1794"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0C1519470AB44FB1861EB620149AE863",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Conventie met reglement en lijst van vrachtprijzen tussen Middelburg en Rotterdam over het beurtveer tussen beide steden, 1720-1721, met bijlage 1720, en stukken betreffende een voorgenomen wijziging, 1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/242B7F640D844B34A642678058046F69",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2479. Akte van attestatie van Cornelis van Ouwerkerk, commissaris van het beurtveer van Middelburg op Rotterdam, naar aanleiding van tegen hem ingebrachte klachten, 1803"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/242B7F640D844B34A642678058046F69",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie van Cornelis van Ouwerkerk, commissaris van het beurtveer van Middelburg op Rotterdam, naar aanleiding van tegen hem ingebrachte klachten, 1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D369949A44C1477280663DF9559EF7F8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2480. Extract uit het raadsignaat van Nijmegen houdende bepalingen voor de beurtschippers op Rotterdam v.v, 1756-1775"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D369949A44C1477280663DF9559EF7F8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extract uit het raadsignaat van Nijmegen houdende bepalingen voor de beurtschippers op Rotterdam v.v, 1756-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5B6A44BB6E4F42B2A5C5E211A5E229C2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2482. Stukken betreffende het binnenveer naar Schiedam, 1790"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5B6A44BB6E4F42B2A5C5E211A5E229C2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het binnenveer naar Schiedam, 1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ED4CC5EFD3884443B1F80840042C1379",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2483. Missive van Schoonhoven met klachten over de marktschipper van Rotterdam, 1698-1707"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ED4CC5EFD3884443B1F80840042C1379",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Schoonhoven met klachten over de marktschipper van Rotterdam, 1698-1707"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/88DCE5A2575046B8A8E041B456598DE4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2484. Reglement houdende de tarieven voor het beurtveer Schoonhoven-Rotterdam v.v, 1774"
+        ]
+      },
+      "navDate": "1774-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/88DCE5A2575046B8A8E041B456598DE4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement houdende de tarieven voor het beurtveer Schoonhoven-Rotterdam v.v, 1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7EFF9AAE384C4A638C26B7329DE15A34",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2485. Stukken betreffende het beurtveer Sluis-Rotterdam, 1689-1724"
+        ]
+      },
+      "navDate": "1689-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7EFF9AAE384C4A638C26B7329DE15A34",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het beurtveer Sluis-Rotterdam, 1689-1724"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2F222DE55FAB4B7EB4BE03379BE7758C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2486. Reglement houdende de tarieven voor het beurtveer Sluis-Rotterdam, 1792"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2F222DE55FAB4B7EB4BE03379BE7758C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement houdende de tarieven voor het beurtveer Sluis-Rotterdam, 1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8B134B0C5D044FA4902F5272EEEDF7B6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2487. Stukken betreffende de beurtschipper op Sneek, 1755-1806"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8B134B0C5D044FA4902F5272EEEDF7B6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de beurtschipper op Sneek, 1755-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4567578D3633472A826A73FD8A4A75B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2488. Akte van de stad Tiel houdende de overeenkomst getroffen met Rotterdam over de beurtelingse vervulling van de schippersplaats in het beurtveer tussen beide steden, 1735"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4567578D3633472A826A73FD8A4A75B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van de stad Tiel houdende de overeenkomst getroffen met Rotterdam over de beurtelingse vervulling van de schippersplaats in het beurtveer tussen beide steden, 1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1B9F8F414C9D4A04AAA029D877A15C2C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2489. Akten houdende ordonnanties en aanvullingen daarop, overeengekomen tussen Utrecht en Rotterdam voor het beurtveer tussen beide steden, 1602-1663"
+        ]
+      },
+      "navDate": "1602-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1B9F8F414C9D4A04AAA029D877A15C2C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten houdende ordonnanties en aanvullingen daarop, overeengekomen tussen Utrecht en Rotterdam voor het beurtveer tussen beide steden, 1602-1663"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/41AEABA9FDA84B7E9584A608F4C61B12",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2490. Missive van Utrecht over de beurtvaart tussen beide steden, met concept tarievenlijst, 1726"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/41AEABA9FDA84B7E9584A608F4C61B12",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Utrecht over de beurtvaart tussen beide steden, met concept tarievenlijst, 1726"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/499F776545D54F6E96B8FFB009C6D9C0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2491. Stukken betreffende het beurt- of marktveer op Venlo, Grave, Mook, Cleef en omstreken, 1682-1698"
+        ]
+      },
+      "navDate": "1682-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/499F776545D54F6E96B8FFB009C6D9C0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het beurt- of marktveer op Venlo, Grave, Mook, Cleef en omstreken, 1682-1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B82FAF07BBCF4621B5777F7B48C54AAF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2496. Akten houdende ordonnanties op het beurtveer Zierikzee-Rotterdam, 1702-1784"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B82FAF07BBCF4621B5777F7B48C54AAF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten houdende ordonnanties op het beurtveer Zierikzee-Rotterdam, 1702-1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E172A06BF5524A8E918D9B76C1DEA2FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2497. Missive van Zierikzee aan Rotterdam over de aanstelling van een beurt-schipper, 1762"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E172A06BF5524A8E918D9B76C1DEA2FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Zierikzee aan Rotterdam over de aanstelling van een beurt-schipper, 1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

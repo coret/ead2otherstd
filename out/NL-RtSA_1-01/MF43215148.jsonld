@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215148.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Inventaris"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215137.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de commissarissen van de wisselbank 1660-1813"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/832F1EF580104EABA6602466DF822FDE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5135. Extracten uit de resolutiën van het stadsbestuur betreffende de wisselbank, en andere ingekomen stukken, 1660-1809"
+        ]
+      },
+      "navDate": "1660-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/832F1EF580104EABA6602466DF822FDE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extracten uit de resolutiën van het stadsbestuur betreffende de wisselbank, en andere ingekomen stukken, 1660-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

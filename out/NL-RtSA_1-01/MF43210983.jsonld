@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210983.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van belening door de Staten van Holland van de stad Rotterdam met het ambacht Cool, 1612-1789"
+    ]
+  },
+  "navDate": "1612-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210982.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verwerving en leenverband"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DAE71D4C136E4BA29EA697048BE084D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1797. 1658 juli 20 Willem Hartigsvelt, met bijlage;, 1658"
+        ]
+      },
+      "navDate": "1658-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DAE71D4C136E4BA29EA697048BE084D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1658 juli 20 Willem Hartigsvelt, met bijlage;, 1658"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209170.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers, houdende de nieuwe algemene keur, 1720"
+    ]
+  },
+  "navDate": "1720-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209156.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke keuren en verordeningen ter publicatie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7954F6CF82E14D32ADECA342AC231D69",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "506. Deel 1, 1720"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7954F6CF82E14D32ADECA342AC231D69",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 1, 1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9AB2E4423A1344AB8680F90F7F29AEFC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "507. Deel 2, 1720"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9AB2E4423A1344AB8680F90F7F29AEFC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 2, 1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E60EC36952934D899137A4F5661D4BA0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "508. Deel 3, 1720"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E60EC36952934D899137A4F5661D4BA0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 3, 1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

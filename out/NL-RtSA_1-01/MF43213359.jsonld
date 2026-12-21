@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213359.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers houdende aantekening van de obligaties ten laste van het gemene land van Holland, uitgegeven door de ontvanger van de gemene middelen in het kwartier Rotterdam, 1672-1796"
+    ]
+  },
+  "navDate": "1672-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213358.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Aan de hogere overheid"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/92418F2F40EA417A8C21573520553834",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3687. 1672-1693, 1672-1693"
+        ]
+      },
+      "navDate": "1672-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/92418F2F40EA417A8C21573520553834",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1672-1693, 1672-1693"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/073CC337BD0B477189C2EB99D908EA7B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3688. 1693-1708, 1693-1708"
+        ]
+      },
+      "navDate": "1693-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/073CC337BD0B477189C2EB99D908EA7B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1693-1708, 1693-1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D310BB0D4047498B8FCA64526C9FD4AD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3689. 1709-1741, 1709-1741"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D310BB0D4047498B8FCA64526C9FD4AD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1709-1741, 1709-1741"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

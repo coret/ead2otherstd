@@ -1,0 +1,102 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213876.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Extra-ordinaris verpondingen, 100ste en 200ste penning"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213816.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Gemene landsbelastingen, beschreven middelen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213877.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de 200ste penning van de stad en het kwartier van Rotterdam door de ontvanger, mr. Johan van IJck over de jaren 1665 en 1666, afgehoord door de Rekenkamer in Den Haag in 1668 en 1672"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/675872422C8A471EB8A89C7853435433",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4116. Rekening van de 200ste penning over de stad Rotterdam door de ontvanger, mr. Gerard Gael, afgehoord door de stad, 1672"
+        ]
+      },
+      "navDate": "1672-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/675872422C8A471EB8A89C7853435433",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening van de 200ste penning over de stad Rotterdam door de ontvanger, mr. Gerard Gael, afgehoord door de stad, 1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/583E8EFF7AE24F528FD6E07FBA9B7FEC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4126. Register met de namen en woonplaatsen van de aangeslagenen in de persoonlijke kapitaalsaanslag van de 100ste penning, getiteld 'Personeelbouck', 1724"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/583E8EFF7AE24F528FD6E07FBA9B7FEC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register met de namen en woonplaatsen van de aangeslagenen in de persoonlijke kapitaalsaanslag van de 100ste penning, getiteld 'Personeelbouck', 1724"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

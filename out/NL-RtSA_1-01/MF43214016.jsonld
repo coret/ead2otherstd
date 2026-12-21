@@ -1,0 +1,58 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214016.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Last- en veilgeld"
+    ]
+  },
+  "navDate": "1805-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214015.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Generaliteitsmiddelen en rijksbelastingen, 1805"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214017.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de ontvanger van het verhoogde (extra-ordinaris) last- en veilgeld in het district Rotterdam, afgehoord door burgemeesteren en rekenmeesteren van Rotterdam, 1702-1797"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z"
+    }
+  ]
+}

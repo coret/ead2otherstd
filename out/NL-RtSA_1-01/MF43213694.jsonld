@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213694.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de collecteur van het maandgeld, 1711-1795"
+    ]
+  },
+  "navDate": "1711-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213693.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Maandgeld (omslag ten bate van de gewapende burgermacht)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/42ADB0C9527547B08E95E8050C3C116B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3968. 1745-1780, 1745-1780"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/42ADB0C9527547B08E95E8050C3C116B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1745-1780, 1745-1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

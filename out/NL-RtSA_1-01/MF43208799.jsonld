@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208799.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Wethouders en raden"
+    ]
+  },
+  "navDate": "1795-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208796.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van provisionele wethouders en raden, de raad en de municipaliteit, 1795-1808"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3063A1380262462092B83D929FADBD44",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "190. 1795 maart juni, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3063A1380262462092B83D929FADBD44",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795 maart juni, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9CA3C5D0085345A489B63D80EE2C5068",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "191. 1795 juli september, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9CA3C5D0085345A489B63D80EE2C5068",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795 juli september, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73E3669CCA734C9492261C123DD90F46",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "192. 1795 oktober december, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73E3669CCA734C9492261C123DD90F46",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795 oktober december, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1DA11BC7B888421CADDECB1CEADFB484",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "193. 1796 januari april, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1DA11BC7B888421CADDECB1CEADFB484",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1796 januari april, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211310.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Heerlijkheden waarvan de aankoop niet tot stand is gekomen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210701.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Heerlijke goederen en rechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F763042F71CC4A15B6FE06F01F1E5D1F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2033. Stukken betreffende het onderzoek naar de mogelijkheid tot aankoop van de heerlijkheid Papendrecht met het oog op de regulatie der rivieren, 1694"
+        ]
+      },
+      "navDate": "1694-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F763042F71CC4A15B6FE06F01F1E5D1F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het onderzoek naar de mogelijkheid tot aankoop van de heerlijkheid Papendrecht met het oog op de regulatie der rivieren, 1694"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7C3B38A95192497BB59F34D410B0E20B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2034. Dossier van pensionaris I. van Hoornbeeck met betrekking tot aankoop van de ambachtsheerlijkheid Zevenhuizen, 1707-1708"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7C3B38A95192497BB59F34D410B0E20B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van pensionaris I. van Hoornbeeck met betrekking tot aankoop van de ambachtsheerlijkheid Zevenhuizen, 1707-1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

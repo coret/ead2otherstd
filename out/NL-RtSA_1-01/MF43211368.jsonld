@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211368.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van de gelden geïnd bij de ijkschouw, 1644-1803"
+    ]
+  },
+  "navDate": "1644-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211362.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Markten, waag, ijk en ambulante handel"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/342C37876E384951AEFA13449104A7EA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2095. 1665, 1668, 1665-1668"
+        ]
+      },
+      "navDate": "1665-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/342C37876E384951AEFA13449104A7EA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1665, 1668, 1665-1668"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DDA7C27D497C466AB7EBFED66DAD9FC1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2096. 1669-1671, 1677, 1669-1677"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DDA7C27D497C466AB7EBFED66DAD9FC1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1669-1671, 1677, 1669-1677"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D01C1BE85B8D4CB4A7DA720535988AFE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2098. 1720-1723, 1725, 1726, 1720-1726"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D01C1BE85B8D4CB4A7DA720535988AFE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1720-1723, 1725, 1726, 1720-1726"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

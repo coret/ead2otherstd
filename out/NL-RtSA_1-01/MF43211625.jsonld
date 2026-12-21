@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211625.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende een hernieuwd proces tussen Delft en Rotterdam over de brug te Overschie voor het Hof van Holland en de Hoge Raad, 1340-1717"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211616.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart naar Overschie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C7FA8FB6A3D44BDBB91BAC3A2BE59314",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2286. Akten, in het proces gediend hebbende, 1707-1716, 1707-1716"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C7FA8FB6A3D44BDBB91BAC3A2BE59314",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten, in het proces gediend hebbende, 1707-1716, 1707-1716"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/86664882AF214A95B16FD500AFB6D34B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2287. Sententie van de Hoge Raad, 1713, 1713"
+        ]
+      },
+      "navDate": "1713-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/86664882AF214A95B16FD500AFB6D34B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Sententie van de Hoge Raad, 1713, 1713"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0329FC722AEF43F782F55E9D49FE7277",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2288. Akten die in verschillende processen tussen 1705-1717 gediend hebben, afschriften van ca. 1720, 1705-1720"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0329FC722AEF43F782F55E9D49FE7277",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten die in verschillende processen tussen 1705-1717 gediend hebben, afschriften van ca. 1720, 1705-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214110.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registratie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214109.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Administratie van insolvente boedels"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214111.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers, houdende aantekening van de boedels en de geëxecuteerde onroerende goederen waarover vonnis van preferentie en concurrentie gewezen wordt, en die vallen onder het consignatie-beheer van de stadssecretaris, 1744-1800"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DB919D329F4D4E1F9BDC942E355BD6FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4312. Alphabetische indices op voornamen van de personen, voorkomend in de (verloren) eerste drie aantekenregisters lopende van 1668 maart 6 tot 1693 oktober 28, 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DB919D329F4D4E1F9BDC942E355BD6FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Alphabetische indices op voornamen van de personen, voorkomend in de (verloren) eerste drie aantekenregisters lopende van 1668 maart 6 tot 1693 oktober 28, 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

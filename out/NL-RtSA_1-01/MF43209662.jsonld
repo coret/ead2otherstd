@@ -1,0 +1,464 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209662.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209661.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De jurisdictie in overschie en haar grenzen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9C91EDBDE822472B87576C7958A3E28E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "895. (507)Inventaris van loket nr. 5 'Jurisdictie in Overschie', 1765"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9C91EDBDE822472B87576C7958A3E28E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(507)Inventaris van loket nr. 5 'Jurisdictie in Overschie', 1765"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE625BEA58C1462187197D2DCE479226",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "896. (507) Memorie over de jurisdictie van Rotterdam in Overschie, 1710"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE625BEA58C1462187197D2DCE479226",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(507) Memorie over de jurisdictie van Rotterdam in Overschie, 1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A148562D984D4C3580BB78C9A34A6077",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "897. Afschriften van en extrakten uit akten van 1270-1561 met betrekking tot de jurisdictie van Delft en Rotterdam in Overschie, gewaarmerkte vanaf 1487, ongewaarmerkte vanaf ca. 1560"
+        ]
+      },
+      "navDate": "1270-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A148562D984D4C3580BB78C9A34A6077",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Afschriften van en extrakten uit akten van 1270-1561 met betrekking tot de jurisdictie van Delft en Rotterdam in Overschie, gewaarmerkte vanaf 1487, ongewaarmerkte vanaf ca. 1560"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209663.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende een geschil met Delft over het recht van visserij in de Schie van de Bildersheul tot het dorp van Overschie, 1512"
+        ]
+      },
+      "navDate": "1512-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A56C02F5809C4E1EA77CAFCE91CEB356",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "901. Stukken betreffende een geschil met Delft inzake de herberg te Overschie (507) en de schadeloosstelling in verband met verwoestingen in de Jonker Fransenoorlog te Delfshaven, voor het Hof gebracht, 1514"
+        ]
+      },
+      "navDate": "1514-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A56C02F5809C4E1EA77CAFCE91CEB356",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil met Delft inzake de herberg te Overschie (507) en de schadeloosstelling in verband met verwoestingen in de Jonker Fransenoorlog te Delfshaven, voor het Hof gebracht, 1514"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CFACDA7B5FE34B3DA5234CB29E39B722",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "902. (507) Stukken betreffende een geschil met Delft naar aanleiding van het zetten van stalen in de Schie door Rotterdam, voor het Hof gebracht, 1561-1563"
+        ]
+      },
+      "navDate": "1561-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CFACDA7B5FE34B3DA5234CB29E39B722",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(507) Stukken betreffende een geschil met Delft naar aanleiding van het zetten van stalen in de Schie door Rotterdam, voor het Hof gebracht, 1561-1563"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9E5D5F52925049BD81369E42C50F1950",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "903. Stukken betreffende een proces voor het Hof van Holland met Delft over het geschil tussen Anthonis Gabrielsz. te Overschie en Cornelis Maertsz. Dent te Rotterdam, 1569-1571"
+        ]
+      },
+      "navDate": "1569-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9E5D5F52925049BD81369E42C50F1950",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces voor het Hof van Holland met Delft over het geschil tussen Anthonis Gabrielsz. te Overschie en Cornelis Maertsz. Dent te Rotterdam, 1569-1571"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CCE8F7990D074F1C8C783093E6B5401A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "904. Stukken betreffende een proces voor het Hof van Holland met Delft over de brandschouw door Rotterdam in haar gedeelte van Overschie, de zogenaamde poorterij, gehouden, 1512-1590"
+        ]
+      },
+      "navDate": "1512-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CCE8F7990D074F1C8C783093E6B5401A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces voor het Hof van Holland met Delft over de brandschouw door Rotterdam in haar gedeelte van Overschie, de zogenaamde poorterij, gehouden, 1512-1590"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0550E6D892814EAC89DFFFFF0DC78BE9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "905. Stukken betreffende een proces voor het Hof van Holland met Delft over de berechting te Rotterdam van Jan Albrechtsz. de Vries wegens de door hem gepleegde doodslag van Pieter Gerritsz., beiden te Overschie, 1593, 1593"
+        ]
+      },
+      "navDate": "1593-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0550E6D892814EAC89DFFFFF0DC78BE9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces voor het Hof van Holland met Delft over de berechting te Rotterdam van Jan Albrechtsz. de Vries wegens de door hem gepleegde doodslag van Pieter Gerritsz., beiden te Overschie, 1593, 1593"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209667.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken dienende ter staving van de bevoegdheden van de stad in Overschie van 1454-1622, 1621-1622"
+        ]
+      },
+      "navDate": "1621-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/974BEB7F1CFC4008AB13A1D74FF7F078",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "909. (507) Stukken betreffende geschillen met Delft over boedelzaken en het recht van ijk, gebracht voor het Hof van Holland, 1638"
+        ]
+      },
+      "navDate": "1638-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/974BEB7F1CFC4008AB13A1D74FF7F078",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(507) Stukken betreffende geschillen met Delft over boedelzaken en het recht van ijk, gebracht voor het Hof van Holland, 1638"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2C967AA4A2AA4E67926A346B0A3B6CD7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "910. Brief van de Weth van Delft over de grenzen van de jurisdictie naar aanleiding van een incident, waarbij dienaars der Rotterdamse justitie hebben ingegrepen, 1687"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2C967AA4A2AA4E67926A346B0A3B6CD7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Brief van de Weth van Delft over de grenzen van de jurisdictie naar aanleiding van een incident, waarbij dienaars der Rotterdamse justitie hebben ingegrepen, 1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CB0DEA5ED3DF47EA89AF229D006538AE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "911. (508) Stukken betreffende de handelingen door Rotterdam verricht in de nalatenschap van Cornelia Heinsius en mejuffrouw Erckenrath te Overschie waaronder de woning genaamd 'De Schans' of 'Blankenburgh' met de kade, de tol en rietvelden daartoe behorend, 1674-1709"
+        ]
+      },
+      "navDate": "1674-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CB0DEA5ED3DF47EA89AF229D006538AE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(508) Stukken betreffende de handelingen door Rotterdam verricht in de nalatenschap van Cornelia Heinsius en mejuffrouw Erckenrath te Overschie waaronder de woning genaamd 'De Schans' of 'Blankenburgh' met de kade, de tol en rietvelden daartoe behorend, 1674-1709"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C31961B276354C059587DC559B6DFBAA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "912. (514) Request van Marcelis van der Heyde aan burgemeesteren van Rotterdam om tijdens de Schiedamse varkensmarkt bij de Lage brug te Overschie met een koekkraam te mogen staan, 1706"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C31961B276354C059587DC559B6DFBAA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(514) Request van Marcelis van der Heyde aan burgemeesteren van Rotterdam om tijdens de Schiedamse varkensmarkt bij de Lage brug te Overschie met een koekkraam te mogen staan, 1706"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EDA41A602EE340E18469B516904F8262",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "913. (508) Verzameling van akten, gediend hebbende in de processen met Delft voorde Hoge Raad over de brug bij de Schans, waaronder attestaties, verbalen, privileges, 1707-1720"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EDA41A602EE340E18469B516904F8262",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(508) Verzameling van akten, gediend hebbende in de processen met Delft voorde Hoge Raad over de brug bij de Schans, waaronder attestaties, verbalen, privileges, 1707-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EC9143D4AF604387B9014C346986E33D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "914. (507) Missive van het ambachtsbestuur van Overschie aan Rotterdam verzoekende een arm gezin zonder akte van indemniteit, wonend op Rotterdams territoir, uit te zetten, 1710"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EC9143D4AF604387B9014C346986E33D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(507) Missive van het ambachtsbestuur van Overschie aan Rotterdam verzoekende een arm gezin zonder akte van indemniteit, wonend op Rotterdams territoir, uit te zetten, 1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5405C57179BA4222AF27C6E2F2C1A3BB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "915. (507) Stukken betreffende een geschil tussen de stad en Delft over de ligging van enkele huizen te Overschie, 1731-1735"
+        ]
+      },
+      "navDate": "1731-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5405C57179BA4222AF27C6E2F2C1A3BB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(507) Stukken betreffende een geschil tussen de stad en Delft over de ligging van enkele huizen te Overschie, 1731-1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EB82B0D95FCC4D2AA4D66EE157694E86",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "916. (515) Legger van de percelen te Overschie vallend onder de brandschouw van de Weth te Rotterdam, 1733-1734"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EB82B0D95FCC4D2AA4D66EE157694E86",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(515) Legger van de percelen te Overschie vallend onder de brandschouw van de Weth te Rotterdam, 1733-1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AADAD4C99B74447BA198E46DEC33C00F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "917. (508) Request van de broodbakkers te Overschie om geen bakkers onder de poorters van Rotterdam meer te admitteren, 1771"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AADAD4C99B74447BA198E46DEC33C00F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(508) Request van de broodbakkers te Overschie om geen bakkers onder de poorters van Rotterdam meer te admitteren, 1771"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6EB33EE47C134A3AAD713EF7617ACBCE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "918. (510) Verzameling van ongewaarmerkte afschriften van akten met betrekking tot Overschie van 1340-1725, 1340-1725"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6EB33EE47C134A3AAD713EF7617ACBCE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(510) Verzameling van ongewaarmerkte afschriften van akten met betrekking tot Overschie van 1340-1725, 1340-1725"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

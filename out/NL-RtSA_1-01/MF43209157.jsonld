@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209157.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Register, houdende stedelijke keuren van ca. 1400 en ouder, aangelegd begin 15de eeuw, met aanvullingen en wijzigingen tot ca. 1470, 'Het perkamenten register van keuren'"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209156.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke keuren en verordeningen ter publicatie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F7DFAE8550534075B4FF55ACDD233A34",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "491. band, 1400-1470"
+        ]
+      },
+      "navDate": "1400-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F7DFAE8550534075B4FF55ACDD233A34",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "band, 1400-1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4B1D035913A34CCFADC2B0423CDEB848",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "492. katern, 1400-1470"
+        ]
+      },
+      "navDate": "1400-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4B1D035913A34CCFADC2B0423CDEB848",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "katern, 1400-1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA127A07B33D4BB790AED31B710B4CC7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "502. Deel 1, 1400-1470"
+        ]
+      },
+      "navDate": "1400-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA127A07B33D4BB790AED31B710B4CC7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 1, 1400-1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7B3555AB0AEC4E84824C3DEB88E71E4E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "503. Deel 2, 1400-1470"
+        ]
+      },
+      "navDate": "1400-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7B3555AB0AEC4E84824C3DEB88E71E4E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 2, 1400-1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/210FE73B75E44826B019BAC2B254AE92",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "504. Deel 3, 1400-1470"
+        ]
+      },
+      "navDate": "1400-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/210FE73B75E44826B019BAC2B254AE92",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 3, 1400-1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/559F39E704C04ECD9D799C8C6759E0EA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "505. Deel 4, 1400-1470"
+        ]
+      },
+      "navDate": "1400-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/559F39E704C04ECD9D799C8C6759E0EA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Deel 4, 1400-1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

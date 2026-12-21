@@ -1,0 +1,598 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209734.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten houdende overeenkomsten met steden en overheden ter afschaffing van het recht van exue (heffing op nalatenschap niet-ingezetenen), 1454-1793"
+    ]
+  },
+  "navDate": "1454-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209733.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rechten van het plaatselijk burgerschap"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B2BDA42EC0AF47C393C5E127884852D0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "950. Het Vrije van Sluis, 1718"
+        ]
+      },
+      "navDate": "1718-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B2BDA42EC0AF47C393C5E127884852D0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Het Vrije van Sluis, 1718"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/621D0A70D147464E84F7F36CFF8A73CD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "951. Embden 1735 met gewaarmerkt afschrift van een overeenkomst uit 1668, 1668-1735"
+        ]
+      },
+      "navDate": "1668-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/621D0A70D147464E84F7F36CFF8A73CD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Embden 1735 met gewaarmerkt afschrift van een overeenkomst uit 1668, 1668-1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9E4C3997CD2A426698F710956D56A7D4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "952. Antwerpen, 1736"
+        ]
+      },
+      "navDate": "1736-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9E4C3997CD2A426698F710956D56A7D4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Antwerpen, 1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9EB598EE15DE4B05B02250F040B254F9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "953. Leipzig, 1739"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9EB598EE15DE4B05B02250F040B254F9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Leipzig, 1739"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D758F46D8DD2421EB6FC279BEDAE40B1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "954. Woerden, 1740"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D758F46D8DD2421EB6FC279BEDAE40B1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Woerden, 1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FB8DA6A245C243E3AA60E54BBA81D16E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "955. Amsterdam, 1740"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FB8DA6A245C243E3AA60E54BBA81D16E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Amsterdam, 1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/404454588EDB4C50B7F9079975B3F00C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "956. Stad Sluis, 1741"
+        ]
+      },
+      "navDate": "1741-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/404454588EDB4C50B7F9079975B3F00C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stad Sluis, 1741"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/657226C107EC4AA4A345C45514C9469A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "957. Groningen, 1744"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/657226C107EC4AA4A345C45514C9469A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Groningen, 1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1A020AD4CA094B05833E9DBF96194453",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "958. Goes, 1746"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1A020AD4CA094B05833E9DBF96194453",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Goes, 1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E992273F4E543AEAC8A7E49F9385EA0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "959. Graafschap Gulik en Berg 1750, met eigentijds translaat, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E992273F4E543AEAC8A7E49F9385EA0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Graafschap Gulik en Berg 1750, met eigentijds translaat, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FDDDEA742EF842B6AFC9490886E4398B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "960. Haarlem, 1753"
+        ]
+      },
+      "navDate": "1753-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FDDDEA742EF842B6AFC9490886E4398B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Haarlem, 1753"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F22BFD6697A4E8FB2A11B40E52A3054",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "961. Veere, 1754"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F22BFD6697A4E8FB2A11B40E52A3054",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Veere, 1754"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C1A91C9C498D492B9975BD5ADE49D4A1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "962. Hertogdom Brunswijk-Lunenburg en vorstendom Blankenburg, met stukken betreffende de erfenis van chirurgijn Oldenburch, die de aanleiding tot de overeenkomst was, 1760-1761, 1760-1761"
+        ]
+      },
+      "navDate": "1760-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C1A91C9C498D492B9975BD5ADE49D4A1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Hertogdom Brunswijk-Lunenburg en vorstendom Blankenburg, met stukken betreffende de erfenis van chirurgijn Oldenburch, die de aanleiding tot de overeenkomst was, 1760-1761, 1760-1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9FC0F23F8F6D4885980FA9A18A92BFF2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "963. 's Hertogenbosch, 1764"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9FC0F23F8F6D4885980FA9A18A92BFF2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'s Hertogenbosch, 1764"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76C0C775327846F795F84576EF214B87",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "964. Weesp, 1764"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76C0C775327846F795F84576EF214B87",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Weesp, 1764"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/42083097E07148D0A7AA6A650C3A1A9E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "965. Utrecht, 1764"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/42083097E07148D0A7AA6A650C3A1A9E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Utrecht, 1764"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AAE46E5214FD49C488D53B20F7BC9EDE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "966. Harderwijk, 1774"
+        ]
+      },
+      "navDate": "1774-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AAE46E5214FD49C488D53B20F7BC9EDE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Harderwijk, 1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EB45525DDB2F4DA5AA99F0CA8D08906A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "967. Koninkrijk Zweden en hertogdom Sleeswijk-Holstein, 1774-1775"
+        ]
+      },
+      "navDate": "1774-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EB45525DDB2F4DA5AA99F0CA8D08906A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Koninkrijk Zweden en hertogdom Sleeswijk-Holstein, 1774-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1E5CC65257A6408EA0E4C28F144CC938",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "968. Hanau 1776 met afschrift van een vroegere overeenkomst, 1761"
+        ]
+      },
+      "navDate": "1761-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1E5CC65257A6408EA0E4C28F144CC938",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Hanau 1776 met afschrift van een vroegere overeenkomst, 1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3A748DA4EFC849208F6CF8C793AAE444",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "969. IJsselstein, 1778"
+        ]
+      },
+      "navDate": "1778-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3A748DA4EFC849208F6CF8C793AAE444",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "IJsselstein, 1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/953F695082A845DB8A30F756D5186EFD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "970. Breda, 1780"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/953F695082A845DB8A30F756D5186EFD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Breda, 1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6F965B300CE94A6DB715D6FB6C1C594F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "971. Amersfoort, 1782"
+        ]
+      },
+      "navDate": "1782-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6F965B300CE94A6DB715D6FB6C1C594F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Amersfoort, 1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BD607B6A899F47CE81949F78667C17D7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "972. Aardenburg, 1789"
+        ]
+      },
+      "navDate": "1789-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BD607B6A899F47CE81949F78667C17D7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aardenburg, 1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B03EEEFDB4F84504BC05F26E2821C7DF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "973. Hulst, 1791"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B03EEEFDB4F84504BC05F26E2821C7DF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Hulst, 1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2B03182A84D64CB3BBD329C48B78F2BB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "974. Landschap Drenthe, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2B03182A84D64CB3BBD329C48B78F2BB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Landschap Drenthe, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

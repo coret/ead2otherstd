@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211545.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bank- en verzekeringswezen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211313.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Economische zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/80185BC1ED0C41FDBC547E694E6949E0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2223. Octrooi van Philips II voor Baptiste Monto Aldono, echtgenote van Cente de Plengis, voormalig weduwe van van Michiel de Plengis, octrooihouder, tot het houden van een Bank van Lening te Rotterdam, 1558"
+        ]
+      },
+      "navDate": "1558-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/80185BC1ED0C41FDBC547E694E6949E0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Octrooi van Philips II voor Baptiste Monto Aldono, echtgenote van Cente de Plengis, voormalig weduwe van van Michiel de Plengis, octrooihouder, tot het houden van een Bank van Lening te Rotterdam, 1558"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0BECCA0E11DC4A5AB8A917DBFE2FCB8E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2224. Lijst met tractementen voor het personeel van de Leenbank, door burgemeesteren met commissarissen gearresteerd, 1760"
+        ]
+      },
+      "navDate": "1760-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0BECCA0E11DC4A5AB8A917DBFE2FCB8E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst met tractementen voor het personeel van de Leenbank, door burgemeesteren met commissarissen gearresteerd, 1760"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/640324D141E64592BCCBC861A6718B0D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2226. Stukken ingekomen van ene Trouillart betreffende zijn plan tot hervorming van de 'Compagnie van assurantie, disconto en beleeningen in de stad Rotterdam', 1722"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/640324D141E64592BCCBC861A6718B0D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken ingekomen van ene Trouillart betreffende zijn plan tot hervorming van de 'Compagnie van assurantie, disconto en beleeningen in de stad Rotterdam', 1722"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1C42ABC560A24109B9B20684D1883E08",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2227. Kwartaalstaten van gedisconteerde wisselbrieven en beleende koopmanschappen door de Compagnie ingezonden op grond van de vroedschapsresolutie van 1726 februari 11, 1726-1743"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1C42ABC560A24109B9B20684D1883E08",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kwartaalstaten van gedisconteerde wisselbrieven en beleende koopmanschappen door de Compagnie ingezonden op grond van de vroedschapsresolutie van 1726 februari 11, 1726-1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B6553A3F5AD44A98B1880243C55D6030",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2228. Dossier van het geschil tussen de stad en oud-burgemeester Gualtherus Hennequin over de betaling van 2 aandelen in de 'Compagnie van assurantie, disconto en beleeningen' waarop door de stad was ingetekend ten behoeve van ieder vroedschapslid in 1720, 1735-1736"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B6553A3F5AD44A98B1880243C55D6030",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van het geschil tussen de stad en oud-burgemeester Gualtherus Hennequin over de betaling van 2 aandelen in de 'Compagnie van assurantie, disconto en beleeningen' waarop door de stad was ingetekend ten behoeve van ieder vroedschapslid in 1720, 1735-1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

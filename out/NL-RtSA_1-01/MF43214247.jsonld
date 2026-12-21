@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214247.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kwitanties annex cauties door de secretarissen ontvangen voor hun consignatieboekhouding, 1745-1815"
+    ]
+  },
+  "navDate": "1745-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214224.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Boekhouding"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F1297207F4A447CBAEEDB76913335DDA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4426. 1772-1774, 1772-1774"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F1297207F4A447CBAEEDB76913335DDA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1772-1774, 1772-1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F6C6AB89FD5E4633B124FB62ECEECC2E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4427. 1774-1776, 1774-1776"
+        ]
+      },
+      "navDate": "1774-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F6C6AB89FD5E4633B124FB62ECEECC2E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1774-1776, 1774-1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

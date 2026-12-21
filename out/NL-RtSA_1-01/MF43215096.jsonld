@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215096.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers 'van d'Resolutien, Uijtspraeke en Gewijsden bij en Handelingen gepasseert voor d'Edele Heeren Commissarissen van de Bank van Leeninge deser Stad Rotterdam', 1669-1905"
+    ]
+  },
+  "navDate": "1669-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215095.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen gedeelte"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EA51954A91BA442B995D852CBA7FE687",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5093. 1669 oktober-1793 december, 1669-1793"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EA51954A91BA442B995D852CBA7FE687",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1669 oktober-1793 december, 1669-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FDE4F73973B4402699CB445358DF6A55",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5094. 1794 juni-1821 juni, 1794-1821"
+        ]
+      },
+      "navDate": "1794-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FDE4F73973B4402699CB445358DF6A55",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1794 juni-1821 juni, 1794-1821"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

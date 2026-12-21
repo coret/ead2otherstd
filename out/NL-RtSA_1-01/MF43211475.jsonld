@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211475.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de voortzetting van het proces tussen Gorinchem, Schoonhoven en Rotterdam contra Dordrecht (1541-1550), 1583-1590"
+    ]
+  },
+  "navDate": "1583-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211465.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De Dordtse stapel- en marktrechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/381CBAC6F90D4548BF7B435913D26D89",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2172. Omslag 1583-1590 en charter d.d. 1589 februari 26; beschadigde zegels in groene was van Dordrecht en Rotterdam, 1583-1590"
+        ]
+      },
+      "navDate": "1583-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/381CBAC6F90D4548BF7B435913D26D89",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Omslag 1583-1590 en charter d.d. 1589 februari 26; beschadigde zegels in groene was van Dordrecht en Rotterdam, 1583-1590"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

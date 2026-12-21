@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211184.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de omslag der binnenlandse kosten, 1726-1793"
+    ]
+  },
+  "navDate": "1726-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211183.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8543A12B541F4C5DA5D43C0C15E4B68E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1944. 1726-1750, 1726-1750"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8543A12B541F4C5DA5D43C0C15E4B68E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1726-1750, 1726-1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0BB06EDB04F74AFAA72D6CD5DD255120",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1945. 1751-1755, 1751-1755"
+        ]
+      },
+      "navDate": "1751-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0BB06EDB04F74AFAA72D6CD5DD255120",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1751-1755, 1751-1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F74594BBB754A5EBBBE9037AB23B13C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1946. 1756-1793, 1756-1793"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F74594BBB754A5EBBBE9037AB23B13C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1756-1793, 1756-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

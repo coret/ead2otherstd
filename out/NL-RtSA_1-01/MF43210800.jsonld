@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210800.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bestuur"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210790.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bleiswijk"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/578ADF6428F24870A6242AE527295FD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1671. Kwitantie van de baljuw-schout van Bleiswijk Gerrit Hofland Aartsz, voor Augustijn Claesz. Bort van de geldsom bestemd voor de verzoening in de doodslag van Pieter Cornelisz, 1551"
+        ]
+      },
+      "navDate": "1551-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/578ADF6428F24870A6242AE527295FD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kwitantie van de baljuw-schout van Bleiswijk Gerrit Hofland Aartsz, voor Augustijn Claesz. Bort van de geldsom bestemd voor de verzoening in de doodslag van Pieter Cornelisz, 1551"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BBD56EDBD43B45A1858EFA07D1B425B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1672. Fragment (t.w. 1 pagina) van de verpachtingsakte van tienden onder Bleiswijk door de stad Rotterdam in 1650, 1650"
+        ]
+      },
+      "navDate": "1650-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BBD56EDBD43B45A1858EFA07D1B425B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Fragment (t.w. 1 pagina) van de verpachtingsakte van tienden onder Bleiswijk door de stad Rotterdam in 1650, 1650"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4C5B96224CAE4076B39CF92B9416098E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1673. Stukken betreffende de afwikkeling van de onbeheerde boedel van Lena Poulusdr. Jongenblom, weduwe Ary Molenaar, waarvan het provenu de stad als ambachtsheer toekomt, 1736-1791"
+        ]
+      },
+      "navDate": "1736-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4C5B96224CAE4076B39CF92B9416098E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de afwikkeling van de onbeheerde boedel van Lena Poulusdr. Jongenblom, weduwe Ary Molenaar, waarvan het provenu de stad als ambachtsheer toekomt, 1736-1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4AA8A247C708413A91818ABA0A8C3AC7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1674. Stukken betreffende de financiële staat van het ambacht Bleiswijk en van de armenkas aldaar, midden 18de eeuw-1801, deels afschriften en concepten"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4AA8A247C708413A91818ABA0A8C3AC7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de financiële staat van het ambacht Bleiswijk en van de armenkas aldaar, midden 18de eeuw-1801, deels afschriften en concepten"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3D7316F91C6F4D53AFCBC2E70FB51F30",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1675. Stukken betreffende de bezoldiging van functionarissen van het ambacht Bleiswijk, 1802"
+        ]
+      },
+      "navDate": "1802-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3D7316F91C6F4D53AFCBC2E70FB51F30",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de bezoldiging van functionarissen van het ambacht Bleiswijk, 1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

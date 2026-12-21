@@ -1,0 +1,154 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212386.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemene stukken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212385.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Periode van de Staten en opvolgende besturen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212387.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ingekomen stukken betreffende de Statenvergaderingen en andere landszaken, 1573-1630"
+        ]
+      },
+      "navDate": "1573-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CC221447BE1F416F8C493FA1FF0E0D1C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2878. Ingekomen staatsstukken behandeld door Hugo de Groot, 1616-1619"
+        ]
+      },
+      "navDate": "1616-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CC221447BE1F416F8C493FA1FF0E0D1C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen staatsstukken behandeld door Hugo de Groot, 1616-1619"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/257DEC721E8A4326BC0171863AAB0600",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2879. Ingekomen stukken betreffende landsbelangen, 1648-1693"
+        ]
+      },
+      "navDate": "1648-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/257DEC721E8A4326BC0171863AAB0600",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen stukken betreffende landsbelangen, 1648-1693"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F58A3CFA4E54493BAB8FE99EBCF03E4D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2880. Stukken ingekomen bij de secretaris van de vroedschap mr. Willem van der Aa handelend over landszaken, 1670-1673"
+        ]
+      },
+      "navDate": "1670-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F58A3CFA4E54493BAB8FE99EBCF03E4D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken ingekomen bij de secretaris van de vroedschap mr. Willem van der Aa handelend over landszaken, 1670-1673"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212393.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de Staten van Holland, 1575-1698"
+        ]
+      },
+      "navDate": "1575-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212482.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de Staten van Holland, ten dele met naar Rotterdam gezonden agenda's en met extracten uit de resoluties van de vroedschap terzake, 1577-1605"
+        ]
+      },
+      "navDate": "1577-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212489.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Extracten uit de resoluties van de vroedschap houdende de lastgevingen voor de gedeputeerden ter Statenvergadering, ongewaarmerkt, 1669-1672"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z"
+    }
+  ]
+}

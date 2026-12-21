@@ -1,0 +1,3348 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208609.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van de vroedschap, vanaf nr. 55 met bijlagen, 1495-1795"
+    ]
+  },
+  "navDate": "1495-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208608.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vroedschap, 1495-1795"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D36DAC76370C472993DD4D09315A2331",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "14. 1495-1512, 1495-1512"
+        ]
+      },
+      "navDate": "1495-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D36DAC76370C472993DD4D09315A2331",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1495-1512, 1495-1512"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CF94F50FFC254578A6E5DDE669EC450B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "15. 1533-1558, 1533-1558"
+        ]
+      },
+      "navDate": "1533-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CF94F50FFC254578A6E5DDE669EC450B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1533-1558, 1533-1558"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2B8DF58873A04918B427D12473F3A8D2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "16. 1574-1588 maart 25, 1574-1588"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2B8DF58873A04918B427D12473F3A8D2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1574-1588 maart 25, 1574-1588"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B9F81C4F661F46FD89ACA531C14F910E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "17. 1588 maart 28-1608 mei 7, 1588-1608"
+        ]
+      },
+      "navDate": "1588-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B9F81C4F661F46FD89ACA531C14F910E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1588 maart 28-1608 mei 7, 1588-1608"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9FA916E500244078AC52617C1B897EAC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "18. 1608 oktober 28-1621 januari 20, 1608-1621"
+        ]
+      },
+      "navDate": "1608-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9FA916E500244078AC52617C1B897EAC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1608 oktober 28-1621 januari 20, 1608-1621"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/82662B93AB4E4BDE9F40530ED9E5C130",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "19. 1621 maart 4-1627 februari 7, 1621-1627"
+        ]
+      },
+      "navDate": "1621-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/82662B93AB4E4BDE9F40530ED9E5C130",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1621 maart 4-1627 februari 7, 1621-1627"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F3B7CCCEFB56458F8E75B254309A8E4F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "20. 1627 februari 22-1634 oktober 27, 1627-1634"
+        ]
+      },
+      "navDate": "1627-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F3B7CCCEFB56458F8E75B254309A8E4F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1627 februari 22-1634 oktober 27, 1627-1634"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C1F4C184BACD400BB9814E08BBA78EE2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "21. 1634 november-1644 juni, 1634-1644"
+        ]
+      },
+      "navDate": "1634-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C1F4C184BACD400BB9814E08BBA78EE2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1634 november-1644 juni, 1634-1644"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BED941D31DE64F569934A1B3261D09E0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "22. 1644 juli-1650 augustus 1, 1644-1650"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BED941D31DE64F569934A1B3261D09E0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1644 juli-1650 augustus 1, 1644-1650"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BA68D41303B84610849784A504DB75F6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "23. 1650 augustus 10-1655 november 3, 1650-1655"
+        ]
+      },
+      "navDate": "1650-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BA68D41303B84610849784A504DB75F6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1650 augustus 10-1655 november 3, 1650-1655"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9A9FAED720C84A6D9688DA9AC8E69EFE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "24. 1655 november 10-1658 januari, 1655-1658"
+        ]
+      },
+      "navDate": "1655-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9A9FAED720C84A6D9688DA9AC8E69EFE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1655 november 10-1658 januari, 1655-1658"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6A786B81483744DB87CC899F2F2CA200",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "25. 1658 februari-1661 april 11, 1658-1661"
+        ]
+      },
+      "navDate": "1658-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6A786B81483744DB87CC899F2F2CA200",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1658 februari-1661 april 11, 1658-1661"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9315824B8C2948379569B6B80A2224E5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "26. 1661 april 29-1666 september, 1661-1666"
+        ]
+      },
+      "navDate": "1661-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9315824B8C2948379569B6B80A2224E5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1661 april 29-1666 september, 1661-1666"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/064D064F2BB74FD4A9486D3B2A25C6D0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "27. 1666 oktober-1671 september, 1666-1671"
+        ]
+      },
+      "navDate": "1666-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/064D064F2BB74FD4A9486D3B2A25C6D0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1666 oktober-1671 september, 1666-1671"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E3605DB8485C493B801FBBC60D0C394A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "28. 1671 oktober-1675 april, 1671-1675"
+        ]
+      },
+      "navDate": "1671-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E3605DB8485C493B801FBBC60D0C394A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1671 oktober-1675 april, 1671-1675"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D93E8C86926546D08E741D4D8B2074E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "29. 1675 mei-1679 oktober 9, 1675-1679"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D93E8C86926546D08E741D4D8B2074E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1675 mei-1679 oktober 9, 1675-1679"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5E3BAB2333964E9B8D87315E83601072",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "30. 1679 oktober 17-1684 januari 3, 1679-1684"
+        ]
+      },
+      "navDate": "1679-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5E3BAB2333964E9B8D87315E83601072",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1679 oktober 17-1684 januari 3, 1679-1684"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C64D0017A4AC40608B3BADC95A4D16A9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "31. 1684 januari 24-1688 februari, 1684-1688"
+        ]
+      },
+      "navDate": "1684-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C64D0017A4AC40608B3BADC95A4D16A9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1684 januari 24-1688 februari, 1684-1688"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A3B254C012EB41BF840EDE5ACB60D1BE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "32. 1688 maart-1691 november, 1688-1691"
+        ]
+      },
+      "navDate": "1688-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A3B254C012EB41BF840EDE5ACB60D1BE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1688 maart-1691 november, 1688-1691"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/21E1AB5711FC4BA3A25788D306E5C329",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "33. 1691 december-1695 november 3, 1691-1695"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/21E1AB5711FC4BA3A25788D306E5C329",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1691 december-1695 november 3, 1691-1695"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/800C53E8911D40B19AF6B6DE99029B31",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "34. 1695 november 14-1698 oktober 19, 1695-1698"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/800C53E8911D40B19AF6B6DE99029B31",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1695 november 14-1698 oktober 19, 1695-1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/21E542CCCC7C43259BEFAB9711792331",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "35. 1698 oktober 20-1701 oktober 5, 1698-1701"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/21E542CCCC7C43259BEFAB9711792331",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1698 oktober 20-1701 oktober 5, 1698-1701"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76151B18112E4284B45112E0E6B4C8EF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "36. 1701 oktober 10-1703 november 20, 1701-1703"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76151B18112E4284B45112E0E6B4C8EF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1701 oktober 10-1703 november 20, 1701-1703"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CF696A9D49E849698D9EE7F22DF4178E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "37. 1703 november 26-1705 september, 1703-1705"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CF696A9D49E849698D9EE7F22DF4178E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1703 november 26-1705 september, 1703-1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/92EE97CF40984D07BB50DE176AE40E2D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "38. 1705 oktober-1707 mei 17, 1705-1707"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/92EE97CF40984D07BB50DE176AE40E2D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1705 oktober-1707 mei 17, 1705-1707"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F0B295D0D88F4AB48F359730CB1346DC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "39. 1707 mei 9 (sic)-1709 maart 18, 1707-1709"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F0B295D0D88F4AB48F359730CB1346DC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1707 mei 9 (sic)-1709 maart 18, 1707-1709"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/852EFD55E14746618B08F9A17672CBFA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "40. 1709 maart 26-1711 maart, 1709-1711"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/852EFD55E14746618B08F9A17672CBFA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1709 maart 26-1711 maart, 1709-1711"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6D10BB4B829849B8B09FDF5D83EB3DA1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "41. 1711 april-1713 april 17, 1711-1713"
+        ]
+      },
+      "navDate": "1711-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6D10BB4B829849B8B09FDF5D83EB3DA1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1711 april-1713 april 17, 1711-1713"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/008179C51FDD4421863A288B6D15D44E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "42. 1713 april 24-1715 april, 1713-1715"
+        ]
+      },
+      "navDate": "1713-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/008179C51FDD4421863A288B6D15D44E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1713 april 24-1715 april, 1713-1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/02042D7E254843A0A56D8C4B2C341534",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "43. 1715 mei-1717 augustus 17, 1715-1717"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/02042D7E254843A0A56D8C4B2C341534",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1715 mei-1717 augustus 17, 1715-1717"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5CC5124568E54FB68806CBD5175021C0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "44. 1717 augustus 23-1719 juli, 1717-1719"
+        ]
+      },
+      "navDate": "1717-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5CC5124568E54FB68806CBD5175021C0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1717 augustus 23-1719 juli, 1717-1719"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3E1D1D06F9D247F4A7F7AE1C9EE29051",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "45. 1719 augustus-1721 november 7, 1719-1721"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3E1D1D06F9D247F4A7F7AE1C9EE29051",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1719 augustus-1721 november 7, 1719-1721"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F3AAF9A5B11449F3BD3D1A9C45DEBDC8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "46. 1721 november 15-1723 juli 3, 1721-1723"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F3AAF9A5B11449F3BD3D1A9C45DEBDC8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1721 november 15-1723 juli 3, 1721-1723"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D2B45058AB5F4FF7B1C63C1CCC18D357",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "47. 1723 juli 6-1725 april 15, 1723-1725"
+        ]
+      },
+      "navDate": "1723-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D2B45058AB5F4FF7B1C63C1CCC18D357",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1723 juli 6-1725 april 15, 1723-1725"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/733E6500342E4558A53ED93FD247A098",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "48. 1725 april 22-1727 januari 27, 1725-1727"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/733E6500342E4558A53ED93FD247A098",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1725 april 22-1727 januari 27, 1725-1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7EE284953768457D931D3CFE93DD67BB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "49. 1727 januari 27-1728 mei 24, 1727-1728"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7EE284953768457D931D3CFE93DD67BB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1727 januari 27-1728 mei 24, 1727-1728"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E8E0C0833F464A23ABB18A732EF47C3B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "50. 1728 mei 25-1729 november 25, 1728-1729"
+        ]
+      },
+      "navDate": "1728-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E8E0C0833F464A23ABB18A732EF47C3B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1728 mei 25-1729 november 25, 1728-1729"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A132B0522C0942FD9997E80FAA01B168",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "51. 1729 november 21 (sic)-1731 april, 1729-1731"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A132B0522C0942FD9997E80FAA01B168",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1729 november 21 (sic)-1731 april, 1729-1731"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D1562906B5324F878F055DDD82B9ACB3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "52. 1731 mei-1733 april 13, 1731-1733"
+        ]
+      },
+      "navDate": "1731-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D1562906B5324F878F055DDD82B9ACB3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1731 mei-1733 april 13, 1731-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A8D136E2C25843329D9DE377FE5134E8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "53. 1733 april 20-1735 februari 28, 1733-1735"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A8D136E2C25843329D9DE377FE5134E8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1733 april 20-1735 februari 28, 1733-1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/749E5D2DFED84C848D882D1156ADBC67",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "54. 1735 februari 28-1736 december, 1735-1736"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/749E5D2DFED84C848D882D1156ADBC67",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1735 februari 28-1736 december, 1735-1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/40C6DAE7ED324848ACF5D159C70364E3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "55. 1736, 1736"
+        ]
+      },
+      "navDate": "1736-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/40C6DAE7ED324848ACF5D159C70364E3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1736, 1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/122E0BAD9EB442739BD796E79A60ABD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "56. 1737, 1737"
+        ]
+      },
+      "navDate": "1737-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/122E0BAD9EB442739BD796E79A60ABD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1737, 1737"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F9A10AFBBE64472FA2FF719440CA579E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "57. 1738, 1738"
+        ]
+      },
+      "navDate": "1738-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F9A10AFBBE64472FA2FF719440CA579E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1738, 1738"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6248C49AA29142879191CBAC4B78362E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "58. 1738, 1738"
+        ]
+      },
+      "navDate": "1738-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6248C49AA29142879191CBAC4B78362E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1738, 1738"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E31BF11A121D4D8B912FADCE55E7077E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "59. 1739, 1739"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E31BF11A121D4D8B912FADCE55E7077E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1739, 1739"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F3F8AC6B2B89467FA1415794FBD06B5F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "60. 1739, 1739"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F3F8AC6B2B89467FA1415794FBD06B5F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1739, 1739"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/935206C4320E44708A421ACA05282339",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "61. 1740, 1740"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/935206C4320E44708A421ACA05282339",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1740, 1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DC2BD7AA1F0649DFBB6CED415C8E2D46",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "62. 1740, 1740"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DC2BD7AA1F0649DFBB6CED415C8E2D46",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1740, 1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F3CD932A814C4EA69A7B1302DAFD3F61",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "63. 1741, 1741"
+        ]
+      },
+      "navDate": "1741-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F3CD932A814C4EA69A7B1302DAFD3F61",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1741, 1741"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8F9F9EF81FE94D1D972100407B6FC543",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "64. 1741, 1741"
+        ]
+      },
+      "navDate": "1741-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8F9F9EF81FE94D1D972100407B6FC543",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1741, 1741"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7EA02849E8EC4EB3943699DC89A994AF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "65. 1742, 1742"
+        ]
+      },
+      "navDate": "1742-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7EA02849E8EC4EB3943699DC89A994AF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1742, 1742"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FCDF8258042D41319946A705648E1598",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "66. 1742, 1742"
+        ]
+      },
+      "navDate": "1742-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FCDF8258042D41319946A705648E1598",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1742, 1742"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1D34B1335B524DE19A342F7D1C58C884",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "67. 1743, 1743"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1D34B1335B524DE19A342F7D1C58C884",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1743, 1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7343B9E1A7E04A57A7D8EE18409D32FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "68. 1743, 1743"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7343B9E1A7E04A57A7D8EE18409D32FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1743, 1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BC4170A2019A442B9096CEF96A0F14F5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "69. 1744, 1744"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BC4170A2019A442B9096CEF96A0F14F5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1744, 1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5BE121EFB029483BA02E4CCF5F28FAA4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "70. 1744, 1744"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5BE121EFB029483BA02E4CCF5F28FAA4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1744, 1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/92FDE70BA90F487394A6D616C55C5D39",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "71. 1745, 1745"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/92FDE70BA90F487394A6D616C55C5D39",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1745, 1745"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/24488CF3FC1A407A97D465EFEFAC8E59",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "72. 1745, 1745"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/24488CF3FC1A407A97D465EFEFAC8E59",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1745, 1745"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E1F5815E191249EBA8138A6B9411D4A0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "73. 1746, 1746"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E1F5815E191249EBA8138A6B9411D4A0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1746, 1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B990878A49984F139020814BDD13AB0C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "74. 1746, 1746"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B990878A49984F139020814BDD13AB0C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1746, 1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7B01EB60872C4D1AA6DF8DEEA61FD247",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "75. 1747, 1747"
+        ]
+      },
+      "navDate": "1747-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7B01EB60872C4D1AA6DF8DEEA61FD247",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1747, 1747"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D156516BB49640DC94F6604B0A959055",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "76. 1747, 1747"
+        ]
+      },
+      "navDate": "1747-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D156516BB49640DC94F6604B0A959055",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1747, 1747"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F568BF3A418C42EC917A88F24AD7057A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "77. 1748, 1748"
+        ]
+      },
+      "navDate": "1748-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F568BF3A418C42EC917A88F24AD7057A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1748, 1748"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1D0A77C934E846EB833575D399F35C9E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "78. 1748, 1748"
+        ]
+      },
+      "navDate": "1748-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1D0A77C934E846EB833575D399F35C9E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1748, 1748"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E61D766CD52E434CBD65B84EF15F7CAE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "79. 1749, 1749"
+        ]
+      },
+      "navDate": "1749-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E61D766CD52E434CBD65B84EF15F7CAE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1749, 1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C6D3F36798B84119A19675EA1354398C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "80. 1749, 1749"
+        ]
+      },
+      "navDate": "1749-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C6D3F36798B84119A19675EA1354398C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1749, 1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC2D26222DC046C0BA040659EB6C4CA0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "81. 1750, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC2D26222DC046C0BA040659EB6C4CA0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1750, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2004A24B90A64D0DB2C9CF60806700B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "82. 1750, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2004A24B90A64D0DB2C9CF60806700B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1750, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B7C79BFEFEE346CE9ECE827E7931EAF1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "83. 1751, 1751"
+        ]
+      },
+      "navDate": "1751-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B7C79BFEFEE346CE9ECE827E7931EAF1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1751, 1751"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2F082A4290494CF487FE8B38ECB7963F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "84. 1751, 1751"
+        ]
+      },
+      "navDate": "1751-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2F082A4290494CF487FE8B38ECB7963F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1751, 1751"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/14E633C87F5C4336AAB2FC29E2341E18",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "85. 1752, 1752"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/14E633C87F5C4336AAB2FC29E2341E18",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1752, 1752"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E4DF9B493C61440CBE3B188427D4931B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "86. 1752, 1752"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E4DF9B493C61440CBE3B188427D4931B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1752, 1752"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A2C5CC6B0821452EB5DBC214D4EC67B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "87. 1753, 1753"
+        ]
+      },
+      "navDate": "1753-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A2C5CC6B0821452EB5DBC214D4EC67B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1753, 1753"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/273C5E4CD7E844439E53341CEBD1DF7F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "88. 1753, 1753"
+        ]
+      },
+      "navDate": "1753-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/273C5E4CD7E844439E53341CEBD1DF7F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1753, 1753"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BEE0445366254417B5EA9610E5D08629",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "89. 1754, 1754"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BEE0445366254417B5EA9610E5D08629",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1754, 1754"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/70165DA2168242F7BB45723162559AD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "90. 1754, 1754"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/70165DA2168242F7BB45723162559AD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1754, 1754"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B46E430FDE8347FC9A03B427FDDE64EC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "91. 1755, 1755"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B46E430FDE8347FC9A03B427FDDE64EC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1755, 1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AFB67384B346483996AB7009199E37D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "92. 1755, 1755"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AFB67384B346483996AB7009199E37D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1755, 1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7A57DEC5CF6D4A6AA1B8274553392F3A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "93. 1756, 1756"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7A57DEC5CF6D4A6AA1B8274553392F3A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1756, 1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0A4EF10A80494DDDA9CEF352AA09884B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "94. 1756, 1756"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0A4EF10A80494DDDA9CEF352AA09884B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1756, 1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C184BE7E8F7547CE89DB2CF7DF9E9DF9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "95. 1757, 1757"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C184BE7E8F7547CE89DB2CF7DF9E9DF9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1757, 1757"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/59C5966480824099A8EF066F10D4D0F3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "96. 1757, 1757"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/59C5966480824099A8EF066F10D4D0F3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1757, 1757"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7EFACEFB0206446DB129728705B473FD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "97. 1758, 1758"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7EFACEFB0206446DB129728705B473FD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1758, 1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/16C70BE47E544265B83BB71C5C06FDE4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "98. 1758. bijlagen april-juni, 1758"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/16C70BE47E544265B83BB71C5C06FDE4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1758. bijlagen april-juni, 1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/94DB876E54C34D08A36335C8A9857D50",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "99. 1759, 1759"
+        ]
+      },
+      "navDate": "1759-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/94DB876E54C34D08A36335C8A9857D50",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1759, 1759"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B49C46AF91234E04A74E7334DCB804F0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "100. 1759, 1759"
+        ]
+      },
+      "navDate": "1759-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B49C46AF91234E04A74E7334DCB804F0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1759, 1759"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1000BF222F864A12AF33A2A57C49BEA1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "101. 1760, 1760"
+        ]
+      },
+      "navDate": "1760-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1000BF222F864A12AF33A2A57C49BEA1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1760, 1760"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8DD57F71618349BA9B7F5BE2A8F12DC6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "102. 1760, 1760"
+        ]
+      },
+      "navDate": "1760-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8DD57F71618349BA9B7F5BE2A8F12DC6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1760, 1760"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C4D8DFBB8E0040049CE88F1DF04DB3AB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "103. 1761, 1761"
+        ]
+      },
+      "navDate": "1761-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C4D8DFBB8E0040049CE88F1DF04DB3AB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1761, 1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8DA79E8C0FF14B68BD0404AE9E2DC47C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "104. 1761, 1761"
+        ]
+      },
+      "navDate": "1761-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8DA79E8C0FF14B68BD0404AE9E2DC47C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1761, 1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6F128F7231D24C13A2150D120435B27D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "105. 1762, 1762"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6F128F7231D24C13A2150D120435B27D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1762, 1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/988FFE0160614FFDBA098883D5A33FBE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "106. 1762, 1762"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/988FFE0160614FFDBA098883D5A33FBE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1762, 1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/262DC4B224234A0098292D28026CA67D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "107. 1763, 1763"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/262DC4B224234A0098292D28026CA67D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1763, 1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/72689C63FE2C460CB1B5B93DB3D78CEA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "108. 1763, 1763"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/72689C63FE2C460CB1B5B93DB3D78CEA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1763, 1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E58723614CF6477BA92A3D4C7274F730",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "109. 1764, 1764"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E58723614CF6477BA92A3D4C7274F730",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1764, 1764"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/12E620D0ED5A437EB6CF0AB858EAA21C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "110. 1764, 1764"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/12E620D0ED5A437EB6CF0AB858EAA21C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1764, 1764"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/501A428F7FDC4A998EEF37A27FC64DC0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "111. 1765, 1765"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/501A428F7FDC4A998EEF37A27FC64DC0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1765, 1765"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/149C26D0FA2547FA95278CD39CC5C6B4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "112. 1765, 1765"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/149C26D0FA2547FA95278CD39CC5C6B4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1765, 1765"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0D96D259647A481FA4F0E5053D94C24E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "113. 1766, 1766"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0D96D259647A481FA4F0E5053D94C24E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1766, 1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9B74511AB7644737A8A226FEA53EC30B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "114. 1766, 1766"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9B74511AB7644737A8A226FEA53EC30B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1766, 1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9A5126DBB1B14063805CDD491DB0A75F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "115. 1766, 1766"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9A5126DBB1B14063805CDD491DB0A75F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1766, 1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4EE26F9C11B4445E9B965B0EB124CE88",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "116. 1767, 1767"
+        ]
+      },
+      "navDate": "1767-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4EE26F9C11B4445E9B965B0EB124CE88",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1767, 1767"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AEC3B9C2248E4DD5B3C1BBF1B119DA4D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "117. 1767, 1767"
+        ]
+      },
+      "navDate": "1767-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AEC3B9C2248E4DD5B3C1BBF1B119DA4D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1767, 1767"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7C56335DAD524B819D9EB08209827E24",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "118. 1768, 1768"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7C56335DAD524B819D9EB08209827E24",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1768, 1768"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DAEB444472C1478E9E5EFC44BBBE5936",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "119. 1769, 1769"
+        ]
+      },
+      "navDate": "1769-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DAEB444472C1478E9E5EFC44BBBE5936",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1769, 1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7561A42438554645917E1878358264B4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "120. 1769, 1769"
+        ]
+      },
+      "navDate": "1769-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7561A42438554645917E1878358264B4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1769, 1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5CE47F0EE4D844D5A390E83905CA5631",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "121. 1770, 1770"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5CE47F0EE4D844D5A390E83905CA5631",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1770, 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/834CA4F89CAC401183DD35949E5B0E8D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "122. 1770, 1770"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/834CA4F89CAC401183DD35949E5B0E8D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1770, 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FFF0CEC251AD497F9FA3463F757FDA9F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "123. 1771, 1771"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FFF0CEC251AD497F9FA3463F757FDA9F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1771, 1771"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/49E23F9E140442B19B3E42C01B2AB823",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "124. 1771, 1771"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/49E23F9E140442B19B3E42C01B2AB823",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1771, 1771"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1A9A81CE54AA40A0814ED2AE908C231C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "125. 1772, 1772"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1A9A81CE54AA40A0814ED2AE908C231C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1772, 1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6A12E3E0517040DBAAB20E67ED98FEDC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "126. 1772, 1772"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6A12E3E0517040DBAAB20E67ED98FEDC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1772, 1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/05AB15648EC0445FA6313394FB796401",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "127. 1773, 1773"
+        ]
+      },
+      "navDate": "1773-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/05AB15648EC0445FA6313394FB796401",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1773, 1773"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/845663BC31F749AEAF2C1B863507D694",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "128. 1773, 1773"
+        ]
+      },
+      "navDate": "1773-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/845663BC31F749AEAF2C1B863507D694",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1773, 1773"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B6E0060386AE48EE8F1CC60A8B4F99A7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "129. 1774, 1774"
+        ]
+      },
+      "navDate": "1774-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B6E0060386AE48EE8F1CC60A8B4F99A7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1774, 1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F955D609545B46C88BC2BC9CB876160B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "130. 1774, 1774"
+        ]
+      },
+      "navDate": "1774-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F955D609545B46C88BC2BC9CB876160B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1774, 1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C162DE4705D74B8ABD71B15DE8231940",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "131. 1775, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C162DE4705D74B8ABD71B15DE8231940",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1775, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9866359AD41C42C09ECDF6D0010ECE45",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "132. 1775, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9866359AD41C42C09ECDF6D0010ECE45",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1775, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7AB58E92623445EB8ECD29AE9A1B4F7F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "133. 1776, 1776"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7AB58E92623445EB8ECD29AE9A1B4F7F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1776, 1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/686183E56D38471B8462CF46F643939B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "134. 1776, 1776"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/686183E56D38471B8462CF46F643939B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1776, 1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CDCE3409D34247A0869626D01E036FAD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "135. 1777, 1777"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CDCE3409D34247A0869626D01E036FAD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1777, 1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F7033ED5D1BC4B558A83777EE5636F79",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "136. 1777, 1777"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F7033ED5D1BC4B558A83777EE5636F79",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1777, 1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/890F40C2095D4F38835414576B40A08F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "137. 1778, 1778"
+        ]
+      },
+      "navDate": "1778-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/890F40C2095D4F38835414576B40A08F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1778, 1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/30D4DAAA69EC4AB8BE3D11C9BC01F7CF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "138. 1778, 1778"
+        ]
+      },
+      "navDate": "1778-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/30D4DAAA69EC4AB8BE3D11C9BC01F7CF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1778, 1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C770D9063A18416192BC25C0015A1186",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "139. 1779, 1779"
+        ]
+      },
+      "navDate": "1779-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C770D9063A18416192BC25C0015A1186",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1779, 1779"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1B02C9C497FD4A21AFE57CDAA2DEB40E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "140. 1779, 1779"
+        ]
+      },
+      "navDate": "1779-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1B02C9C497FD4A21AFE57CDAA2DEB40E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1779, 1779"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/19D0956C18E849929955E68011F7F3D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "141. 1780, 1780"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/19D0956C18E849929955E68011F7F3D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1780, 1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0E629C6C2D9A4E45A1BE6722F90D2B75",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "142. 1780, 1780"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0E629C6C2D9A4E45A1BE6722F90D2B75",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1780, 1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B948A10000C24073A6765DAB8650B667",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "143. 1781, 1781"
+        ]
+      },
+      "navDate": "1781-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B948A10000C24073A6765DAB8650B667",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1781, 1781"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EEB31BAEE9E149269B036A6D27F5CBF0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "144. 1781, 1781"
+        ]
+      },
+      "navDate": "1781-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EEB31BAEE9E149269B036A6D27F5CBF0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1781, 1781"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3BC55C664961462390BC761B60FE1F49",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "145. 1782, 1782"
+        ]
+      },
+      "navDate": "1782-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3BC55C664961462390BC761B60FE1F49",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1782, 1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/18AAE8E210D343E2B7DAF036944C8173",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "146. 1782, 1782"
+        ]
+      },
+      "navDate": "1782-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/18AAE8E210D343E2B7DAF036944C8173",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1782, 1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/08EE1603F9714AC5B5CB643B5807006E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "147. 1783, 1783"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/08EE1603F9714AC5B5CB643B5807006E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1783, 1783"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D1C99B5895B94DB2A9B96E2BEA7C54E7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "148. 1783, 1783"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D1C99B5895B94DB2A9B96E2BEA7C54E7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1783, 1783"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/56C19B1D05D94FC2A490419237E06C0F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "149. 1784, 1784"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/56C19B1D05D94FC2A490419237E06C0F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1784, 1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/800DF11AF0B445389909DE6A76D5B7F1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "150. 1784, 1784"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/800DF11AF0B445389909DE6A76D5B7F1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1784, 1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CD9E2337BC10435BA821FF1A3670437B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "151. 1785, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CD9E2337BC10435BA821FF1A3670437B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AF21798A92D441F69EFF33F9D0E26889",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "152. 1785, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AF21798A92D441F69EFF33F9D0E26889",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3C4C186446864A6AAE7C6E1AA10BAEDE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "153. 1786, 1786"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3C4C186446864A6AAE7C6E1AA10BAEDE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1786, 1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C9FBF30AA8894F289AB1514FD9995082",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "154. 1786 bijlagen april-juni, 1786"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C9FBF30AA8894F289AB1514FD9995082",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1786 bijlagen april-juni, 1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3304E8F0B0A14D1ABAAFB782421F7241",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "155. 1786, 1786"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3304E8F0B0A14D1ABAAFB782421F7241",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1786, 1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE1FBBC832CC4C87991658181D8B75A7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "156. 1787, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE1FBBC832CC4C87991658181D8B75A7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1787, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7EE74CF9B424474587B0B65DF30C7F2E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "157. 1787, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7EE74CF9B424474587B0B65DF30C7F2E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1787, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4A5888FA627C4FF083FA07A0B7E6400C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "158. 1788, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4A5888FA627C4FF083FA07A0B7E6400C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1788, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F9579E54EC2435A90EBA9A2182B439A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "159. 1788, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F9579E54EC2435A90EBA9A2182B439A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1788, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/438CE229F9C04A408913A0468A3C7F3B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "160. 1789, 1789"
+        ]
+      },
+      "navDate": "1789-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/438CE229F9C04A408913A0468A3C7F3B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1789, 1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F97EE8563A7B43DDB59307D7B576E6CC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "161. 1790, 1790"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F97EE8563A7B43DDB59307D7B576E6CC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1790, 1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/211E2C0F0C87418AB838AD0CC66E5C47",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "163. 1792, 1792"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/211E2C0F0C87418AB838AD0CC66E5C47",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1792, 1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B7146EF80D9844A1AECBEDC098FE5839",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "164. 1793, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B7146EF80D9844A1AECBEDC098FE5839",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1793, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

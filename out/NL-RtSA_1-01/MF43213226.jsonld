@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213226.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Grootboeken van de stadsrekenkamer, 1705-1795"
+    ]
+  },
+  "navDate": "1705-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213225.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verdere financiële administratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5A720DBB4A044E5DA2B62E04BC5CD46C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3576. 1715-1719, 1715-1719"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5A720DBB4A044E5DA2B62E04BC5CD46C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1715-1719, 1715-1719"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

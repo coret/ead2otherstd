@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210913.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Culturele zaken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2CBB6F14A69249CDBF212271FFF31A48",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1753. (2654) Stukken betreffende de bouw van een kerk en pastorie te Bergschenhoek, 1659-1687"
+        ]
+      },
+      "navDate": "1659-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2CBB6F14A69249CDBF212271FFF31A48",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2654) Stukken betreffende de bouw van een kerk en pastorie te Bergschenhoek, 1659-1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/54475AB964F04310B9F8C6D5B21CE059",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1754. (2655) Stukken betreffende de exercitie van het schoolmeesterschap te Terbregge door Pieter Ravesteyn met uitsluiting van anderen, 1698"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/54475AB964F04310B9F8C6D5B21CE059",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2655) Stukken betreffende de exercitie van het schoolmeesterschap te Terbregge door Pieter Ravesteyn met uitsluiting van anderen, 1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F46FA646A22C49B188A0450F4C6E8432",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1755. (2656) Extract uit de resolutiën van schout, regenten (en kerkmeesters), houdende het reglement voor de schoolmeester, koster en grafmaker, 1718"
+        ]
+      },
+      "navDate": "1718-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F46FA646A22C49B188A0450F4C6E8432",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2656) Extract uit de resolutiën van schout, regenten (en kerkmeesters), houdende het reglement voor de schoolmeester, koster en grafmaker, 1718"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/500A5EC6A81346F1A512A3E27AAC4CFE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1756. (2657) Stukken betreffende een request van vele ingezetenen om de schoolmeester/koster-doodgraver Jan Kindt wegens wangedragingen te ontslaan, 1735"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/500A5EC6A81346F1A512A3E27AAC4CFE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2657) Stukken betreffende een request van vele ingezetenen om de schoolmeester/koster-doodgraver Jan Kindt wegens wangedragingen te ontslaan, 1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

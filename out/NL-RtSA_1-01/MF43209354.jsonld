@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209354.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers met afschriften van ingekomen en minuten van uitgaande brieven, 1676-1794"
+    ]
+  },
+  "navDate": "1676-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209245.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties, missiven en requesten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/584CBBDAE2454C51AB61E4B43DBFB0CF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "673. 1710-1739, 1710-1739"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/584CBBDAE2454C51AB61E4B43DBFB0CF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1710-1739, 1710-1739"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F02969C737C48FF94777F3B4F698087",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "674. 1777-1787, 1777-1787"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F02969C737C48FF94777F3B4F698087",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1777-1787, 1777-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A05906DCBED74D838BCEFB27566FFA14",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "675. 1787-1792 maart 9, 1787-1792"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A05906DCBED74D838BCEFB27566FFA14",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1787-1792 maart 9, 1787-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8614E8CEF3C44D3DB056B2B3DA50EE6D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "676. 1792 maart 30-1794, 1792-1794"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8614E8CEF3C44D3DB056B2B3DA50EE6D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1792 maart 30-1794, 1792-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

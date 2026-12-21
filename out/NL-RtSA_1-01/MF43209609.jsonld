@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209609.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de procedures tussen Maria van Reigersbergen, weduwe Hugo de Groot, met haar kinderen enerzijds, en de stad anderzijds over de pretenties, voortvloeiend uit het ontslag van de Groot als pensionaris in 1618, gevoerd voor het Hof en de Hoge Raad te 's Gravenhage; en tussen de Staten van Holland enerzijds en de stad anderzijds in dezelfde zaak voor dezelfde hoven; 1649-1662, 1613-1618"
+    ]
+  },
+  "navDate": "1613-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209605.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken uitsluitend dan wel voornamelijk ambtenaren van de stad betreffende"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/52AACFBE0EF14230B8CE1709E78F5263",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "865. 1649-1657, met retroacta vanaf 1613, 1613-1657"
+        ]
+      },
+      "navDate": "1613-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/52AACFBE0EF14230B8CE1709E78F5263",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1649-1657, met retroacta vanaf 1613, 1613-1657"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F0B9DFCDE47A4D32B6DAF2F0DBC86D0A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "866. 1652/53 en 1662, 1652-1662"
+        ]
+      },
+      "navDate": "1652-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F0B9DFCDE47A4D32B6DAF2F0DBC86D0A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1652/53 en 1662, 1652-1662"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

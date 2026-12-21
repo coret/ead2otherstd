@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210016.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van de Staten van Holland en andere stukken betreffende de politieke geschillen en volksonlusten 1784-1787, genummerde stukken (l t/m 6la) alsmede niet genummerde stukken, 1784-1787"
+    ]
+  },
+  "navDate": "1784-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210015.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De patriottentijd"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/47F504F89BDE4EC18333167A3AC64641",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1155. 1784-1786 juni, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/47F504F89BDE4EC18333167A3AC64641",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1784-1786 juni, 1784-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1847C99113064A3DADA4A63C04F7F53B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1156. 1786 juli-1787, 1786-1787"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1847C99113064A3DADA4A63C04F7F53B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1786 juli-1787, 1786-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/84639FE535874A4997F473B2107F6AF7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1157. Inhoudsopgave nrs. 1155 en 1156, 1155-1156"
+        ]
+      },
+      "navDate": "1155-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/84639FE535874A4997F473B2107F6AF7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inhoudsopgave nrs. 1155 en 1156, 1155-1156"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3ACA3350200F4C8CAF6FC69F04B42C94",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1158. Ongenummerde stukken 1784-1786, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3ACA3350200F4C8CAF6FC69F04B42C94",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ongenummerde stukken 1784-1786, 1784-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

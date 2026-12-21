@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215125.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Leningen en voorschotten"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215094.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inventaris"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/34041EE565494AD79DAC4B89E7CAA9A6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5119. Missive van de rentmeester van graaf Johan Maurits van Nassau, de 'Braziliaan', houdende verzoek de betaling van de jaarlijkse rente over het voorschot van fl. 4000.-, met als onderpand het 'sylvere service' van Van Nassau, nog twee maanden te mogen uitstellen, 1648"
+        ]
+      },
+      "navDate": "1648-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/34041EE565494AD79DAC4B89E7CAA9A6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van de rentmeester van graaf Johan Maurits van Nassau, de 'Braziliaan', houdende verzoek de betaling van de jaarlijkse rente over het voorschot van fl. 4000.-, met als onderpand het 'sylvere service' van Van Nassau, nog twee maanden te mogen uitstellen, 1648"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/924A6E66754149CFAC2299A1C857EDB8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5120. Stukken betreffende de lening en aflossing van fl. 125.000.- aan August de Sterke, koning 'in Polen', met als onderpand 63 kroonjuwelen, 1708-1718"
+        ]
+      },
+      "navDate": "1708-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/924A6E66754149CFAC2299A1C857EDB8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de lening en aflossing van fl. 125.000.- aan August de Sterke, koning 'in Polen', met als onderpand 63 kroonjuwelen, 1708-1718"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

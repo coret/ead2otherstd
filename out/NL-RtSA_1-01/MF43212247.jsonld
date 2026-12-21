@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212247.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Behoeftigen binnen de stad"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212246.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke armenzorg en liefdadigheid"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0187F48A0A87406A9953C2FADAC65A1B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2767. Register van de aangestelde collectanten per wijk, 1760-1836, 'Quartier-boek der Schaallisten', 1760-1836"
+        ]
+      },
+      "navDate": "1760-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0187F48A0A87406A9953C2FADAC65A1B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van de aangestelde collectanten per wijk, 1760-1836, 'Quartier-boek der Schaallisten', 1760-1836"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4702CEE508014869AE5D7DA673A571D7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2770. Register van de broodverkoop aan bedeelden door de bakkers van stadswege, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4702CEE508014869AE5D7DA673A571D7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van de broodverkoop aan bedeelden door de bakkers van stadswege, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2B07D2DC8DE84BA39523D0276B4ABD5C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2771. Lijsten van inwoners met opgave van verstrekte broden, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2B07D2DC8DE84BA39523D0276B4ABD5C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van inwoners met opgave van verstrekte broden, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D15D8E7EA6FF4C46AFC948DBBAB7E1FE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2774. Dossier inzake het te vondeling gelegde kind van Francijntje van Sierenen, door de stad Rotterdam uitbesteed bij Maartje van Sierenen te 's-Gravenhage, 1707-1710"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D15D8E7EA6FF4C46AFC948DBBAB7E1FE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier inzake het te vondeling gelegde kind van Francijntje van Sierenen, door de stad Rotterdam uitbesteed bij Maartje van Sierenen te 's-Gravenhage, 1707-1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

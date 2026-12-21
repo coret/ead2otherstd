@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209959.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende het zogenaamde redres van de schutterij in de patriottentijd alsmede het herstel door het stadsbestuur op oude voet daarna, 1783-1788"
+    ]
+  },
+  "navDate": "1783-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209958.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schutterij en garde soldée"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5561762B35C640E8A246C1C178B1861A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1116. Stukken betreffende het zogenaamde redres van de schutterij in de patriottentijd alsmede het herstel door het stadsbestuur op oude voet daarna, 1783-1788"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5561762B35C640E8A246C1C178B1861A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het zogenaamde redres van de schutterij in de patriottentijd alsmede het herstel door het stadsbestuur op oude voet daarna, 1783-1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F431020A9C8A44258C0DF280332EF6B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1117. Stukken betreffende het zogenaamde redres van de schutterij in de pa-triottentijd alsmede het herstel door het stadsbestuur op oude voet daarna, 1783-1788"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F431020A9C8A44258C0DF280332EF6B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het zogenaamde redres van de schutterij in de pa-triottentijd alsmede het herstel door het stadsbestuur op oude voet daarna, 1783-1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

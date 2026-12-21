@@ -1,0 +1,80 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213225.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verdere financiële administratie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213208.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Thesaurie en rekenkamer"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213226.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Grootboeken van de stadsrekenkamer, 1705-1795"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E37696D6B9C947508B5E7BA770644853",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3613. Mandaat voor de tresorier ordinaris mr. Franco du Bois tot betaling van de fl.8710.- aan consul Juan Smits van Heppendorp tot lossing van slaven, gevangen te Salé, 1695"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E37696D6B9C947508B5E7BA770644853",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Mandaat voor de tresorier ordinaris mr. Franco du Bois tot betaling van de fl.8710.- aan consul Juan Smits van Heppendorp tot lossing van slaven, gevangen te Salé, 1695"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

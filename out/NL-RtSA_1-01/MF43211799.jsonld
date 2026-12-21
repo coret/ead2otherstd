@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211799.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211798.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schippersbeurtvaart"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5BA7373EAAD845628DD4DD06D3C33153",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2420. Stukken betreffende de taak en bezoldiging van de commissarissen en be-stelmeesters der beurtveren, 1677-1678"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5BA7373EAAD845628DD4DD06D3C33153",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de taak en bezoldiging van de commissarissen en be-stelmeesters der beurtveren, 1677-1678"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/22F034BA6B99404F8BCEE0002FEE4F8C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2421. Lijst met de huisjes van de Commissarissen der beurtveren, 1791"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/22F034BA6B99404F8BCEE0002FEE4F8C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst met de huisjes van de Commissarissen der beurtveren, 1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6ADBF83DD8BB435A873E077943B56C3E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2422. Reglementen op de beurtveren van Rotterdam op andere steden binnen en buiten de republiek, 1709-1809"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6ADBF83DD8BB435A873E077943B56C3E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglementen op de beurtveren van Rotterdam op andere steden binnen en buiten de republiek, 1709-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

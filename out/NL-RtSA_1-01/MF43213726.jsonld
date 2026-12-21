@@ -1,0 +1,80 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213726.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De 80ste penning ten behoeve van onderhoud van bruggen en kaden"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213725.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Doelgebonden heffingen en omslagen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A0A1FF6F78C049C595853F7FFE463C4E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3990. Octrooi van de Staten van Holland voor de stad Rotterdam tot heffing van een 80ste penning bij de verkoop van onroerend goed, 1644"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A0A1FF6F78C049C595853F7FFE463C4E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Octrooi van de Staten van Holland voor de stad Rotterdam tot heffing van een 80ste penning bij de verkoop van onroerend goed, 1644"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213727.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de ontvangst van de 80ste penning door secretaris Jan IJs van der Vliet, 1795-1806"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z"
+    }
+  ]
+}

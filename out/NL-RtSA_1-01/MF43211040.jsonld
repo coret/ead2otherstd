@@ -1,0 +1,178 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211040.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verwerving, leenverband en begrenzing"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211029.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kralingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7686BFE34476414D9D70D5863AFF291E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1832. Octrooi van de Staten van Holland en West-Friesland aan Margaretha van Assendelft om over al haar goederen te disponeren, 1654"
+        ]
+      },
+      "navDate": "1654-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7686BFE34476414D9D70D5863AFF291E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Octrooi van de Staten van Holland en West-Friesland aan Margaretha van Assendelft om over al haar goederen te disponeren, 1654"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E7328CC75D954BECB15D1E800E0D1E5E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1833. Akte van verkoop van de ambachtsheerlijkheid Kralingen met ap- en dependentiën, en de grafsteden in de Grote Kerk te Rotterdam, door W. van Alphen als voogd over Johan Willem du Faget, ambachtsheer van Kralingen, aan de stad Rotterdam, 1668"
+        ]
+      },
+      "navDate": "1668-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E7328CC75D954BECB15D1E800E0D1E5E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop van de ambachtsheerlijkheid Kralingen met ap- en dependentiën, en de grafsteden in de Grote Kerk te Rotterdam, door W. van Alphen als voogd over Johan Willem du Faget, ambachtsheer van Kralingen, aan de stad Rotterdam, 1668"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6D84927AAABA47E792C89C730C47C422",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1835. Betalingsopdracht/kwitantie aan resp. van W. van Alphen van kleinere bedragen in verband met de verkoop, 1669-1700"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6D84927AAABA47E792C89C730C47C422",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Betalingsopdracht/kwitantie aan resp. van W. van Alphen van kleinere bedragen in verband met de verkoop, 1669-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211041.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van belening met de ambachtsheerlijkheid Kralingen en/of het slot Honingen, 1355-1657"
+        ]
+      },
+      "navDate": "1355-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211049.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van belening van sterfmannen voor de stad Rotterdam door de Staten van Holland en West-Friesland met het huis en de ambachtsheerlijkheid van Kralingen, 1669-1792"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DAD0418604174400BEA8E2CDC4F4D758",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1853. Akte, waarbij de stad Rotterdam teruggeeft aan Dirk van der Leek tien gaarden land in diens ambacht Kralingen, 1416-1700"
+        ]
+      },
+      "navDate": "1416-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DAD0418604174400BEA8E2CDC4F4D758",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, waarbij de stad Rotterdam teruggeeft aan Dirk van der Leek tien gaarden land in diens ambacht Kralingen, 1416-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E052107BE6194419A9AFF084AA9BB471",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1854. Missive van de schout der gemeente Kralingen aan de regering van Rotterdam<SUP>1</SUP> , en akte houdende overeenkomst tussen de stad Rotterdam en Kralingen met betrekking tot het herstel van de oude jurisdictiescheiding tussen beide gemeenten, in verband met het Soeverein Besluit van 26 maart 1814, 1818"
+        ]
+      },
+      "navDate": "1818-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E052107BE6194419A9AFF084AA9BB471",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van de schout der gemeente Kralingen aan de regering van Rotterdam<SUP>1</SUP> , en akte houdende overeenkomst tussen de stad Rotterdam en Kralingen met betrekking tot het herstel van de oude jurisdictiescheiding tussen beide gemeenten, in verband met het Soeverein Besluit van 26 maart 1814, 1818"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

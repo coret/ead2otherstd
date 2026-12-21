@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211247.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Economische zaken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211172.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het bestuur van het ambacht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DA45058E99814044BDC257F246463742",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1992. Publicatie van de Weth van Rotterdam betreffende het verbod tot het uitoefenen van nering of industrie binnen 300 gaarden vanaf Rotterdam (volgens privilege van Willem hertog van Beieren anno 1412), tevens verbiedende het bouwen van woonhuizen buiten Rotterdam binnen haar jurisdictie, en houdende bevel aan alle stadsfunctionarissen om in de stad te gaan wonen, 1682-1788"
+        ]
+      },
+      "navDate": "1682-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DA45058E99814044BDC257F246463742",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicatie van de Weth van Rotterdam betreffende het verbod tot het uitoefenen van nering of industrie binnen 300 gaarden vanaf Rotterdam (volgens privilege van Willem hertog van Beieren anno 1412), tevens verbiedende het bouwen van woonhuizen buiten Rotterdam binnen haar jurisdictie, en houdende bevel aan alle stadsfunctionarissen om in de stad te gaan wonen, 1682-1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F2E1F4F2A49A4A54B35C1BBAB461BD67",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1993. Resolutie van de vroedschap betreffende het in gebruik geven van een stuk land buiten de Oostpoort aan de Hoge Zeedijk aan Johan Frederik Hofman, en het verlenen van enige tegemoetkomingen ten aanzien van de aldaar te vestigen gieterij-glasblazerij (munitiefabriek), 1748"
+        ]
+      },
+      "navDate": "1748-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F2E1F4F2A49A4A54B35C1BBAB461BD67",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resolutie van de vroedschap betreffende het in gebruik geven van een stuk land buiten de Oostpoort aan de Hoge Zeedijk aan Johan Frederik Hofman, en het verlenen van enige tegemoetkomingen ten aanzien van de aldaar te vestigen gieterij-glasblazerij (munitiefabriek), 1748"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/261A07ABD92D4E849E64006FEE90A266",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1994. Stukken betreffende de vestiging van een broodbakkerij aan de 's-Gravenweg door Nicolaas de Vogel, 1756-1769"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/261A07ABD92D4E849E64006FEE90A266",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de vestiging van een broodbakkerij aan de 's-Gravenweg door Nicolaas de Vogel, 1756-1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

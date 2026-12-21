@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210749.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken van algemene aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210748.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Benthuizen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/75ED6F41B56940C89B42883B8856C829",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1638. Inventarissen van de loketten 17 en 35 Benthuizen, begin 18de en midden 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/75ED6F41B56940C89B42883B8856C829",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van de loketten 17 en 35 Benthuizen, begin 18de en midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2025E21231384AA383884A2C4291ADEF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1639. Akte van verkoop van de ambachtsheerlijkheid Benthuizen door Catharina van Zuidland van Moermont, weduwe Daniël van Wijngaarden, aan de baljuw en de secretaris der heerlijkheid als gemachtigden van niet nader genoemde principalen (1692) authentiek afschrift 1770"
+        ]
+      },
+      "navDate": "1692-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2025E21231384AA383884A2C4291ADEF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop van de ambachtsheerlijkheid Benthuizen door Catharina van Zuidland van Moermont, weduwe Daniël van Wijngaarden, aan de baljuw en de secretaris der heerlijkheid als gemachtigden van niet nader genoemde principalen (1692) authentiek afschrift 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

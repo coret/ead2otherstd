@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209819.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Vervallen en niet afgehaalde akten van indemniteit en van poorterschap, 1720-1824"
+    ]
+  },
+  "navDate": "1720-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209815.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Vestiging en volkstelling"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2A601965C2944277AEC4AA9AA0AB7C41",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1005. 1720-1821, 1720-1821"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2A601965C2944277AEC4AA9AA0AB7C41",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1720-1821, 1720-1821"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/03158162F53046ECA3CB15B61CD5E73B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1006. 1776-1824, 1776-1824"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/03158162F53046ECA3CB15B61CD5E73B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1776-1824, 1776-1824"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

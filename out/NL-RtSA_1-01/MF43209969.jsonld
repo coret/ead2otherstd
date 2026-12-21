@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209969.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Staten van uitgaven en inkomsten voor de garde soldée, met bijlagen, 1812-1813"
+    ]
+  },
+  "navDate": "1812-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209958.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schutterij en garde soldée"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/436D3F7E117E48B6952E532E0BA4CFC1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1140. Staten van uitgaven en inkomsten voor de garde soldée, met bijlagen, 1812-1813"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/436D3F7E117E48B6952E532E0BA4CFC1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Staten van uitgaven en inkomsten voor de garde soldée, met bijlagen, 1812-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3E7A5BB26F9E4D2894B49CF24F12E7E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1141. Staten van uitgaven en inkomsten voor de garde soldée, met bijlagen, 1812-1813"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3E7A5BB26F9E4D2894B49CF24F12E7E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Staten van uitgaven en inkomsten voor de garde soldée, met bijlagen, 1812-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210179.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers, houdende processen-verbaal van openbare verkopingen van onroerend goed en schepen door de Weth, ter executie van een provisioneel vonnis (decreet) van schepenen, vredemakers of commissarissen van Zeezaken, 'Decreetboeken', 1602-1811"
+    ]
+  },
+  "navDate": "1602-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210153.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Behandeling van failliete, verlaten en andere boedels"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F4B5895F4CF24C15AC124866C90FAD26",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258a. 1602 juni-1648 augustus, 1602-1648"
+        ]
+      },
+      "navDate": "1602-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F4B5895F4CF24C15AC124866C90FAD26",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1602 juni-1648 augustus, 1602-1648"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4D9687DEB7B04E50BD31A81372D389AE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258b. 1649 januari-1665 januari, 1649-1665"
+        ]
+      },
+      "navDate": "1649-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4D9687DEB7B04E50BD31A81372D389AE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1649 januari-1665 januari, 1649-1665"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0DA179F3C8C24F599F372A814DD58727",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258c. 1665 januari-1684 december, 1665-1684"
+        ]
+      },
+      "navDate": "1665-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0DA179F3C8C24F599F372A814DD58727",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1665 januari-1684 december, 1665-1684"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A2AE722582A8435A85483D7042129A83",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258d. 1684 december-1699 september, 1684-1699"
+        ]
+      },
+      "navDate": "1684-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A2AE722582A8435A85483D7042129A83",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1684 december-1699 september, 1684-1699"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/550BE54E0A2148469AF740C7C6772236",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258e. 1699 november-1710 december, 1699-1710"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/550BE54E0A2148469AF740C7C6772236",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1699 november-1710 december, 1699-1710"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FBA4566BC29A44F49441C4CC273F0E04",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258f. 1711 januari-1714 mei, 1711-1714"
+        ]
+      },
+      "navDate": "1711-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FBA4566BC29A44F49441C4CC273F0E04",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1711 januari-1714 mei, 1711-1714"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AFCC27BBC30142A098F44A027D2C36D9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258g. 1714 mei-1720 juli, 1714-1720"
+        ]
+      },
+      "navDate": "1714-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AFCC27BBC30142A098F44A027D2C36D9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1714 mei-1720 juli, 1714-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0B0FDFB3E8F0402AB70A906049D24912",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258h. 1720 november-1727 juli, 1720-1727"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0B0FDFB3E8F0402AB70A906049D24912",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1720 november-1727 juli, 1720-1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DB57FC144A5B4633A10E24A4C9F539FC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258k. 1740 oktober-1746 februari, 1740-1746"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DB57FC144A5B4633A10E24A4C9F539FC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1740 oktober-1746 februari, 1740-1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/884189EE3C504BAEA31FAC45277CFBF9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1258n. 1754 december-1762 juni, 1754-1762"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/884189EE3C504BAEA31FAC45277CFBF9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1754 december-1762 juni, 1754-1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209412.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Schaduwarchief"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208576.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209413.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Afschriften van de eerste tien delen met resoluties van de vroedschap, vervaardigd op last van burgemeesteren, resolutie 1750 december 7"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209424.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Afschrift van het supplement van het perkamenten receuil van privilegiën, inv. nrs. 686/687"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209427.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Afschriften van de twee oudste delen naamregisters van functionarissen over 1555-1678, inv. nrs. 798/799, midden 18de eeuw"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209430.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schaduwarchief van de belangrijkste stukken uit de loketkast, vervaardigd onder toezicht van secretaris mr. Jacob van Belle (overleden 1762) en door hem gecollationeerd, midden 18de eeuw"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

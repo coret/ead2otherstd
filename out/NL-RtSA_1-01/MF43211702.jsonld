@@ -1,0 +1,244 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211702.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Hildam en naaste omgeving"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211682.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart over de Rotte via de Hildam naar de Oude Rijn"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CEC177BC2FAA4C3F993AEB2FDAA2642E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2344. Akten van approbatie en ratificatie door jonker Herman van Bourgoigne en jonker Johan van Bourgoigne van het contract, op 27 augustus 1590 gesloten tussen de stad Rotterdam en jonker Johan van Matenesse en jonker IJsbrant van Merode, handelend voor jonker Johan van Bourgoigne, ambachtsheer van Zevenhuizen en Zegwaard, over de doorvaart via de Oude Lede over de landscheiding naar de Wilde Veenen, 1590-1628"
+        ]
+      },
+      "navDate": "1590-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CEC177BC2FAA4C3F993AEB2FDAA2642E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van approbatie en ratificatie door jonker Herman van Bourgoigne en jonker Johan van Bourgoigne van het contract, op 27 augustus 1590 gesloten tussen de stad Rotterdam en jonker Johan van Matenesse en jonker IJsbrant van Merode, handelend voor jonker Johan van Bourgoigne, ambachtsheer van Zevenhuizen en Zegwaard, over de doorvaart via de Oude Lede over de landscheiding naar de Wilde Veenen, 1590-1628"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/22C40D30421D4B269DE099300EAA858F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2346. Contract tussen de stad en de ambachtsbewaarders van de Honderd Morgen of Wilde Veenen over de doorvaart door hun gebied en het maken van een overtoom aan de Calisweg, 1608"
+        ]
+      },
+      "navDate": "1608-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/22C40D30421D4B269DE099300EAA858F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en de ambachtsbewaarders van de Honderd Morgen of Wilde Veenen over de doorvaart door hun gebied en het maken van een overtoom aan de Calisweg, 1608"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/744654DADAC5442CB769A085498C6F87",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2347. Akte van transport van een sloot en akker en een perceel veenland aan de Jonker Jansvaart bij de landscheiding van Jacob Jacobsz. en Ingetje Mouweringsdr. zijn vrouw uit Benthoorn aan de stad Rotterdam, met akte van verkoop en minuut, 1612"
+        ]
+      },
+      "navDate": "1612-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/744654DADAC5442CB769A085498C6F87",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport van een sloot en akker en een perceel veenland aan de Jonker Jansvaart bij de landscheiding van Jacob Jacobsz. en Ingetje Mouweringsdr. zijn vrouw uit Benthoorn aan de stad Rotterdam, met akte van verkoop en minuut, 1612"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211703.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de aan- en verkoop van een perceel veenland te Benthoorn tussen de Hoogeveense vaart en de Oude of Achter Willich, 1593-1664"
+        ]
+      },
+      "navDate": "1593-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D0880F94150F4B6CB8296A5304FF344B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2350. Stukken betreffende een geschil tussen de hoogheemraden van Rijnland en Rotterdam over reparaties aan de Hildam, waarvoor geen consent verleend was, 1621"
+        ]
+      },
+      "navDate": "1621-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D0880F94150F4B6CB8296A5304FF344B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen de hoogheemraden van Rijnland en Rotterdam over reparaties aan de Hildam, waarvoor geen consent verleend was, 1621"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/37EDE11261B441D2BE1041AB546E7EFB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2352. Akte van verkoop door Maarten Hermansz. uit Benthuizen van een perceeltje land langs de vaart vanaf de Hildam aan Hubert Bontenbal, schipper te Rotterdam, 1601"
+        ]
+      },
+      "navDate": "1601-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/37EDE11261B441D2BE1041AB546E7EFB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door Maarten Hermansz. uit Benthuizen van een perceeltje land langs de vaart vanaf de Hildam aan Hubert Bontenbal, schipper te Rotterdam, 1601"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A1A898B803AA4DD2ACCAD596692BBB09",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2353. Stukken betreffende de eigendomsovergang van de Hildam, percelen daarvan, of onroerend goed in de directe omgeving, waarop een servituut rust van voorverkoop aan de stad Rotterdam, 1627-1689"
+        ]
+      },
+      "navDate": "1627-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A1A898B803AA4DD2ACCAD596692BBB09",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de eigendomsovergang van de Hildam, percelen daarvan, of onroerend goed in de directe omgeving, waarop een servituut rust van voorverkoop aan de stad Rotterdam, 1627-1689"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211706.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het transport van een perceel land onder Benthuizen, grenzend aan het land van Adriaan Lenerts Slik, door Maarten Hermansz. aan de stad Rotterdam, met bijlagen en retroacta, 1629"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D8F209CBF90846C8836D6892D2743F12",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2357. Stukken betreffende een proces, gevoerd voor het Hof, tussen Rotterdam ter eenre en Dordrecht, Haarlem en Gouda ter andere zijde over de vaart over de Hildam door Amsterdamse en Rotterdamse schippers, 1552-1630"
+        ]
+      },
+      "navDate": "1552-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D8F209CBF90846C8836D6892D2743F12",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces, gevoerd voor het Hof, tussen Rotterdam ter eenre en Dordrecht, Haarlem en Gouda ter andere zijde over de vaart over de Hildam door Amsterdamse en Rotterdamse schippers, 1552-1630"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/15107031C3C342CFA458DE1078C02B67",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2358. Contract tussen de stad en Gerrit Crijnen damhouder op de Hildam over het onderhoud van de installaties aldaar, 1638"
+        ]
+      },
+      "navDate": "1638-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/15107031C3C342CFA458DE1078C02B67",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en Gerrit Crijnen damhouder op de Hildam over het onderhoud van de installaties aldaar, 1638"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

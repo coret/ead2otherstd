@@ -1,0 +1,102 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210806.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Droogmaking"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210790.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bleiswijk"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210807.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de droogmaking van polders onder Bleiswijk en Hillegersberg, 1755-1789"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/16697362D9BD418B8067CA39BC6E6980",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1678. Requesten van de functionarissen van het ambacht Bleiswijk, tevens opzieners en rentmeester van de Rotterdamse droogmaking 'De Binnenwegse Polder', aan de stad Rotterdam om schadevergoeding voor het verlies van vaste inkomsten in verband met de droogmaking, 1772-1789"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/16697362D9BD418B8067CA39BC6E6980",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten van de functionarissen van het ambacht Bleiswijk, tevens opzieners en rentmeester van de Rotterdamse droogmaking 'De Binnenwegse Polder', aan de stad Rotterdam om schadevergoeding voor het verlies van vaste inkomsten in verband met de droogmaking, 1772-1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/226725D4C48F4AC1A0B31603F147121E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1679. Stukken met betrekking tot de betaling uit de Gemene landsmiddelen van 15 stuivers per morgen van de verkochte drooggemaakte landen aan de ambachtsheer (de stad) als restitutie voor het vervallen tiendrecht en voor de betaling van de ambachtsfunctionarissen uit hoofde van verloren vaste inkomsten, 1783-1784"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/226725D4C48F4AC1A0B31603F147121E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken met betrekking tot de betaling uit de Gemene landsmiddelen van 15 stuivers per morgen van de verkochte drooggemaakte landen aan de ambachtsheer (de stad) als restitutie voor het vervallen tiendrecht en voor de betaling van de ambachtsfunctionarissen uit hoofde van verloren vaste inkomsten, 1783-1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

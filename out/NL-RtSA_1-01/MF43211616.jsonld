@@ -1,0 +1,134 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211616.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De vaart naar Overschie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211600.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Wegen en binnenvaarten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA5B5A0B46C74A4EBD94ADC8B6E20106",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2280. Stukken betreffende een geschil tussen Rotterdam en Delft met betrekking tot de reparatie en verhoging der bruggen te Overschie, 1570-1572"
+        ]
+      },
+      "navDate": "1570-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA5B5A0B46C74A4EBD94ADC8B6E20106",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen Rotterdam en Delft met betrekking tot de reparatie en verhoging der bruggen te Overschie, 1570-1572"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5A311D77A1544D05B2EDBB3D355C067C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2281. Stukken betreffende het proces voor de Hoge Raad tussen de stad Delft en de baljuw- dijkgraaf van Schieland over de herbouw van de Bildersheulbrug te Overschie die in verband met de oorlog op last van de stadhouder (Willem I) was afgebroken, 1584-1587"
+        ]
+      },
+      "navDate": "1584-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5A311D77A1544D05B2EDBB3D355C067C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het proces voor de Hoge Raad tussen de stad Delft en de baljuw- dijkgraaf van Schieland over de herbouw van de Bildersheulbrug te Overschie die in verband met de oorlog op last van de stadhouder (Willem I) was afgebroken, 1584-1587"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211621.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende een proces voor de Hoge Raad tussen Delft en Rotterdam over de Heulbrug in het dorp van Overschie, die na reparatie door Rotterdam verhoogd bleek te zijn, 1622-1645"
+        ]
+      },
+      "navDate": "1622-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211625.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende een hernieuwd proces tussen Delft en Rotterdam over de brug te Overschie voor het Hof van Holland en de Hoge Raad, 1340-1717"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8FAF0B76D98D422EBAF06BD070AEDAEF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2289. Aantekeningen met betrekking tot de processen Rotterdam-Delft over de brug te Overschie, 1712-1750"
+        ]
+      },
+      "navDate": "1712-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8FAF0B76D98D422EBAF06BD070AEDAEF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen met betrekking tot de processen Rotterdam-Delft over de brug te Overschie, 1712-1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

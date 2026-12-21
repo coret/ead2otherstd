@@ -1,0 +1,98 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210268.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Eigendommen en bezittingen, niet vallend onder de bijzondere of heerlijke eigendommen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210241.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendommen en bezittingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210269.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendomsbewijzen en rechtstitels"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210471.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van verkoop en uitgifte in erfpacht door de stad"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210512.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verpachting en verhuur"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210526.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Andere overeenkomsten terzake van onroerend goed"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210537.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Beheer van eigendommen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

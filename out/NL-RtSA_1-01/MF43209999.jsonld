@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209999.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende een oproer te Rotterdam naar aanleiding van de hoge graanprijzen, waarbij inwoners van Delft en Leiden gedood zijn, 1440"
+    ]
+  },
+  "navDate": "1440-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209998.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Tot aan de patriottentijd, 1784"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/84EA9E1024244048A6FB225D82277A74",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1144. Zoenverdrag tussen de steden Rotterdam enerzijds en Delft en Leiden anderzijds gesloten voor de hertogelijke raad, 1440"
+        ]
+      },
+      "navDate": "1440-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/84EA9E1024244048A6FB225D82277A74",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Zoenverdrag tussen de steden Rotterdam enerzijds en Delft en Leiden anderzijds gesloten voor de hertogelijke raad, 1440"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2EB6F89FA40D4BC8B8F6FC9D7AB97072",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1146. Kwitantie van het stadsbestuur van Delft wegens betaling van een deel van het overeengekomen zoengeld, 1440"
+        ]
+      },
+      "navDate": "1440-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2EB6F89FA40D4BC8B8F6FC9D7AB97072",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kwitantie van het stadsbestuur van Delft wegens betaling van een deel van het overeengekomen zoengeld, 1440"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

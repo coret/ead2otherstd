@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211683.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211682.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart over de Rotte via de Hildam naar de Oude Rijn"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/17D46E35F27540F6AE346654E25BD6A7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2342. Verslagen van de inspectie van de route van de Hildam tot de Oude Rijn, 1661, 1667, en aantekeningen over de beletselen in de vaart over de Hildam, midden 17de eeuw"
+        ]
+      },
+      "navDate": "1661-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/17D46E35F27540F6AE346654E25BD6A7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verslagen van de inspectie van de route van de Hildam tot de Oude Rijn, 1661, 1667, en aantekeningen over de beletselen in de vaart over de Hildam, midden 17de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/740154CC875342378F8B970EA8D682BA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2343. Missiven ingekomen bij het stadsbestuur met betrekking tot dit deel van de binnenvaartroute, 1711-1715"
+        ]
+      },
+      "navDate": "1711-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/740154CC875342378F8B970EA8D682BA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven ingekomen bij het stadsbestuur met betrekking tot dit deel van de binnenvaartroute, 1711-1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212817.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de tresorier extra-ordinaris, 1674-1700"
+    ]
+  },
+  "navDate": "1674-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212686.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De stadsrekeningen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/49597CCB2A2E41CF8ECBF800062799AD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3218. 1686, 1686"
+        ]
+      },
+      "navDate": "1686-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/49597CCB2A2E41CF8ECBF800062799AD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1686, 1686"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BCF27EF776B243B8BE7A320BE6B70E27",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3229. 1697, 1697"
+        ]
+      },
+      "navDate": "1697-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BCF27EF776B243B8BE7A320BE6B70E27",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1697, 1697"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208797.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Provisionele wethouders en raden"
+    ]
+  },
+  "navDate": "1795-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208796.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van provisionele wethouders en raden, de raad en de municipaliteit, 1795-1808"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C7D6F197F3134ED8BB0E183F496CAEB7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "189. 1795 januari 21 maart 4, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C7D6F197F3134ED8BB0E183F496CAEB7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795 januari 21 maart 4, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

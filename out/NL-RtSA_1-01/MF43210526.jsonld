@@ -1,0 +1,268 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210526.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Andere overeenkomsten terzake van onroerend goed"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210268.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendommen en bezittingen, niet vallend onder de bijzondere of heerlijke eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0A75FFE2B74844689E8DC7912E7C408D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1495. Akte houdende overeenkomst tussen de stad en Dieuwertje Ariens van Aeckermonde, weduwe Arien Willemsz. van der Chijs, over de muur tussen haar huis aan de noordzijde van het Haringvliet en het keurhuisje van de stad, 1610"
+        ]
+      },
+      "navDate": "1610-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0A75FFE2B74844689E8DC7912E7C408D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst tussen de stad en Dieuwertje Ariens van Aeckermonde, weduwe Arien Willemsz. van der Chijs, over de muur tussen haar huis aan de noordzijde van het Haringvliet en het keurhuisje van de stad, 1610"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1B5A73180A2848D8A81263078FE1A918",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1496. Akte houdende overeenkomst tussen de stad en Pouwels Andriesz., kraanmeester, over de muur van zijn huis op de hoek Vissersdijk-Vismarkt, 1618"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1B5A73180A2848D8A81263078FE1A918",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst tussen de stad en Pouwels Andriesz., kraanmeester, over de muur van zijn huis op de hoek Vissersdijk-Vismarkt, 1618"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8CC48ECC04054BAEB3A4EC73F6476AAC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1497. Akte houdende overeenkomst tussen de stad en Willem Jansz., olieslager, over de bouw van een muur door hem op het fundament van het gewezen Vrouwenhuis aan de Prinsenstraat hoek Botersloot, 1628"
+        ]
+      },
+      "navDate": "1628-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8CC48ECC04054BAEB3A4EC73F6476AAC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst tussen de stad en Willem Jansz., olieslager, over de bouw van een muur door hem op het fundament van het gewezen Vrouwenhuis aan de Prinsenstraat hoek Botersloot, 1628"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73B9AB66B06D439D9B42792092207BFE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1498. Akte houdende overeenkomst tussen de stad en Dirck Gerritsz. Voogt over de waterafvoer van zijn huis in de Goudsewagenstraat, 1630, gelijktijdig gewaarmerkt extract uit het register met contracten, 1630"
+        ]
+      },
+      "navDate": "1630-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73B9AB66B06D439D9B42792092207BFE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst tussen de stad en Dirck Gerritsz. Voogt over de waterafvoer van zijn huis in de Goudsewagenstraat, 1630, gelijktijdig gewaarmerkt extract uit het register met contracten, 1630"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/85543CA10AE340AA981208E4F80491FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1499. Verklaring van Gerrit van der Hout, notaris, met betrekking tot de muur van zijn huis in de Prinsenstraat naast de stadswaag, 1662"
+        ]
+      },
+      "navDate": "1662-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/85543CA10AE340AA981208E4F80491FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verklaring van Gerrit van der Hout, notaris, met betrekking tot de muur van zijn huis in de Prinsenstraat naast de stadswaag, 1662"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C00553BEB57E4367A941FFC9BEAF0418",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1500. Request van Robbert Robberts voor de verbetering van zijn huis naast de stadsbombazijnmakerij aan de zuidzijde van de Leeuwestraat, met advies van fabriekmeesters, en dispositie van burgemeesters, 1687"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C00553BEB57E4367A941FFC9BEAF0418",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van Robbert Robberts voor de verbetering van zijn huis naast de stadsbombazijnmakerij aan de zuidzijde van de Leeuwestraat, met advies van fabriekmeesters, en dispositie van burgemeesters, 1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B7596A0310A7490E9AEF39A1B8CDEFAB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1501. Akte, houdende overeenkomst tussen de stad en Michiel Viruly met betrekking tot de bebouwing van een terrein naast de westmuur van Viruly's huis bij de Draaibrug, waar eertijds de Wisselbank gestaan heeft, 1726"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B7596A0310A7490E9AEF39A1B8CDEFAB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende overeenkomst tussen de stad en Michiel Viruly met betrekking tot de bebouwing van een terrein naast de westmuur van Viruly's huis bij de Draaibrug, waar eertijds de Wisselbank gestaan heeft, 1726"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C075823CE7C147D6801084496468B47F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1502. Overeenkomsten tussen Rotterdam en Cool over de betaling door Rotterdam van verpondingen en polderlasten van haar toekomende bezittingen, 1625-1689"
+        ]
+      },
+      "navDate": "1625-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C075823CE7C147D6801084496468B47F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Overeenkomsten tussen Rotterdam en Cool over de betaling door Rotterdam van verpondingen en polderlasten van haar toekomende bezittingen, 1625-1689"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5AADBC063A1A4784A96248D902135281",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1503. Stukken betreffende huizen en erven buiten de Oostpoort binnen Rotterdams jurisdictie, 1724-1807"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5AADBC063A1A4784A96248D902135281",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende huizen en erven buiten de Oostpoort binnen Rotterdams jurisdictie, 1724-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D808A4D3CCFC4E3F8EE922B3ED95423C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1504. Aantekeningen en afschriften van stukken betreffende bedrijven aan de Coolvest en aan de Oostvest, 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D808A4D3CCFC4E3F8EE922B3ED95423C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen en afschriften van stukken betreffende bedrijven aan de Coolvest en aan de Oostvest, 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

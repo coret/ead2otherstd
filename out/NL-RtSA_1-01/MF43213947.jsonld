@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213947.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kohieren van de personele quotisatie in de steden van Holland met uitzondering van Dordrecht en Amsterdam, opgesteld door een commissie uit de Staten, 1742-1744"
+    ]
+  },
+  "navDate": "1742-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213946.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Personele quotisatie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6A19B19013F247C3AF2D0B2D285185D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4168. Overige stemhebbende steden (inclusief Den Haag), 1742-1744"
+        ]
+      },
+      "navDate": "1742-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6A19B19013F247C3AF2D0B2D285185D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Overige stemhebbende steden (inclusief Den Haag), 1742-1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CB9C912AA6FA4A1FAB58767095DB6173",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4169. Rotterdam, 1743-1744"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CB9C912AA6FA4A1FAB58767095DB6173",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rotterdam, 1743-1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

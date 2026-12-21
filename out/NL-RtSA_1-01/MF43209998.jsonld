@@ -1,0 +1,212 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209998.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Tot aan de patriottentijd, 1784"
+    ]
+  },
+  "navDate": "1784-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209997.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Handhaving openbare orde en veiligheid bij onlusten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209999.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende een oproer te Rotterdam naar aanleiding van de hoge graanprijzen, waarbij inwoners van Delft en Leiden gedood zijn, 1440"
+        ]
+      },
+      "navDate": "1440-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E34813EFE5B54C9BB411C403581380CC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1148. Vonnissen tegen de personen die onlusten veroorzaakt hebben bij de executie van enige wederdopers, 1558"
+        ]
+      },
+      "navDate": "1558-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E34813EFE5B54C9BB411C403581380CC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vonnissen tegen de personen die onlusten veroorzaakt hebben bij de executie van enige wederdopers, 1558"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A4F6967AC41C4203956961A2AE2B10FF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1149. Verslag van het stadsbestuur van het gepasseerde te Rotterdam in de periode van 1 t/m 10 april 1572, 'Memoria rei gestae in Roterodamo contra geusios', 1572"
+        ]
+      },
+      "navDate": "1572-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A4F6967AC41C4203956961A2AE2B10FF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verslag van het stadsbestuur van het gepasseerde te Rotterdam in de periode van 1 t/m 10 april 1572, 'Memoria rei gestae in Roterodamo contra geusios', 1572"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3790BE248B384FA99B06481BCD706E17",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1150. Stukken betreffende de onrust ontstaan bij de vernieuwde verpachting van de wijnaccijns in 1676, 1676-1679"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3790BE248B384FA99B06481BCD706E17",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de onrust ontstaan bij de vernieuwde verpachting van de wijnaccijns in 1676, 1676-1679"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/09BE6E4450214DBAB57C7C765CD2EDB6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1151. Stukken betreffende het oproer gericht tegen de baljuw van Zuylen van Nijevelt wegens afpersingen van 1689, 'Costerman-oproer', 1690-1694"
+        ]
+      },
+      "navDate": "1690-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/09BE6E4450214DBAB57C7C765CD2EDB6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het oproer gericht tegen de baljuw van Zuylen van Nijevelt wegens afpersingen van 1689, 'Costerman-oproer', 1690-1694"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/44D1686C23D0483AACD5825551172DD2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1152. Stukken betreffende de pressing door de Engelse kapitein Patricius Kirck van een aantal Schotse bootsgezellen te Rotterdam, 1691"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/44D1686C23D0483AACD5825551172DD2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de pressing door de Engelse kapitein Patricius Kirck van een aantal Schotse bootsgezellen te Rotterdam, 1691"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5B87391D9D784DCDB4007B1D7028E073",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1153. Verbaal van het tumult bij het huis van de graaankoper en bakker Van de Vijver op de hoek van de Lombertstraat-Boerenvismarkt, 1740"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5B87391D9D784DCDB4007B1D7028E073",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verbaal van het tumult bij het huis van de graaankoper en bakker Van de Vijver op de hoek van de Lombertstraat-Boerenvismarkt, 1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/21E573DBB7BF48CEA196665D186917BE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1154. Stukken betreffende het gerechtelijk onderzoek naar de plundering van het huis van de wijnkoper Hagedoorn wegens diens knoeierijen met accijnzen, 1751"
+        ]
+      },
+      "navDate": "1751-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/21E573DBB7BF48CEA196665D186917BE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het gerechtelijk onderzoek naar de plundering van het huis van de wijnkoper Hagedoorn wegens diens knoeierijen met accijnzen, 1751"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

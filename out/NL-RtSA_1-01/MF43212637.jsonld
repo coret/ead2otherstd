@@ -1,0 +1,122 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212637.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Notulen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212636.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemene zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212638.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met resoluties van rekenmeesteren, 1676-1796"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B7832C77DDB14D2482D41C1E57A02165",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3053. Index op de resoluties van rekenmeesteren, 1732-1761"
+        ]
+      },
+      "navDate": "1732-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B7832C77DDB14D2482D41C1E57A02165",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Index op de resoluties van rekenmeesteren, 1732-1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4CB45E6EC8F746D393D3FCF6F6240FBC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3054. Verbaal van de vergaderingen van commissarissen tot de stedelijke financiën, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4CB45E6EC8F746D393D3FCF6F6240FBC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verbaal van de vergaderingen van commissarissen tot de stedelijke financiën, 1808-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212643.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de vroedschap en opvolgende colleges geëxtraheerd ten behoeve van de rekenkamer, 1691-1810"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212648.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Indices op de vroedschapsresoluties voor de rekenkamer over 1678-1781"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

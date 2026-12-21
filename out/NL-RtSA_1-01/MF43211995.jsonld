@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211995.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Postverkeer"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211981.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Berichten en verkeer"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0746D60BB5FE457AA6CE1C585DDFF2C2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2585. Extracten uit de resoluties van burgemeesteren met betrekking tot het post- en bodeambt (1649, 1679-1689), 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0746D60BB5FE457AA6CE1C585DDFF2C2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extracten uit de resoluties van burgemeesteren met betrekking tot het post- en bodeambt (1649, 1679-1689), 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

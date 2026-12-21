@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214044.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kohieren van het patentrecht, 1806-1811"
+    ]
+  },
+  "navDate": "1806-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214040.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Klein zegel op de neringen of patentrecht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87257EB30159481BAD9E4928F7B34460",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4243. 1806, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87257EB30159481BAD9E4928F7B34460",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AD6DFC9082FA40DC8BC5D689757EE1B6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4244. 1807, 1807"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AD6DFC9082FA40DC8BC5D689757EE1B6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1807, 1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AEF8B5F70426493B80FF99FBF2BE078D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4245. 1808, 1808"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AEF8B5F70426493B80FF99FBF2BE078D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1808, 1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/258FD8BAD3624663AE9AF83D607D5CE0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4246. 1809, 1809"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/258FD8BAD3624663AE9AF83D607D5CE0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1809, 1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/22D89ED3865D488FACF5319F242709A8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4247. 1810, 1810"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/22D89ED3865D488FACF5319F242709A8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1810, 1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E56924E8B73A4613944352F7B6B97609",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4248. 1811, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E56924E8B73A4613944352F7B6B97609",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1811, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

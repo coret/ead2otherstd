@@ -1,0 +1,190 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210089.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Inbewaringstelling"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verdediging, handhaving orde en veiligheid, politionele aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210090.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van beschikkingen van het college van de Weth op aanvragen om personen te confineren in het tucht- en werkhuis of in het beterhuis genaamd Padua, 1712-1801"
+        ]
+      },
+      "navDate": "1712-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4FF302BF62354FF790849CC68968EDC6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1215. Register als voren van beschikkingen genomen door burgemeesteren, 1737-1788"
+        ]
+      },
+      "navDate": "1737-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4FF302BF62354FF790849CC68968EDC6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register als voren van beschikkingen genomen door burgemeesteren, 1737-1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F4813C21B4434F4A88843C6845FE5585",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1216. Lijsten van geconfineerde mannen en vrouwen, 1788-1810"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F4813C21B4434F4A88843C6845FE5585",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van geconfineerde mannen en vrouwen, 1788-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/99FE722631164F3FA8BD436037E4ABCD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1217. Lijsten van tot armoede vervallen personen, in het tucht- en werkhuis geconfineerd door burgemeesteren gedurende de winter van 1788/89"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/99FE722631164F3FA8BD436037E4ABCD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van tot armoede vervallen personen, in het tucht- en werkhuis geconfineerd door burgemeesteren gedurende de winter van 1788/89"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9E04E98FCC7E4C3FBC7752982EA303D7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1218. Lijsten van geconfineerden zowel in het tucht- en werkhuis als in het pest- en dolhuis, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9E04E98FCC7E4C3FBC7752982EA303D7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van geconfineerden zowel in het tucht- en werkhuis als in het pest- en dolhuis, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0C8CEC802DC8434CA7E0DC5E45E09E18",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1219. Dossier betreffende het confinement van de Duitser Johann Koppen in het zogenaamde Groot-Padua op verzoek van hertog Frederik van Mecklenburg-Schwerin, 1757-1758"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0C8CEC802DC8434CA7E0DC5E45E09E18",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier betreffende het confinement van de Duitser Johann Koppen in het zogenaamde Groot-Padua op verzoek van hertog Frederik van Mecklenburg-Schwerin, 1757-1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5A8AEB340B6F48219E4ED895D0229E0F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1220. Dossier betreffende het confinement van Gosewijn Tips in het dolhuis in 1776, gelijktijdige afschriften, 1776"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5A8AEB340B6F48219E4ED895D0229E0F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier betreffende het confinement van Gosewijn Tips in het dolhuis in 1776, gelijktijdige afschriften, 1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

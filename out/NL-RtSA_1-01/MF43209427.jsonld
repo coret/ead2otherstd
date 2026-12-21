@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209427.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Afschriften van de twee oudste delen naamregisters van functionarissen over 1555-1678, inv. nrs. 798/799, midden 18de eeuw"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209412.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schaduwarchief"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/323DE80200124E28BB84BA58B0C440BF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "724. 1555-1628, 1555-1628"
+        ]
+      },
+      "navDate": "1555-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/323DE80200124E28BB84BA58B0C440BF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1555-1628, 1555-1628"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5BE3C5D287954A09AED4E23336B4EA52",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "725. 1629-1678, 1629-1678"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5BE3C5D287954A09AED4E23336B4EA52",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1629-1678, 1629-1678"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

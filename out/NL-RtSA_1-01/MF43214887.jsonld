@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214887.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende verbouwingen aan het Raadhuis, 1780-1832"
+    ]
+  },
+  "navDate": "1780-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214841.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Projecten, alfabetisch op onderwerp"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/39019626F97B44A28FBD8AD743C9B5D4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4945. Vernieuwingsplannen van de architect Jan Giudici, 1780-1782"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/39019626F97B44A28FBD8AD743C9B5D4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vernieuwingsplannen van de architect Jan Giudici, 1780-1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E3C87BB5F914472497C8A701E002FA94",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4946. Stukken betreffende de verbouwing, 1827-1832"
+        ]
+      },
+      "navDate": "1827-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E3C87BB5F914472497C8A701E002FA94",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de verbouwing, 1827-1832"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

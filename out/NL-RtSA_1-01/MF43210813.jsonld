@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210813.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van het ambacht Bleiswijk, 1704-1792"
+    ]
+  },
+  "navDate": "1704-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210812.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële administratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9691A890900148C4A783D956D8FFF1F0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1680. 1704/05-1733/34; 1705/1709, 1714/15, 1716/17, 1724/25, 1726/27 ontbreken, 1704-1733"
+        ]
+      },
+      "navDate": "1704-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9691A890900148C4A783D956D8FFF1F0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1704/05-1733/34; 1705/1709, 1714/15, 1716/17, 1724/25, 1726/27 ontbreken, 1704-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1D88C11C68694602B7B87006B3142A02",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1681. 1734/35-1749/50; 1738/39 ontbreekt, 1734-1749"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1D88C11C68694602B7B87006B3142A02",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1734/35-1749/50; 1738/39 ontbreekt, 1734-1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D458ACE58E134CCDA24E3C346379167A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1682. 1750/51-1764/65, 1750-1764"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D458ACE58E134CCDA24E3C346379167A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1750/51-1764/65, 1750-1764"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/36BF73AB12EF4D5FAF643FCA21B90D01",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1683. 1765/66- 1778, 1765-1778"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/36BF73AB12EF4D5FAF643FCA21B90D01",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1765/66- 1778, 1765-1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/47A27CBB3A9C4302BE4156B8C48CE251",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1684. 1779-1792, 1779-1792"
+        ]
+      },
+      "navDate": "1779-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/47A27CBB3A9C4302BE4156B8C48CE251",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1779-1792, 1779-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

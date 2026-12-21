@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210840.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B81B66FEB8D5494C83347346697451B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1695. Inventarissen van het loket Hillegersberg no. 10, begin 18de eeuw en 2de (2603) helft 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B81B66FEB8D5494C83347346697451B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van het loket Hillegersberg no. 10, begin 18de eeuw en 2de (2603) helft 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5C85B756DF274CF39B6DDBC141143F5B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1696. (2597) Ingekomen stukken bij burgemeesteren en regeerders van Rotterdam als ambachtsheren van Hillegersberg, 1691-1853"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5C85B756DF274CF39B6DDBC141143F5B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2597) Ingekomen stukken bij burgemeesteren en regeerders van Rotterdam als ambachtsheren van Hillegersberg, 1691-1853"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0DBE7AFE306947AABCCC91311B8FCA4D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1697. (2599) Extract uit de resolutiën van de vroedschap van Rotterdam betreffende de conservatie van de rechten der heerlijkheden Bleiswijk en Hillegersberg in verband met de verkoop van de drooggemaakte landen, 1778"
+        ]
+      },
+      "navDate": "1778-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0DBE7AFE306947AABCCC91311B8FCA4D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2599) Extract uit de resolutiën van de vroedschap van Rotterdam betreffende de conservatie van de rechten der heerlijkheden Bleiswijk en Hillegersberg in verband met de verkoop van de drooggemaakte landen, 1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B167D15E3E6247989343C8B7B37457D9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1698. (2600) Memoriën betreffende de regeling van het ambachtsbestuur"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B167D15E3E6247989343C8B7B37457D9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2600) Memoriën betreffende de regeling van het ambachtsbestuur"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/842D6DED5457417D995C699ADF1A8737",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1700. (2602) Reglement voor het ambacht van Hillegersberg, 1705-1737"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/842D6DED5457417D995C699ADF1A8737",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2602) Reglement voor het ambacht van Hillegersberg, 1705-1737"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

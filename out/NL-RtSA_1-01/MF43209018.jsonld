@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209018.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Correspondentie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208908.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Burgemeesteren en opvolgers"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2EEA68A9D36545B9A550529A513D3663",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "361. Register met afschriften van de ingekomen en van de minuten van uitgegane brieven over 1564-1570, aangelegd ca. 1570, 1564-1570"
+        ]
+      },
+      "navDate": "1564-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2EEA68A9D36545B9A550529A513D3663",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register met afschriften van de ingekomen en van de minuten van uitgegane brieven over 1564-1570, aangelegd ca. 1570, 1564-1570"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209019.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ingekomen missiven en verdere stukken, 1611-1813"
+        ]
+      },
+      "navDate": "1611-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/950D071B3A674095B75DC5B64B8592E7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "435. Alfabetisch inschrijvingsregister van de ingekomen missiven, 1737-1765"
+        ]
+      },
+      "navDate": "1737-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/950D071B3A674095B75DC5B64B8592E7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Alfabetisch inschrijvingsregister van de ingekomen missiven, 1737-1765"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B697102CCA8E4535B437DCF99BF9B1C5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "436. Lijsten van de per jaar ingekomen stukken op de burgemeesterskamer, 1788-1792"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B697102CCA8E4535B437DCF99BF9B1C5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van de per jaar ingekomen stukken op de burgemeesterskamer, 1788-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209095.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Agenda's van de ingekomen missiven bij de maire, 1812-1813"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209098.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van uitgaande missiven, 1644-1813"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z"
+    }
+  ]
+}

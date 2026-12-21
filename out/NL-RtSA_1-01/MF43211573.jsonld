@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211573.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Agenda's ('punten van beschrijving') met daarop genomen resoluties van beide colleges met enkele bijlagen, 1702-1794"
+    ]
+  },
+  "navDate": "1702-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211572.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Gedeputeerden van de Groote Visscherij en haringvaert in Holland en West-Friesland en van hetzelfde op de Maze"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/90960DD9B2E744D3A51597668407FC43",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2244. 1702-1748, 1702-1748"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/90960DD9B2E744D3A51597668407FC43",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1702-1748, 1702-1748"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F1A4221237C4CA19E308FDFAC2BB09B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2245. 1749-1794, 1749-1794"
+        ]
+      },
+      "navDate": "1749-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F1A4221237C4CA19E308FDFAC2BB09B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1749-1794, 1749-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

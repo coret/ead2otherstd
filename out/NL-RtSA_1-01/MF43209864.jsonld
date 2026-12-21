@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209864.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van personen aan wie buitenlandse paspoorten verstrekt zijn, met bijlagen, 1795-1811"
+    ]
+  },
+  "navDate": "1795-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209859.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Paspoorten en identiteitsbewijzen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/35FE624E783B45B6883CA7ED08E23F7B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1044. 24 april 1795-30 sept. 1808, 1795-1808"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/35FE624E783B45B6883CA7ED08E23F7B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "24 april 1795-30 sept. 1808, 1795-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/89A9F0A1BF1646BC9AFA80F2ABA1DA63",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1045. 3 okt. 1808-10 jan. 1811, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/89A9F0A1BF1646BC9AFA80F2ABA1DA63",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "3 okt. 1808-10 jan. 1811, 1808-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

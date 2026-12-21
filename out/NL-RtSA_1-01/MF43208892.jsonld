@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208892.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Agenda's op de vergaderingen van de raden/raad en de municipaliteit afkomstig van secretaris L. van Oyen Azn, 1796-1803"
+    ]
+  },
+  "navDate": "1796-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208795.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De op de vroedschap gevolgde colleges, 1795-1813"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/288F3E97C09147AFB86DCCA70614C4B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "268. 1796 mei-1797 november, 1796-1797"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/288F3E97C09147AFB86DCCA70614C4B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1796 mei-1797 november, 1796-1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/380FCB889ED7401B89CB251E4F02D2EF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "269. 1798 maart-1803 januari, 1798-1803"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/380FCB889ED7401B89CB251E4F02D2EF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1798 maart-1803 januari, 1798-1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

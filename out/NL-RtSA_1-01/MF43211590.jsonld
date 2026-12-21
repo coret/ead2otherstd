@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211590.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Riviervisserij en jacht"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211552.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Visserij en jacht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/51A40C4DA5624F7BAFDF576CB9387C2F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2258. Reglement op de vroonvisserij op de Maas, vastgesteld door het Hof van Holland in 1551, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/51A40C4DA5624F7BAFDF576CB9387C2F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement op de vroonvisserij op de Maas, vastgesteld door het Hof van Holland in 1551, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CE4B3B6C50D04072B7B6B7CB6D86B688",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2259. Stukken betreffende de inspectie van de visserijen op de Hollandse rivieren door Hof en Rekenkamer gezamenlijk op last van Philips II naar aanleiding van een klacht van de Rijksdag te Augsburg over de afsnijding van de vistoevoer in de Rijn, 1559-1560"
+        ]
+      },
+      "navDate": "1559-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CE4B3B6C50D04072B7B6B7CB6D86B688",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de inspectie van de visserijen op de Hollandse rivieren door Hof en Rekenkamer gezamenlijk op last van Philips II naar aanleiding van een klacht van de Rijksdag te Augsburg over de afsnijding van de vistoevoer in de Rijn, 1559-1560"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A7360A75A23D4F9BA1FC939E4DD10C28",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2260. Stukken betreffende de vroon- en zalmvisserij op de Nieuwe Maas van Rotterdam stroomafwaarts tot in zee, 1341-1654"
+        ]
+      },
+      "navDate": "1341-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A7360A75A23D4F9BA1FC939E4DD10C28",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de vroon- en zalmvisserij op de Nieuwe Maas van Rotterdam stroomafwaarts tot in zee, 1341-1654"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DF41CC9D89DB4F0C9B9C51C78BACFB9E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2261. Aantekening over de opbrengst van de verpachte vroon- en zalmvisserijen op de Nieuwe Maas in 1790 en 1794, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DF41CC9D89DB4F0C9B9C51C78BACFB9E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekening over de opbrengst van de verpachte vroon- en zalmvisserijen op de Nieuwe Maas in 1790 en 1794, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/71B8116BA5C545AC93F55721F8EC1C05",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2262. Ingekomen missiven en publicaties van het hoger gezag betreffende de visserij en de jacht, 1807-1810"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/71B8116BA5C545AC93F55721F8EC1C05",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen missiven en publicaties van het hoger gezag betreffende de visserij en de jacht, 1807-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

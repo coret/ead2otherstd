@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210829.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Charlois"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210701.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Heerlijke goederen en rechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BEEE863B2DF34FEFA34257AF7BF74B0A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1693. Inventaris van het loket (14 (b) Charlois, ca. 1700 en ca. 1760, met on-gewaarmerkte copie, begin 19de eeuw"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BEEE863B2DF34FEFA34257AF7BF74B0A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van het loket (14 (b) Charlois, ca. 1700 en ca. 1760, met on-gewaarmerkte copie, begin 19de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B51B9264C6A046AA8CBFBA0B6BA9B72C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1694. Akten van aankoop van percelen in de grondheerlijkheid Charlois (1677-1713), afschriften van Van Hoornbeeck, begin 18de eeuw"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B51B9264C6A046AA8CBFBA0B6BA9B72C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van aankoop van percelen in de grondheerlijkheid Charlois (1677-1713), afschriften van Van Hoornbeeck, begin 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

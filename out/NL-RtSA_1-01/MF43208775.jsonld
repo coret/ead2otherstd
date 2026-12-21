@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208775.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Minuut-resoluties van de vroedschap, 1656-1692"
+    ]
+  },
+  "navDate": "1656-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208608.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vroedschap, 1495-1795"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/08F597BD6BC2499BA190C1803B90CDD6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "174. 1656 juli 1660, 1656-1660"
+        ]
+      },
+      "navDate": "1656-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/08F597BD6BC2499BA190C1803B90CDD6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1656 juli 1660, 1656-1660"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9B9A504060D64ED3A34D112224185C03",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "175. 1661 1665, 1661-1665"
+        ]
+      },
+      "navDate": "1661-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9B9A504060D64ED3A34D112224185C03",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1661 1665, 1661-1665"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/11F4AC180B274985B0801BC19C152FC0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "176. 1666-1672 augustus, 1666-1672"
+        ]
+      },
+      "navDate": "1666-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/11F4AC180B274985B0801BC19C152FC0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1666-1672 augustus, 1666-1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FB1CEDFCADF14E5FAC416049F235C1F1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "177. 1681 maart 1684 april, 1681-1684"
+        ]
+      },
+      "navDate": "1681-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FB1CEDFCADF14E5FAC416049F235C1F1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1681 maart 1684 april, 1681-1684"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3E8BBE9956104431BE57F9911B6A88E9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "178. 1684 april-1686 november, 1684-1686"
+        ]
+      },
+      "navDate": "1684-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3E8BBE9956104431BE57F9911B6A88E9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1684 april-1686 november, 1684-1686"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/71A11FBAE1F245278472D296573AA3F7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "179. 1686 november-1690 januari, 1686-1690"
+        ]
+      },
+      "navDate": "1686-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/71A11FBAE1F245278472D296573AA3F7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1686 november-1690 januari, 1686-1690"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EE311977BCAC4EF184504DE878436571",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "180. 1690 januari-1692 september, 1690-1692"
+        ]
+      },
+      "navDate": "1690-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EE311977BCAC4EF184504DE878436571",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1690 januari-1692 september, 1690-1692"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

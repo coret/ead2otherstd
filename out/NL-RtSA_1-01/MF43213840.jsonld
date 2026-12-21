@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213840.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kohier van de verpondingen, 1734"
+    ]
+  },
+  "navDate": "1734-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213835.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ordinaris verpondingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B90BB2C960A143E9B284811941BC07B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4086. 1ste kwartier 1-1588, 1588"
+        ]
+      },
+      "navDate": "1588-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B90BB2C960A143E9B284811941BC07B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1ste kwartier 1-1588, 1588"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A0B3F53FBD2C4A26ADE8BFAFEDBA237E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4087. 2de kwartier 1589-2931, 1589"
+        ]
+      },
+      "navDate": "1589-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A0B3F53FBD2C4A26ADE8BFAFEDBA237E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "2de kwartier 1589-2931, 1589"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

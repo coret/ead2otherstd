@@ -1,0 +1,78 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213915.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De 100ste en 200ste penning op de ambten"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213816.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Gemene landsbelastingen, beschreven middelen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213916.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kohieren, afgegeven door het stadsbestuur in gewaarmerkte vorm, van de 100ste en 200ste penning op de ambten, door de ontvanger als gaderboek gebruikt, 1733-1802"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213923.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de ontvanger van de 100ste en 200ste penning op de ambten aan de stad, 1723-1801"
+        ]
+      },
+      "navDate": "1723-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213930.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de 100ste en 200ste penning op de ambten door de stad aan het gemene land gedaan, 1728-1802"
+        ]
+      },
+      "navDate": "1728-01-01T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211001.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bestuur"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210973.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Cool"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3ECBE308A1F14DE5A0077253ECF94864",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1807. Bestuursreglement voor het ambacht Cool, (ca. 1600) gewaarmerkt afschrift van de grosse die berustte in de ambachtskist van Cool, 1686"
+        ]
+      },
+      "navDate": "1686-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3ECBE308A1F14DE5A0077253ECF94864",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bestuursreglement voor het ambacht Cool, (ca. 1600) gewaarmerkt afschrift van de grosse die berustte in de ambachtskist van Cool, 1686"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C141CCF67BAB48A5ABA7922B6807F089",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1808. Stukken betreffende de inkomsten van de schout en de secretaris van Cool en de lasten daarop, 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C141CCF67BAB48A5ABA7922B6807F089",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de inkomsten van de schout en de secretaris van Cool en de lasten daarop, 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4615F1513D9F4BF28310637241CE572F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1809. Vonnis van Schieland over het onderhoud der Blommersdijkse Kade, tevens ordonnantie van burgemeester van Rotterdam aan de thesaurier om een bedrag aan de schout van Blommersdijk te betalen, 1624"
+        ]
+      },
+      "navDate": "1624-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4615F1513D9F4BF28310637241CE572F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vonnis van Schieland over het onderhoud der Blommersdijkse Kade, tevens ordonnantie van burgemeester van Rotterdam aan de thesaurier om een bedrag aan de schout van Blommersdijk te betalen, 1624"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1AEDD87C917A49868A0A7806B9F0F97C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1810. Request van het ambachtsbestuur Cool om verlichting van enkele bebouwde wegen in het ambacht om de dieven etc. tegen te gaan, 1688"
+        ]
+      },
+      "navDate": "1688-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1AEDD87C917A49868A0A7806B9F0F97C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van het ambachtsbestuur Cool om verlichting van enkele bebouwde wegen in het ambacht om de dieven etc. tegen te gaan, 1688"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/83B352D14519407194F247084AB73795",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1811. Stukken betreffende verbouwingen aan het pand van Geertje van Besten aan de Rotte, om redenen van veiligheid geweigerd door burgemeester als ambachtsheer van Cool, 1746-1769"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/83B352D14519407194F247084AB73795",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende verbouwingen aan het pand van Geertje van Besten aan de Rotte, om redenen van veiligheid geweigerd door burgemeester als ambachtsheer van Cool, 1746-1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4B7965E8494443FD828700990C7FD148",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1812. Request van een eigenaar aan de Schiekade en Raampoortlaan over een bijdrage gevorderd door Cool in verband met de bestrating van Katshoek, het schoonmaken van sloten en het ophalen van vuilnis, 1783"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4B7965E8494443FD828700990C7FD148",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van een eigenaar aan de Schiekade en Raampoortlaan over een bijdrage gevorderd door Cool in verband met de bestrating van Katshoek, het schoonmaken van sloten en het ophalen van vuilnis, 1783"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E8E11BD76D6E44EC81A2A1E1B0B79ED9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1813. Request van commissarissen van de Schouwburg aan de Coolsingel tot oprichten van straatlantaarns aldaar vanaf de Binnenwegse poort tot voorbij de schouwburg, 1784"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E8E11BD76D6E44EC81A2A1E1B0B79ED9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van commissarissen van de Schouwburg aan de Coolsingel tot oprichten van straatlantaarns aldaar vanaf de Binnenwegse poort tot voorbij de schouwburg, 1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

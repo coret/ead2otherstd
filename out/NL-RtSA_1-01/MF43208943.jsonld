@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208943.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van algemene politie genomen door burgemeester en wethouders, c.q. maire en adjuncten, 1808-1811"
+    ]
+  },
+  "navDate": "1808-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208909.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/26FC054C245E4279BC08E72EBF6295A1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "308. 1808 februari-december, 1808"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/26FC054C245E4279BC08E72EBF6295A1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1808 februari-december, 1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0F6E54A41D1A4062A1A11C5EF503C09C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "309. 1809, 1809"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0F6E54A41D1A4062A1A11C5EF503C09C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1809, 1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/25C1215AD65F4A41B05E01687EF89E80",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "310. 1810, 1810"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/25C1215AD65F4A41B05E01687EF89E80",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1810, 1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0FCB1CEFEDBD42DAB0E6A24F92F917C5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "311. 1811, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0FCB1CEFEDBD42DAB0E6A24F92F917C5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1811, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

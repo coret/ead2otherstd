@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212556.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Relaties met de Verenigde Oost- en Westindische Compagnie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212385.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Periode van de Staten en opvolgende besturen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B0E12CD053A24DEFBE57E1B0D9CA3F44",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3024. Stukken met betrekking tot de Verenigde Oostindische Compagnie, 1613-1792"
+        ]
+      },
+      "navDate": "1613-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B0E12CD053A24DEFBE57E1B0D9CA3F44",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken met betrekking tot de Verenigde Oostindische Compagnie, 1613-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/41B57E76FEBA49C692DD0C032C88CA56",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3025. Stukken betreffende de Westindische Compagnie, 1619-1705"
+        ]
+      },
+      "navDate": "1619-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/41B57E76FEBA49C692DD0C032C88CA56",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de Westindische Compagnie, 1619-1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A345F6B94EFB4B0594866F241AAE097E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3026. Dossier inzake de conventie tussen Dordrecht, Delft en Rotterdam voor de vervulling van de bewindhebbersplaatsen in de Westindische Compagnie op de Maze, naar aanleiding van de vacature mr. Pieter Meerman, 1743"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A345F6B94EFB4B0594866F241AAE097E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier inzake de conventie tussen Dordrecht, Delft en Rotterdam voor de vervulling van de bewindhebbersplaatsen in de Westindische Compagnie op de Maze, naar aanleiding van de vacature mr. Pieter Meerman, 1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

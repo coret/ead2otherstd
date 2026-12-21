@@ -1,0 +1,112 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209876.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Huwelijksadministratie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209814.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bevolking"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209877.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stadsondertrouwregisters, met aantekening van de datum van huwelijkssluiting, 1576-1811"
+        ]
+      },
+      "navDate": "1576-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/42312FCC7EED407A88379938F7504831",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5326. Index op de namen van echtgenoten in inv.nr. 1074, 1796-1798"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/42312FCC7EED407A88379938F7504831",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Index op de namen van echtgenoten in inv.nr. 1074, 1796-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B032AA2B033E47429B1200116774AF0D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1087. Bijlagen van de huwelijksadministratie bestaande uit doop-, geboorte-, huwelijksextracten, quitanties van het middel op het trouwen etc, 1680-1813"
+        ]
+      },
+      "navDate": "1680-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B032AA2B033E47429B1200116774AF0D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen van de huwelijksadministratie bestaande uit doop-, geboorte-, huwelijksextracten, quitanties van het middel op het trouwen etc, 1680-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209911.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het verlenen van ouderlijke toestemming tot een huwelijk te Rotterdam, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z"
+    }
+  ]
+}

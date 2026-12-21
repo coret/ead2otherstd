@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210090.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van beschikkingen van het college van de Weth op aanvragen om personen te confineren in het tucht- en werkhuis of in het beterhuis genaamd Padua, 1712-1801"
+    ]
+  },
+  "navDate": "1712-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210089.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inbewaringstelling"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9C4CA440D278445AABF03E86189089C7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1214a. 1712 december 28-1722 september 5, 1712-1722"
+        ]
+      },
+      "navDate": "1712-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9C4CA440D278445AABF03E86189089C7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1712 december 28-1722 september 5, 1712-1722"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/05539D880F09465C8437366D3F1B8B99",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1214b. 1722 september 5-1730 februari 25, 1722-1730"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/05539D880F09465C8437366D3F1B8B99",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1722 september 5-1730 februari 25, 1722-1730"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E97F2928429F4DD0A89B8B34BC3C18A3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1214c. 1730 maart 18-1746 augustus 9, 1730-1746"
+        ]
+      },
+      "navDate": "1730-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E97F2928429F4DD0A89B8B34BC3C18A3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1730 maart 18-1746 augustus 9, 1730-1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/278BEF3D481E4963BD50598645D8DBF0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1214d. 1746 oktober 1-1771 januari 26, 1746-1771"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/278BEF3D481E4963BD50598645D8DBF0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1746 oktober 1-1771 januari 26, 1746-1771"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8EF7558432BC400B8FF6EE6F60F29825",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1214f. 1790 april 17-1801 april 27, 1790-1801"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8EF7558432BC400B8FF6EE6F60F29825",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1790 april 17-1801 april 27, 1790-1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

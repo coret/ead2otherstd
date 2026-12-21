@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211706.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende het transport van een perceel land onder Benthuizen, grenzend aan het land van Adriaan Lenerts Slik, door Maarten Hermansz. aan de stad Rotterdam, met bijlagen en retroacta, 1629"
+    ]
+  },
+  "navDate": "1629-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211702.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hildam en naaste omgeving"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9A4B088A69EF417DB60E682E552E6DE0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2354. Akte van transport met bijlagen, 1629, 1629"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9A4B088A69EF417DB60E682E552E6DE0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport met bijlagen, 1629, 1629"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211132.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Visrecht"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/13943CC2C6094A02A1D6CF08C2B58574",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1905. Akte van uitgifte in erfpacht van de visserij van een waal bij de Oostpoort, door Gerrit van Assendelft aan de stad Rotterdam, 1548-1700"
+        ]
+      },
+      "navDate": "1548-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/13943CC2C6094A02A1D6CF08C2B58574",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van uitgifte in erfpacht van de visserij van een waal bij de Oostpoort, door Gerrit van Assendelft aan de stad Rotterdam, 1548-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/309FC698B26D470CA2AB4D564D3E95F6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1906. Akten van verhuur van de buitendijkse visserij door Johan van Assendelft aan Gerrit Pieterszoon te Krimpen a.d. Lek, 1618-1624"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/309FC698B26D470CA2AB4D564D3E95F6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van de buitendijkse visserij door Johan van Assendelft aan Gerrit Pieterszoon te Krimpen a.d. Lek, 1618-1624"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

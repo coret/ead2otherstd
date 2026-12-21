@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211158.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van belening van sterfmannen voor de stad Rotterdam door de proosdij van de kerk van St. Marie te Utrecht met een jaarlijkse onlosbare erf rente van 175 gulden ten laste van de halve tiende van Alblas, 1669-1792"
+    ]
+  },
+  "navDate": "1669-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211152.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Overige rechten van de ambachtsheren, zowel in als buiten Kralingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/37C7C27C8CC04C3693010301A21ABFF1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1923. Belening van Th. Punt, bij opdracht van C. van Rijsoort als gemachtigde van W. van Alphen als voogd van Johan Willem du Faget, met bijlage (kwitantie leenrechten), 1669, 1669"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/37C7C27C8CC04C3693010301A21ABFF1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Th. Punt, bij opdracht van C. van Rijsoort als gemachtigde van W. van Alphen als voogd van Johan Willem du Faget, met bijlage (kwitantie leenrechten), 1669, 1669"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CBEE811BACF6422FA6DA7B80429CEACF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1924. Belening van L. van Naerssen, 1675, met afschrift 18de eeuw, 1675"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CBEE811BACF6422FA6DA7B80429CEACF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van L. van Naerssen, 1675, met afschrift 18de eeuw, 1675"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B3C7B8527DED4C21B5935EABF8B7514E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1925. Belening van Mr. J. Muys de Brauw, 1683, met afschrift laat 17de eeuw, 1683"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B3C7B8527DED4C21B5935EABF8B7514E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Mr. J. Muys de Brauw, 1683, met afschrift laat 17de eeuw, 1683"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/75284F3C7F8D40ABA463911D138CE63B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1926. Belening van Mr. F. du Bois, 1703, met afschrift begin 18de eeuw, 1703"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/75284F3C7F8D40ABA463911D138CE63B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Mr. F. du Bois, 1703, met afschrift begin 18de eeuw, 1703"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E2C539DFB814692BFDA9EECDC1DCAAC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1928. Belening van Mr. J. IJsbrands, 1730, 1730"
+        ]
+      },
+      "navDate": "1730-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E2C539DFB814692BFDA9EECDC1DCAAC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Mr. J. IJsbrands, 1730, 1730"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/41195CEE40934AF7B6530B0446A7C6B9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1929. Belening Mr. H. Cornets de Groot, 1749, met bijlagen (afschrift kwitantie leenrechten 1749, en stukken betreffende verzoek met de ledige hand, 1756), 1749-1756"
+        ]
+      },
+      "navDate": "1749-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/41195CEE40934AF7B6530B0446A7C6B9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening Mr. H. Cornets de Groot, 1749, met bijlagen (afschrift kwitantie leenrechten 1749, en stukken betreffende verzoek met de ledige hand, 1756), 1749-1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DA7CFCC47DB9421287426992A379CFD9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1930. Belening van Mr. C. Groeninx van Zoelen, 1783, met bijlage (rekening, kwitantie leenrechten 1783), 1783"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DA7CFCC47DB9421287426992A379CFD9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Mr. C. Groeninx van Zoelen, 1783, met bijlage (rekening, kwitantie leenrechten 1783), 1783"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

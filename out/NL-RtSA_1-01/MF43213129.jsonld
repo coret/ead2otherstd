@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213129.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van borgtochten afgelegd door stedelijke ambtenaren en door vervuilers van door de stad te vergeven posten, 1703-1846"
+    ]
+  },
+  "navDate": "1703-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213125.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Recognitiegelden en borgstellingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/26B91AD808844D5E8293D464F6758245",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3494. 1703-1713, 1703-1713"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/26B91AD808844D5E8293D464F6758245",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1703-1713, 1703-1713"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5ADA091168ED4211BA1738CF444D5056",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3497. 1727-1732, 1727-1732"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5ADA091168ED4211BA1738CF444D5056",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1727-1732, 1727-1732"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

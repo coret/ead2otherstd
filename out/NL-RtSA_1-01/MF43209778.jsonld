@@ -1,0 +1,196 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209778.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Nationaal burgerrecht en verkiezingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209723.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Burgerschap"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209779.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de verkiezingen voor de Nationale Vergadering en het Provinciaal bestuur van Holland, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209784.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de verkiezingen voor het provinciaal bestuur in februari 1797"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209787.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de verkiezingen van 4 representanten voor het provinciaal bestuur in maart 1797"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209791.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de verkiezing van representanten voor de 2de Nationale Vergadering en het referendum voor het aanvaarden van de Constitutie, respectievelijk op 1 en 8 augustus 1797"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/465FC2DC7523489588CE51E4A1F1A344",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "993. Proces-verbaal van de verkiezing door het 44ste stemdistrict van een lid voor de 2de Nationale Vergadering en 2 plaatsvervangers in de vacature van de burgerrepresentant Hartog, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/465FC2DC7523489588CE51E4A1F1A344",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Proces-verbaal van de verkiezing door het 44ste stemdistrict van een lid voor de 2de Nationale Vergadering en 2 plaatsvervangers in de vacature van de burgerrepresentant Hartog, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209798.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het referendum over de Grondwet gehouden, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9481588F4DC340CBA8E6607F554E5EAE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "997. Lijsten van de papieren betreffende de Grondvergaderingen 1796-1801 in de kisten A en B op de zolder van het stadhuis, 1802"
+        ]
+      },
+      "navDate": "1802-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9481588F4DC340CBA8E6607F554E5EAE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van de papieren betreffende de Grondvergaderingen 1796-1801 in de kisten A en B op de zolder van het stadhuis, 1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209802.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de ondertekening van de verklaring van afkeer van het ancien regime, 1798-1801"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2A1A7AEACBA34E66A70A28C668373DC1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1001. Register van burgers die trouw verklaren aan de Grondwet en zich onderwerpen aan de verdere wetten, 1803-1805"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2A1A7AEACBA34E66A70A28C668373DC1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van burgers die trouw verklaren aan de Grondwet en zich onderwerpen aan de verdere wetten, 1803-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9407A15338504E34B5856FED6E94115B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1002. Stukken betreffende de verkiezingen van plaatselijke en landelijke functionarissen gehouden 1813 Juli 20, afkomstig van het stembureau in de Rooms-Katholieke Kerk in de Oppert, concepten ( voorstukken van het Proces-verbaal), 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9407A15338504E34B5856FED6E94115B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de verkiezingen van plaatselijke en landelijke functionarissen gehouden 1813 Juli 20, afkomstig van het stembureau in de Rooms-Katholieke Kerk in de Oppert, concepten ( voorstukken van het Proces-verbaal), 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211921.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De haven"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211908.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart op de rivieren en naar zee"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BEF3A9A9C49E40568407FEA3C1A4EE89",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2524. Ordonnantie op het havengebruik en het ambt van havenmeester, 1715, met concept en opmerkingen daarover, 1705, deels gedrukt"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BEF3A9A9C49E40568407FEA3C1A4EE89",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnantie op het havengebruik en het ambt van havenmeester, 1715, met concept en opmerkingen daarover, 1705, deels gedrukt"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/91A851F431564AAEB89E92B575F4FE63",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2525. Instructie voor de havenmeester in de vorm van een gewaarmerkt extract uit de resoluties van de vroedschap, 1754-1798"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/91A851F431564AAEB89E92B575F4FE63",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructie voor de havenmeester in de vorm van een gewaarmerkt extract uit de resoluties van de vroedschap, 1754-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C56093E1AD8945DD8988F1287EB394D9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2526. Instructie voor de waterschout, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C56093E1AD8945DD8988F1287EB394D9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructie voor de waterschout, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

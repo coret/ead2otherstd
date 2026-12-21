@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210026.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Processen-verbaal van de criminele verhoren door gedeputeerden alleen met baljuw en schepenen, 1785-1786"
+    ]
+  },
+  "navDate": "1785-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210015.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De patriottentijd"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8034B59707AA4FE5927EE0B8C46CF7C2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1166. 1785 januari-maart, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8034B59707AA4FE5927EE0B8C46CF7C2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785 januari-maart, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6A25929D1FDE4E6B93465FBBEB331087",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1167. 1785 maart-juni, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6A25929D1FDE4E6B93465FBBEB331087",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785 maart-juni, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C1856AA15C44ED098743B7A194D5C82",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1168. 1785 juni-augustus, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C1856AA15C44ED098743B7A194D5C82",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785 juni-augustus, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0E4041BF755A49EEA561FCE2653B70E0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1169. 1785 augustus-december, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0E4041BF755A49EEA561FCE2653B70E0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785 augustus-december, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3FD7878A8C1A47B48535DA097E78C491",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1170. 1785 december-1786 juni, 1785-1786"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3FD7878A8C1A47B48535DA097E78C491",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785 december-1786 juni, 1785-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

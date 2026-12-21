@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211251.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Openbare veiligheid en volksgezondheid"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211172.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het bestuur van het ambacht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA226D5A665049DE86B0C9738F9492D2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1995. Akte van attestatie van enige ingelanden en ingezetenen van Kralingen, afgelegd op verzoek van enige ingelanden van Hillegersberg, betreffende een lijmkokerij aan de Kortekade, 1763"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA226D5A665049DE86B0C9738F9492D2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie van enige ingelanden en ingezetenen van Kralingen, afgelegd op verzoek van enige ingelanden van Hillegersberg, betreffende een lijmkokerij aan de Kortekade, 1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FD7C6382313544BA86CF1B2B678E11C4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1996. Request van bewoners van de Kortekade aan de regering van Rotterdam tot verbod van de voorgenomen bouw van een loodasbranderij, 1776"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FD7C6382313544BA86CF1B2B678E11C4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van bewoners van de Kortekade aan de regering van Rotterdam tot verbod van de voorgenomen bouw van een loodasbranderij, 1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/097D1E7A9F7F440CA15C9DF8E1A384EB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1997. Request van Leendert van Vloeyesteyn, eigenaar van de stadsherberg 'de Papegay' buiten de Oostpoort van Rotterdam tot verbod aan zijn buurman George Vorst om diens huis als hoefsmederij in te richten (met apostille en afwijzend advies van schout en ambachtsbewaarders), 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/097D1E7A9F7F440CA15C9DF8E1A384EB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van Leendert van Vloeyesteyn, eigenaar van de stadsherberg 'de Papegay' buiten de Oostpoort van Rotterdam tot verbod aan zijn buurman George Vorst om diens huis als hoefsmederij in te richten (met apostille en afwijzend advies van schout en ambachtsbewaarders), 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

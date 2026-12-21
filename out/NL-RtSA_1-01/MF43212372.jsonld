@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212372.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Landsheerlijke periode"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212367.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Landszaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F004553158484026B5C2C8979E41F8D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2869. Akte van hertog Karel van Bourgondië met betrekking tot het wegnemen van geschillen tussen hem en de Hollandse steden over rechten, die door de steden geclaimd werden, maar die ten onrechte als grafelijke domeinen waren uitgegeven (1470), afschrift, vermoedelijk gelijktijdig, in het Frans, met gewaarmerkte vertaling., 1470"
+        ]
+      },
+      "navDate": "1470-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F004553158484026B5C2C8979E41F8D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van hertog Karel van Bourgondië met betrekking tot het wegnemen van geschillen tussen hem en de Hollandse steden over rechten, die door de steden geclaimd werden, maar die ten onrechte als grafelijke domeinen waren uitgegeven (1470), afschrift, vermoedelijk gelijktijdig, in het Frans, met gewaarmerkte vertaling., 1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F40F9F96B9CF4221BB8B0D8BAD40BB69",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2870. Akte houdende belofte van hertog Karel voor de inwoners van Noord-Holland dat hij afziet van zijn recht van zeedrift en strandvond van schepen en goederen der inwoners eigendom zijnde, (1470), gewaarmerkt afschrift, vermoedelijk gelijktijdig, in het Frans, met gewaarmerkte vertaling berusten in de charterverzameling, 1470"
+        ]
+      },
+      "navDate": "1470-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F40F9F96B9CF4221BB8B0D8BAD40BB69",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende belofte van hertog Karel voor de inwoners van Noord-Holland dat hij afziet van zijn recht van zeedrift en strandvond van schepen en goederen der inwoners eigendom zijnde, (1470), gewaarmerkt afschrift, vermoedelijk gelijktijdig, in het Frans, met gewaarmerkte vertaling berusten in de charterverzameling, 1470"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

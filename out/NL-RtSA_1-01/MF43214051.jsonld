@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214051.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Alfabetische indices op personen voorkomend in voornoemde kohieren van 1806/1811"
+    ]
+  },
+  "navDate": "1805-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214040.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Klein zegel op de neringen of patentrecht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/089158B80668467882810851B37DFC93",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4249. 1806-1807, 1806-1807"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/089158B80668467882810851B37DFC93",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806-1807, 1806-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/56F30630D2534DDCAE903CC83644F9FA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4250. 1808-1809, 1808-1809"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/56F30630D2534DDCAE903CC83644F9FA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1808-1809, 1808-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7537D0C0B67947539DF280AF90209DF0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4251. 1810-1811, 1810-1811"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7537D0C0B67947539DF280AF90209DF0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1810-1811, 1810-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211494.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verdere handelsaangelegenheden"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211464.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Binnenlandse handel"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8B2F328EFAF44AD487ABE84521233803",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2179. Missive van Gouda over de vrije turfverkoop door Moordrecht contra de rechten van Schiedam, Gouda en Rotterdam, 1553"
+        ]
+      },
+      "navDate": "1553-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8B2F328EFAF44AD487ABE84521233803",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Gouda over de vrije turfverkoop door Moordrecht contra de rechten van Schiedam, Gouda en Rotterdam, 1553"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2DC1A6F2109D41F8A33DDEAD038FEA3D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2182. Akte van attestatie, op verzoek van Rotterdam gepasseerd voor notaris Peter Ruttens te Amsterdam, van inwoners aldaar over de aangifte van scheepsladingen met het oog op de betaling van de convooien en licenten aldaar, 1627"
+        ]
+      },
+      "navDate": "1627-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2DC1A6F2109D41F8A33DDEAD038FEA3D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie, op verzoek van Rotterdam gepasseerd voor notaris Peter Ruttens te Amsterdam, van inwoners aldaar over de aangifte van scheepsladingen met het oog op de betaling van de convooien en licenten aldaar, 1627"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/09900D92FCDB41B3B8DEF2637377254A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2183. Stukken betreffende de onderhandelingen tussen Rotterdam en 's-Hertogenbosch over de accijns aldaar geheven op buitenbieren, 1613-1631"
+        ]
+      },
+      "navDate": "1613-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/09900D92FCDB41B3B8DEF2637377254A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de onderhandelingen tussen Rotterdam en 's-Hertogenbosch over de accijns aldaar geheven op buitenbieren, 1613-1631"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/09D2DB3789934AD2A34B322BFCEF988E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2184. Stukken betreffende het weren van Rotterdams bier te Gorinchem, 1648"
+        ]
+      },
+      "navDate": "1648-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/09D2DB3789934AD2A34B322BFCEF988E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het weren van Rotterdams bier te Gorinchem, 1648"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FEF514DE9F46459ABA891D86C9F51E4E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2185. Stukken betreffende het weren van Rotterdams bier te Zierikzee (1617), 1655"
+        ]
+      },
+      "navDate": "1655-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FEF514DE9F46459ABA891D86C9F51E4E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het weren van Rotterdams bier te Zierikzee (1617), 1655"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/50FBD5FEE5994770955EF3A0A3BD9991",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2186. Stukken betreffende de protesten van Dordrecht en Rotterdam tegen de accijns op de buitenbieren geheven te Amsterdam, 1682-1687"
+        ]
+      },
+      "navDate": "1682-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/50FBD5FEE5994770955EF3A0A3BD9991",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de protesten van Dordrecht en Rotterdam tegen de accijns op de buitenbieren geheven te Amsterdam, 1682-1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0FB0F3A9868549C295DA102BEB7ABB43",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2187. Stukken betreffende klachten door Rotterdamse kooplieden en brouwers ingediend bij het stadsbestuur en de Staten Generaal over de heffing van de convooien en licenten te Rotterdam, 1687-1688"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0FB0F3A9868549C295DA102BEB7ABB43",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende klachten door Rotterdamse kooplieden en brouwers ingediend bij het stadsbestuur en de Staten Generaal over de heffing van de convooien en licenten te Rotterdam, 1687-1688"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DD5EA195A6244813AB6225C8498232B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2189. Stukken betreffende de graanhandel tussen de Hollandse steden in verband met de schaarste, 1698"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DD5EA195A6244813AB6225C8498232B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de graanhandel tussen de Hollandse steden in verband met de schaarste, 1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AD6DAEA6510C4980979DCAAE1FBF94F5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2190. Missive van Vere over de bevordering van de handel met Rotterdam, 1703"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AD6DAEA6510C4980979DCAAE1FBF94F5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van Vere over de bevordering van de handel met Rotterdam, 1703"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/58CB4A5CDA7449B6BDBE759141CE5C4E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2191. Stukken betreffende de belemmering van de binnenlandse handel op producten uit de Levant door tolheffing, 1731"
+        ]
+      },
+      "navDate": "1731-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/58CB4A5CDA7449B6BDBE759141CE5C4E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de belemmering van de binnenlandse handel op producten uit de Levant door tolheffing, 1731"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/07AED3D223814698B0736308690DB015",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2192. Dossiers van het geschil tussen wijnkooplieden en makelaars gebracht voor burgemeesteren, 1735"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/07AED3D223814698B0736308690DB015",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossiers van het geschil tussen wijnkooplieden en makelaars gebracht voor burgemeesteren, 1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F93CB717E5FE456881CABFE14ACA04FB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2193. Marktberichten van de Dordtse vlasmarkt, 1742-1745"
+        ]
+      },
+      "navDate": "1742-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F93CB717E5FE456881CABFE14ACA04FB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Marktberichten van de Dordtse vlasmarkt, 1742-1745"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E62BCAFE25D4AD79B39F3D6642E646E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2195. Register van de vergunningen op request afgegeven voor openbare verkopingen van houtwaren, 1735-1758"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E62BCAFE25D4AD79B39F3D6642E646E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van de vergunningen op request afgegeven voor openbare verkopingen van houtwaren, 1735-1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7FB17E1F461E4473BA3AD24746177868",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2196. Stukken betreffende openbare verkopingen van handelswaren, huizen en graven, 1793-1809"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7FB17E1F461E4473BA3AD24746177868",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende openbare verkopingen van handelswaren, huizen en graven, 1793-1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F9187F365E54943A3AB0130D1097829",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2197. Diverse stukken betreffende de binnenlandse handel, 1696-1813"
+        ]
+      },
+      "navDate": "1696-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F9187F365E54943A3AB0130D1097829",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Diverse stukken betreffende de binnenlandse handel, 1696-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

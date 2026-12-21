@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209765.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers, houdende verklaringen onder ede voor burgemeesteren afgelegd terzake van waardepapieren uit erfenissen en van eigendommen met het oog op belastbaarheid, 1743-1794"
+    ]
+  },
+  "navDate": "1743-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209733.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rechten van het plaatselijk burgerschap"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E77FF47C10294924ADC59D13A5B227D9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "977. 1743-1763, 1743-1763"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E77FF47C10294924ADC59D13A5B227D9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1743-1763, 1743-1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/378F5F9857034FDE90A9F92DEC22F22D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "978. 1763-1794, 1763-1794"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/378F5F9857034FDE90A9F92DEC22F22D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1763-1794, 1763-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

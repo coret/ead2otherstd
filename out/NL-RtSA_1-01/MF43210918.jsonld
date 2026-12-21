@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210918.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Economische en sociale zaken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2F798CEA24F04191AFBCEBE6A9BE72B2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1757. (2658) Stukken betreffende de bierstekerij, 1686-1740"
+        ]
+      },
+      "navDate": "1686-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2F798CEA24F04191AFBCEBE6A9BE72B2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2658) Stukken betreffende de bierstekerij, 1686-1740"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0CA60047A4334274ADB453C70792C14E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1758. (2659) Notitie betreffende de wederwaardigheden van de chirurgijn Walterus Speelman sedert de verkoop van zijn chirurgijnswinkel in 1733, 1733"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0CA60047A4334274ADB453C70792C14E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2659) Notitie betreffende de wederwaardigheden van de chirurgijn Walterus Speelman sedert de verkoop van zijn chirurgijnswinkel in 1733, 1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0AA8368EFA70460181A510AB396D3702",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1759. Advies van Gecommitteerde Raden aan de Staten van Holland op het request van Hillegersberg tot oprichting van een armhuis, 1767"
+        ]
+      },
+      "navDate": "1767-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0AA8368EFA70460181A510AB396D3702",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Advies van Gecommitteerde Raden aan de Staten van Holland op het request van Hillegersberg tot oprichting van een armhuis, 1767"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

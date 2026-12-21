@@ -1,0 +1,312 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209335.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Minuut-resoluties van de Weth, 1657/1658, 1688, 1695/1698, 1705-1709, 1717-1742, 1746-1753, 1769-1792, 1794-1795, 'Quaterns van de resolutiën'"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209245.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties, missiven en requesten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/98930DE419014108BAD23A251A54531E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "655. 1657 augustus-1658 februari, 1688 mei, 1695 juni-1698 september, 1657-1698"
+        ]
+      },
+      "navDate": "1657-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/98930DE419014108BAD23A251A54531E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1657 augustus-1658 februari, 1688 mei, 1695 juni-1698 september, 1657-1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D774D5977E484D6A9812DC8CD9A4C56E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "656. 1705 oktober-1709 juni, 1705-1709"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D774D5977E484D6A9812DC8CD9A4C56E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1705 oktober-1709 juni, 1705-1709"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C486DDC465B14B57B85C2A155C274B31",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "657. 1717 december-1720 oktober, 1717-1720"
+        ]
+      },
+      "navDate": "1717-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C486DDC465B14B57B85C2A155C274B31",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1717 december-1720 oktober, 1717-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/03CD657657734921B2D3573DF4CDA59C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "658. 1720 november-1723 november 16, 1720-1723"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/03CD657657734921B2D3573DF4CDA59C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1720 november-1723 november 16, 1720-1723"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/860190B97EB74CC0BEC28976E688FB60",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "660. 1727 april 26-1729 juli, 1727-1729"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/860190B97EB74CC0BEC28976E688FB60",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1727 april 26-1729 juli, 1727-1729"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7E8C12F5725347D4B471E33D68452321",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "661. 1729 augustus-1731 juni 5, 1729-1731"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7E8C12F5725347D4B471E33D68452321",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1729 augustus-1731 juni 5, 1729-1731"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ECC0D0FC9FC34C81BFB357E942F5BB76",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "662. 1731 juni 9-1734 april 13, 1731-1734"
+        ]
+      },
+      "navDate": "1731-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ECC0D0FC9FC34C81BFB357E942F5BB76",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1731 juni 9-1734 april 13, 1731-1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/424BCD7BE47A47DB8D7710765E1593C1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "663. 1734 april 17-1736 december 15, 1734-1736"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/424BCD7BE47A47DB8D7710765E1593C1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1734 april 17-1736 december 15, 1734-1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BA0B0494ED054D7094186F935F19254A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "664. 1736 december 18-1739 maart, 1736-1739"
+        ]
+      },
+      "navDate": "1736-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BA0B0494ED054D7094186F935F19254A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1736 december 18-1739 maart, 1736-1739"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9D8889E6C8084FFC94B7B684C3A4BA2B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "665. 1739 april-1742 maart 6, 1739-1742"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9D8889E6C8084FFC94B7B684C3A4BA2B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1739 april-1742 maart 6, 1739-1742"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/797590DAE1E54875A21D12D412D5D46C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "666. 1746 juni 21-1753 juni 19, 1746-1753"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/797590DAE1E54875A21D12D412D5D46C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1746 juni 21-1753 juni 19, 1746-1753"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E7C320519E14431AA0DA8FFC13DFD62",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "672. 1794 juli 29-1795 januari 20, 1794-1795"
+        ]
+      },
+      "navDate": "1794-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E7C320519E14431AA0DA8FFC13DFD62",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1794 juli 29-1795 januari 20, 1794-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

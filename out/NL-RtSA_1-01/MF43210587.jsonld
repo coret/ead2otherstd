@@ -1,0 +1,562 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210587.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De droogmaking van de Binnenwegse polder en De 140 Morgen onder Zegwaard en Bleiswijk"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210542.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bijzondere eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210588.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van burgemeesteren en commissarissen tot de droogmaking, voorafgegaan door een verbaal van het gepasseerde vóór mei 1701, 1701-1702"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C13325129ADB481CA6B0379FC81FB7DF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1547. Register met afschriften van stukken betreffende de droogmaking, 1591-1802"
+        ]
+      },
+      "navDate": "1591-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C13325129ADB481CA6B0379FC81FB7DF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register met afschriften van stukken betreffende de droogmaking, 1591-1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/718540D21508434B8A05F7AE52046416",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1548. Lijst met stukken betreffende het gebied van de droogmaking van 1591-1748, berustend onder de rentmeester of in de Rekenkamer, dan wel ingeschreven in een register, 1591-1748"
+        ]
+      },
+      "navDate": "1591-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/718540D21508434B8A05F7AE52046416",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst met stukken betreffende het gebied van de droogmaking van 1591-1748, berustend onder de rentmeester of in de Rekenkamer, dan wel ingeschreven in een register, 1591-1748"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E53BAE93B1654921A6135304B44FF481",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1549. Stukken betreffende de droogmaking, 1692-1708"
+        ]
+      },
+      "navDate": "1692-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E53BAE93B1654921A6135304B44FF481",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de droogmaking, 1692-1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6CAB55255EC84266993EFD1E183D8CC4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1550. Stukken betreffende de droogmaking uit de periode 1701-1718, afschriften 1e helft 18de eeuw"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6CAB55255EC84266993EFD1E183D8CC4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de droogmaking uit de periode 1701-1718, afschriften 1e helft 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/357C2F9536AE4696ABCDC8A7F849F5B9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1551. Octrooi van de Staten van Holland voor de droogmaking van de Binnenwegse Polder onder Zegwaard, 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/357C2F9536AE4696ABCDC8A7F849F5B9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Octrooi van de Staten van Holland voor de droogmaking van de Binnenwegse Polder onder Zegwaard, 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6DBA9C1FA9174C1EB6E8EBD6EF9DE304",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1552. Condities en voorwaarden voor de akte van aanbesteding voor het maken van dijken, 1701"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6DBA9C1FA9174C1EB6E8EBD6EF9DE304",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Condities en voorwaarden voor de akte van aanbesteding voor het maken van dijken, 1701"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E475D0B0A7274E2BBCEBE06229A2DDC8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1553. Stukken betreffende een geschil tussen de stad en Johan van Diest als ambachtsheer van Zegwaard over diens rechten in het drooggemaakte gebied, met stukken betreffende de uitvoering van de regeling getroffen tussen beide partijen, 1701-1732"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E475D0B0A7274E2BBCEBE06229A2DDC8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen de stad en Johan van Diest als ambachtsheer van Zegwaard over diens rechten in het drooggemaakte gebied, met stukken betreffende de uitvoering van de regeling getroffen tussen beide partijen, 1701-1732"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E43C5BCEEE874BF2834EFCDDF7791788",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1555. Akte waarbij Salomon Poyntz aan burgemeester van Rotterdam verklaart het salaris van dijkgraaf van de Binnenwegse Polder te zullen restitueren indien bij vonnis van de Hoge Raad anderen meer tot het ambt gerechtigd bevonden worden, 1709"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E43C5BCEEE874BF2834EFCDDF7791788",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte waarbij Salomon Poyntz aan burgemeester van Rotterdam verklaart het salaris van dijkgraaf van de Binnenwegse Polder te zullen restitueren indien bij vonnis van de Hoge Raad anderen meer tot het ambt gerechtigd bevonden worden, 1709"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1BF5AAF892B848A9BE77B2D846E5F0CB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1556. Memorie over verpondingen van het ambacht Zegwaard over 1686-1713 en het aandeel dat daarin door de stad Rotterdam betaald moet worden, 1715"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1BF5AAF892B848A9BE77B2D846E5F0CB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie over verpondingen van het ambacht Zegwaard over 1686-1713 en het aandeel dat daarin door de stad Rotterdam betaald moet worden, 1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D8AA7EAE0127456489056971254B9968",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1557. Dictum uit de sententie van de Hoge Raad in het proces van mr. N. Mulder c.s. te 's- Gravenhage tegen Rotterdam over de tiendheffing in de drooggemaakte polder, (1723), afschrift, 1723"
+        ]
+      },
+      "navDate": "1723-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D8AA7EAE0127456489056971254B9968",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dictum uit de sententie van de Hoge Raad in het proces van mr. N. Mulder c.s. te 's- Gravenhage tegen Rotterdam over de tiendheffing in de drooggemaakte polder, (1723), afschrift, 1723"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8FAC39B5915C475499376FEFD341D865",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1558. Instructie en akte van aanstelling voor de commissarissen, de opzichter en de klerk van de droogmaking, 1729-1794"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8FAC39B5915C475499376FEFD341D865",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructie en akte van aanstelling voor de commissarissen, de opzichter en de klerk van de droogmaking, 1729-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4E00D61DE62849AE888A2CBEDF7BA23C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1559. Verslag over een inspectie van de vervening langs de Rotte, uitgebracht aan burgemeesteren en commissarissen van de droogmaking, 1736"
+        ]
+      },
+      "navDate": "1736-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4E00D61DE62849AE888A2CBEDF7BA23C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verslag over een inspectie van de vervening langs de Rotte, uitgebracht aan burgemeesteren en commissarissen van de droogmaking, 1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A6B6FB7708F7414E9BF65CD67F757855",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1560. Dossier van commissarissen van de droogmakingen van de Binnenwegse Polder en de polder De 140 Morgen uit de jaren 1768-1778 met enkele afschriften van oudere stukken, 1768-1778"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A6B6FB7708F7414E9BF65CD67F757855",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van commissarissen van de droogmakingen van de Binnenwegse Polder en de polder De 140 Morgen uit de jaren 1768-1778 met enkele afschriften van oudere stukken, 1768-1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210650.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Jaarrekeningen van de droogmaking 'De Binnenwegse Polder', 1701-1807"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210666.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Jaarrekeningen van de droogmaking 'De polder De 140 Morgen', 1715-1813"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F0406E8ED41B424999094E477D271A56",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1592. Maandstaten van de inkomsten en uitgaven van de polder 'De 140 Morgen', 1808-1810"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F0406E8ED41B424999094E477D271A56",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Maandstaten van de inkomsten en uitgaven van de polder 'De 140 Morgen', 1808-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1625F7BA664D4984B2A9CECEC61C124B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1593. Bijlagen bij de voorgaande series, 1788 en alleen van de polder 'De 140 Morgen', 1810"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1625F7BA664D4984B2A9CECEC61C124B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen bij de voorgaande series, 1788 en alleen van de polder 'De 140 Morgen', 1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2768A495921248B8A2F0F588B7A741B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1594. Aantekeningen met betrekking tot het financieel beheer van de drooggemaakte landerijen, 1766-1800"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2768A495921248B8A2F0F588B7A741B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen met betrekking tot het financieel beheer van de drooggemaakte landerijen, 1766-1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/52AF6689A2B84C34B4402B5E3E81E2CB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1595. Stukken betreffende de verkoop van bedijkte gronden in de Binnenwegse, Buitenwegse en Bovenwegse Polder krachtens resolutie van de Raad d.d, 1804-1807"
+        ]
+      },
+      "navDate": "1804-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/52AF6689A2B84C34B4402B5E3E81E2CB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de verkoop van bedijkte gronden in de Binnenwegse, Buitenwegse en Bovenwegse Polder krachtens resolutie van de Raad d.d, 1804-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EA7F956AF2F64444AAE21CCA3D4FB448",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1596. Rekeningen van de inkomsten uit de verkoop en voorts van het beheer der hypotheken, 1805-1812"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EA7F956AF2F64444AAE21CCA3D4FB448",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van de inkomsten uit de verkoop en voorts van het beheer der hypotheken, 1805-1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/25F1E9B0A11846499387729CF44DC2CB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1597. Bijlagen bij de rekeningen, 1805-1810"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/25F1E9B0A11846499387729CF44DC2CB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen bij de rekeningen, 1805-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CEB6471F74C24A0DBFF7CCA28DAEB9A4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1598. Maandstaten van notaris Jacob van Waning, beheerder van de hypotheken, 1809-1811"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CEB6471F74C24A0DBFF7CCA28DAEB9A4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Maandstaten van notaris Jacob van Waning, beheerder van de hypotheken, 1809-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6CF243831C384C37827C8AC9C25A35B9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1599. Rekeningen van de verkoop van percelen uit de Voorhoef, Achterhoef- en Achterklappolder, alsmede van het beheer der daaruit voortspruitende hypotheken, 01-01-1804-01-01-1810"
+        ]
+      },
+      "navDate": "1804-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6CF243831C384C37827C8AC9C25A35B9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van de verkoop van percelen uit de Voorhoef, Achterhoef- en Achterklappolder, alsmede van het beheer der daaruit voortspruitende hypotheken, 01-01-1804-01-01-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7EB18B88B38549F09641B7D3B029FCEB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1600. Akte voor notaris Jacob van Waning houdende verkoop van percelen gelegen in de polder 'De 140 Morgen', 1815"
+        ]
+      },
+      "navDate": "1815-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7EB18B88B38549F09641B7D3B029FCEB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte voor notaris Jacob van Waning houdende verkoop van percelen gelegen in de polder 'De 140 Morgen', 1815"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

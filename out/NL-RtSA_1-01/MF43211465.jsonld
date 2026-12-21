@@ -1,0 +1,166 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211465.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De Dordtse stapel- en marktrechten"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211464.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Binnenlandse handel"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211470.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het proces tussen Gorinchem, Schoonhoven en Rotterdam tegen Dordrecht over de continuatie van het zogenaamde octrooi serviel van 1520, 1551-1563, met retroacta van, 1401-1549"
+        ]
+      },
+      "navDate": "1401-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/59DF8B9B7BF0423790E04CEDBE2E4C04",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2166. Advies van het Hof van Holland aan de landsgouvernante over het octrooi serviel (1561), gewaarmerkt extract uit het register met de minuten van verzonden adviezen etc, 1613"
+        ]
+      },
+      "navDate": "1613-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/59DF8B9B7BF0423790E04CEDBE2E4C04",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Advies van het Hof van Holland aan de landsgouvernante over het octrooi serviel (1561), gewaarmerkt extract uit het register met de minuten van verzonden adviezen etc, 1613"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/742BC34E1D0349A7A1EC55B8862C0295",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2170. Inventaris van de stukken geproduceerd voor het Hof van Holland door Jan Kater, schipper van Amsterdam, in appel jegens Dordrecht, 1566"
+        ]
+      },
+      "navDate": "1566-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/742BC34E1D0349A7A1EC55B8862C0295",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van de stukken geproduceerd voor het Hof van Holland door Jan Kater, schipper van Amsterdam, in appel jegens Dordrecht, 1566"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76679816DC204F638C9E5FD64878716E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2171. Request van Rotterdam aan de prins om te voorzien in het geschil met Dordrecht over heffingen die opgelegd worden aan schippers die met graan de rivieren opvaren, met apostille en bijlagen, 1577"
+        ]
+      },
+      "navDate": "1577-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76679816DC204F638C9E5FD64878716E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van Rotterdam aan de prins om te voorzien in het geschil met Dordrecht over heffingen die opgelegd worden aan schippers die met graan de rivieren opvaren, met apostille en bijlagen, 1577"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211475.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de voortzetting van het proces tussen Gorinchem, Schoonhoven en Rotterdam contra Dordrecht (1541-1550), 1583-1590"
+        ]
+      },
+      "navDate": "1583-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211481.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende het proces in diverse instanties voor het Hof en de Hoge Raad gevoerd over het stapelrecht tussen Dordrecht en Rotterdam (1299-1588), 1618-1624"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FE295C51AC444B8BA8ACF3ED165DA25C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2177. Stukken betreffende verdere kwesties met Dordrecht over het stapelrecht, 1647-1699"
+        ]
+      },
+      "navDate": "1647-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FE295C51AC444B8BA8ACF3ED165DA25C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende verdere kwesties met Dordrecht over het stapelrecht, 1647-1699"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

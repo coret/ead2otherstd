@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210795.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken van algemene aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210790.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bleiswijk"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FA18BA7D44D04A828E0DAD113C3B0CDA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1668. Inventarissen van het loket nr. 12 Bleiswijk, begin 18de eeuw met ongewaarmerkte afschriften, 2de helft 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FA18BA7D44D04A828E0DAD113C3B0CDA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van het loket nr. 12 Bleiswijk, begin 18de eeuw met ongewaarmerkte afschriften, 2de helft 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D99D80AE8C47480988E8231050ADF9A1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1669. Ingekomen stukken, 1719-1801"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D99D80AE8C47480988E8231050ADF9A1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen stukken, 1719-1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

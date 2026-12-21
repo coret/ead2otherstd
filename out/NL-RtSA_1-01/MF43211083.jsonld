@@ -1,0 +1,224 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211083.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Het terrein van het slot Honingen; de Hoflaan met het tolhek; de kapel van het oude slot.<SUP>1</SUP>"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211069.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Beheer van goederen en rechten van de ambachtsheren"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/59ECC2E08B944C00968BBB054F3D969F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1868. Stukken betreffende de huur van erven ten oosten van de Hoflaan, 1668-1801"
+        ]
+      },
+      "navDate": "1668-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/59ECC2E08B944C00968BBB054F3D969F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de huur van erven ten oosten van de Hoflaan, 1668-1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8D732D2F0725455CA677C86CE6BC465D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1869. Stukken betreffende de huur van de boomgaard bij het slot Honingen, 1674-1701"
+        ]
+      },
+      "navDate": "1674-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8D732D2F0725455CA677C86CE6BC465D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de huur van de boomgaard bij het slot Honingen, 1674-1701"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/75A7E7317DDC457994A1B65497172AE0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1870. Stukken betreffende de pacht van het tolhek Hoflaan, 1678-1874"
+        ]
+      },
+      "navDate": "1678-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/75A7E7317DDC457994A1B65497172AE0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de pacht van het tolhek Hoflaan, 1678-1874"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/79816F8CFA5E42B48925ECFB3609AE38",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1871. Akte van transport van de opstallen, tuinen en boomgaarden op het terrein van het slot Honingen, door de voogd van Cornelis Speelman aan de regering van Rotterdam, 1698, met ouder eigendomsbewijs (1691) en bijlagen (1696-1698), afschrift"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/79816F8CFA5E42B48925ECFB3609AE38",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport van de opstallen, tuinen en boomgaarden op het terrein van het slot Honingen, door de voogd van Cornelis Speelman aan de regering van Rotterdam, 1698, met ouder eigendomsbewijs (1691) en bijlagen (1696-1698), afschrift"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A1C371541F964D5B834FD73D76394D9F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1872. Memorie van de huren van het slot Honingen en omliggende tuinen, 1712"
+        ]
+      },
+      "navDate": "1712-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A1C371541F964D5B834FD73D76394D9F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van de huren van het slot Honingen en omliggende tuinen, 1712"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2716825B5C904956BEDAC3C0FA4AD114",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1873. Akten van verhuur van het slot Honingen met opstallen, beplantingen etc. door de regering van Rotterdam, 1729-1787"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2716825B5C904956BEDAC3C0FA4AD114",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van het slot Honingen met opstallen, beplantingen etc. door de regering van Rotterdam, 1729-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/28CC83D45EE244C3948059AD3B82BFD5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1875. Requesten aan de regering van Rotterdam betreffende het slot Honingen met stal, koetshuis etc, 1768-1786"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/28CC83D45EE244C3948059AD3B82BFD5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten aan de regering van Rotterdam betreffende het slot Honingen met stal, koetshuis etc, 1768-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7BAF6BA938844D91B31C4DDB7F5762A6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1876. Memorie van onkosten, benodigd voor reparaties aan het slot Honingen, en taxaties van de opstal en het houtgewas, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7BAF6BA938844D91B31C4DDB7F5762A6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van onkosten, benodigd voor reparaties aan het slot Honingen, en taxaties van de opstal en het houtgewas, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

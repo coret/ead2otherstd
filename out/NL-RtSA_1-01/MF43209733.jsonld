@@ -1,0 +1,156 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209733.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rechten van het plaatselijk burgerschap"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209723.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Burgerschap"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3393C47063984061BD13F9C653A96CBB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "942. Akte houdende een overeenkomst met het stadsbestuur van Delft over het niet toepassen van het recht van nakoop, arrest en exue (heffing op nalatenschap niet-ingezetenen) op poorters van beide steden ten aanzien van hun bezittingen in dorpen waarvan de ambachtsheerlijkheid berust bij de oorkonders, origineel met gewaarmerkt afschrift, 1604-1640"
+        ]
+      },
+      "navDate": "1604-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3393C47063984061BD13F9C653A96CBB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende een overeenkomst met het stadsbestuur van Delft over het niet toepassen van het recht van nakoop, arrest en exue (heffing op nalatenschap niet-ingezetenen) op poorters van beide steden ten aanzien van hun bezittingen in dorpen waarvan de ambachtsheerlijkheid berust bij de oorkonders, origineel met gewaarmerkt afschrift, 1604-1640"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/99001268755B47B3824C5AB9A70DDD56",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "944. Missive van het stadsbestuur van Zierikzee over de toepassing van de overeenkomst, onder het vorig nummer genoemd, 1618"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/99001268755B47B3824C5AB9A70DDD56",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van het stadsbestuur van Zierikzee over de toepassing van de overeenkomst, onder het vorig nummer genoemd, 1618"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209734.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten houdende overeenkomsten met steden en overheden ter afschaffing van het recht van exue (heffing op nalatenschap niet-ingezetenen), 1454-1793"
+        ]
+      },
+      "navDate": "1454-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FE29BC187D3E4E189FE5EAB754BACFE3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "975. Afschriften van bovengenoemde en andere akten houdende overeenkomsten met diverse steden tot afschaffing van het recht van exue (1454-1764), 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FE29BC187D3E4E189FE5EAB754BACFE3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Afschriften van bovengenoemde en andere akten houdende overeenkomsten met diverse steden tot afschaffing van het recht van exue (1454-1764), 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1C8B99211D3D4C30B9D4A00C1DBBA23F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "976. Stukken betreffende nalatenschappen, afkomstig van buitenlandse stadsbesturen en personen, deels met vertaling, 1687-1786"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1C8B99211D3D4C30B9D4A00C1DBBA23F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende nalatenschappen, afkomstig van buitenlandse stadsbesturen en personen, deels met vertaling, 1687-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209765.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers, houdende verklaringen onder ede voor burgemeesteren afgelegd terzake van waardepapieren uit erfenissen en van eigendommen met het oog op belastbaarheid, 1743-1794"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z"
+    }
+  ]
+}

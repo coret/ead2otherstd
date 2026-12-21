@@ -1,0 +1,344 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211334.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Gilden"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211313.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Economische zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211335.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van door burgemeesters aangestelde hoofdlieden van de gilden en oudere corporaties, alsmede van commissarissen der gildefondsen, 1667-1870"
+        ]
+      },
+      "navDate": "1667-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/48F340EC4A144B52AA6A2B5FA579BB6C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2052. Stukken betreffende het voortbestaan van de gilden en de gildefondsen, 1796-1812"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/48F340EC4A144B52AA6A2B5FA579BB6C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het voortbestaan van de gilden en de gildefondsen, 1796-1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1113C4ACB0344D67B16AE051D64C4A0E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2053. Afschriften van requesten van boekverkopers buiten Rotterdam aan de Staten van Holland om octrooi voor bepaalde uitgaven, met advies van het boekverkopersgilde te Rotterdam, 1788-1794"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1113C4ACB0344D67B16AE051D64C4A0E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Afschriften van requesten van boekverkopers buiten Rotterdam aan de Staten van Holland om octrooi voor bepaalde uitgaven, met advies van het boekverkopersgilde te Rotterdam, 1788-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A27ACAE130EE411F9DE08FD8E8BC6D92",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2054. Lijst van de leden van het St. Eloijsgilde, die weigeren een jaarlijkse contributie te betalen, 18de eeuw"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A27ACAE130EE411F9DE08FD8E8BC6D92",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van de leden van het St. Eloijsgilde, die weigeren een jaarlijkse contributie te betalen, 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E02695F0A9DD45498EE3296610A082A9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2055. Inventaris der effecten van de inmiddels opgeheven keurkamer der gouden en zilveren werken te Rotterdam door keurmeesters overgeleverd aan de maire, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E02695F0A9DD45498EE3296610A082A9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris der effecten van de inmiddels opgeheven keurkamer der gouden en zilveren werken te Rotterdam door keurmeesters overgeleverd aan de maire, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/03F8717C8444437CAC77CEA27EB34501",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2056. Plakaat van aartshertog Philips voor de goudsmeden in Holland, Zeeland en West- Friesland (1502), ongewaarmerkt afschrift, midden 16de eeuw, 1502"
+        ]
+      },
+      "navDate": "1502-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/03F8717C8444437CAC77CEA27EB34501",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Plakaat van aartshertog Philips voor de goudsmeden in Holland, Zeeland en West- Friesland (1502), ongewaarmerkt afschrift, midden 16de eeuw, 1502"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E95FF8CD7C524B75B8DF18A171558957",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2057. Publicatie van de hoofdlieden en commissaris van het wagenveer op Delft naar aanleiding van de splitsing van het gilde der schippers, voerlieden en slepers op Delft in drie corporaties, 1787"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E95FF8CD7C524B75B8DF18A171558957",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicatie van de hoofdlieden en commissaris van het wagenveer op Delft naar aanleiding van de splitsing van het gilde der schippers, voerlieden en slepers op Delft in drie corporaties, 1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/69F0466E776842CB8AB2AEFA5BBE1046",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2058. Relazen van de gerechtsbodes, die op order van het college van de Weth d.d. 1792 juni 16 bij bedrijven hebben geïnformeerd naar de vrachtkosten van de overrijders, 1792, 1792"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/69F0466E776842CB8AB2AEFA5BBE1046",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Relazen van de gerechtsbodes, die op order van het college van de Weth d.d. 1792 juni 16 bij bedrijven hebben geïnformeerd naar de vrachtkosten van de overrijders, 1792, 1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BAE30EA3518C4C0B93E172D365BABD0C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2059. Ordonnantie en reglement voor de overrijders, 1810"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BAE30EA3518C4C0B93E172D365BABD0C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnantie en reglement voor de overrijders, 1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/78F5B725C2494527A334C3FEAABAFAD1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2060. Stukken betreffende de relatie tussen de stad en de schippersgilden van verschillende steden, in diverse aangelegenheden voor het stadsbestuur gebracht, 1648-1798"
+        ]
+      },
+      "navDate": "1648-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/78F5B725C2494527A334C3FEAABAFAD1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de relatie tussen de stad en de schippersgilden van verschillende steden, in diverse aangelegenheden voor het stadsbestuur gebracht, 1648-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/52D88A01BD884754B7533BE7D23E572C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2061. Lijsten van de korenlichters in het Grootschippersgilde, 1726-1730"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/52D88A01BD884754B7533BE7D23E572C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van de korenlichters in het Grootschippersgilde, 1726-1730"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2442FFBC320C4303A3575043F88B54C3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2062. Stukken betreffende het geschil tussen het Grootschippersgilde en de gildeknecht Antoni van Leerdam, 1765-1768"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2442FFBC320C4303A3575043F88B54C3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het geschil tussen het Grootschippersgilde en de gildeknecht Antoni van Leerdam, 1765-1768"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BF95DC91BC0C437786411B3780FB337D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2063. Lijsten met in functie zijnde makelaars en pondgaarders met opgave van de bestuursleden hunner corporatie, 1800-1801"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BF95DC91BC0C437786411B3780FB337D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten met in functie zijnde makelaars en pondgaarders met opgave van de bestuursleden hunner corporatie, 1800-1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC643828090A47B3B85347ACB90CBC06",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2064. Stukken betreffende het Timmerliedengilde, 1785-1822, met extracten uit de requestboeken van de Weth 1651-1704"
+        ]
+      },
+      "navDate": "1651-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC643828090A47B3B85347ACB90CBC06",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het Timmerliedengilde, 1785-1822, met extracten uit de requestboeken van de Weth 1651-1704"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

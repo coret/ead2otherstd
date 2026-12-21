@@ -1,0 +1,200 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209859.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Paspoorten en identiteitsbewijzen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209814.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bevolking"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BBE5134A02FC4359A26E2CC10976A380",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1040. Brief van de Rotterdamse burger Pieter Carvee, in gevangenschap te Salé in Barbarije, met verzoek om een bewijs van burgerschap, 1652"
+        ]
+      },
+      "navDate": "1652-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BBE5134A02FC4359A26E2CC10976A380",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Brief van de Rotterdamse burger Pieter Carvee, in gevangenschap te Salé in Barbarije, met verzoek om een bewijs van burgerschap, 1652"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209860.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van personen aan wie door burgemeesteren, wethouders etc. een paspoort verstrekt is, 1745-1809"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209864.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van personen aan wie buitenlandse paspoorten verstrekt zijn, met bijlagen, 1795-1811"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6DE65FF66C1445608EFD7CECF29B18FA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1046. Register van personen aan wie veiligheidskaarten verstrekt zijn, 1810-1813"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6DE65FF66C1445608EFD7CECF29B18FA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van personen aan wie veiligheidskaarten verstrekt zijn, 1810-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BDB669E744124C139752B42E7B90E90A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1047. Register van personen aan wie paspoorten verstrekt zijn voor het niet-Nederlandse deel van het Franse keizerrijk, 1810-1811"
+        ]
+      },
+      "navDate": "1810-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BDB669E744124C139752B42E7B90E90A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van personen aan wie paspoorten verstrekt zijn voor het niet-Nederlandse deel van het Franse keizerrijk, 1810-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/98506CF044A64FC5BB8DB19FB7922E94",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1048. Register van personen aan wie certificaten van woonplaats verstrekt zijn ten behoeve van de verlening van een paspoort door de commissaris-generaal van politie, 1811-1813"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/98506CF044A64FC5BB8DB19FB7922E94",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van personen aan wie certificaten van woonplaats verstrekt zijn ten behoeve van de verlening van een paspoort door de commissaris-generaal van politie, 1811-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0F614F01167140CEAB7CB7AB93031549",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1049. Register van werkzoekende personen aan wie veiligheidskaarten dan wel paspoorten verstrekt zijn, 1811-1812"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0F614F01167140CEAB7CB7AB93031549",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van werkzoekende personen aan wie veiligheidskaarten dan wel paspoorten verstrekt zijn, 1811-1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5FC478484E524167BCEEAF5B15B07B55",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1051. Niet afgehaalde paspoorten, 1719-1760"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5FC478484E524167BCEEAF5B15B07B55",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Niet afgehaalde paspoorten, 1719-1760"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210040.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende het proces tegen Catharina Mulder alias Caat Mossel, 1784-1786"
+    ]
+  },
+  "navDate": "1784-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210015.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De patriottentijd"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/71322F5B9B5F4399B881EE5280E85E40",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1178. Getuigenverhoren I, 1784"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/71322F5B9B5F4399B881EE5280E85E40",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Getuigenverhoren I, 1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D6DCF8E219004157815E957C9032B9C3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1179. Getuigenverhoren II, 1784"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D6DCF8E219004157815E957C9032B9C3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Getuigenverhoren II, 1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D8BC07F857694C1F9DE21FA60EC90F9F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1180. Verhoren C. Mulder, pleidooien, uitspraak, 1784-1786"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D8BC07F857694C1F9DE21FA60EC90F9F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verhoren C. Mulder, pleidooien, uitspraak, 1784-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209652.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209642.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Begrenzing en jurisdictie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5D89D8D68DAE4E90A54F8D1F0177E7A0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "889. Memorie over de jurisdictie van de stad buiten de poorten in het ambacht Cool, met een eenvoudige pentekening, 1650"
+        ]
+      },
+      "navDate": "1650-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5D89D8D68DAE4E90A54F8D1F0177E7A0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie over de jurisdictie van de stad buiten de poorten in het ambacht Cool, met een eenvoudige pentekening, 1650"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9A638CAAF3BB46938563DE1A0DFCD4E3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "890. Stukken betreffende 'grensgeschillen' tussen Rotterdam en Cool, en over de vraag van uitbreiding der Rotterdamse jurisdictie, 1686-1700"
+        ]
+      },
+      "navDate": "1686-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9A638CAAF3BB46938563DE1A0DFCD4E3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende 'grensgeschillen' tussen Rotterdam en Cool, en over de vraag van uitbreiding der Rotterdamse jurisdictie, 1686-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AB120E8B366E46499AAF71B2A5595375",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "891. Octrooi van de Staten van Holland tot vergroting van Rotterdams jurisdictie aan de zuidwestzijde van de stad (gebied Zalmhaven en omstreken), 1704"
+        ]
+      },
+      "navDate": "1704-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AB120E8B366E46499AAF71B2A5595375",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Octrooi van de Staten van Holland tot vergroting van Rotterdams jurisdictie aan de zuidwestzijde van de stad (gebied Zalmhaven en omstreken), 1704"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C491FEEBAA8B48BB87A26B45DF24D900",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "892. Stukken betreffende de uitoefening van de gecombineerde rechtsbevoegdheid van Rotterdam en Cool in stroken ten westen en ten noorden van de stad, 1709-1778"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C491FEEBAA8B48BB87A26B45DF24D900",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de uitoefening van de gecombineerde rechtsbevoegdheid van Rotterdam en Cool in stroken ten westen en ten noorden van de stad, 1709-1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A452553272BD44EBB8CBCDD94B3E2299",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "893. Stukken betreffende een eventuele verdere uitbreiding van de stad ten koste van het ambacht Cool, 1707-1732"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A452553272BD44EBB8CBCDD94B3E2299",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een eventuele verdere uitbreiding van de stad ten koste van het ambacht Cool, 1707-1732"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/02B201CF1D434E3A80E049B311EEF8FE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "894. Stukken betreffende een grenskwestie tussen Rotterdam en Kralingen buiten de Oostpoort, 1790"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/02B201CF1D434E3A80E049B311EEF8FE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een grenskwestie tussen Rotterdam en Kralingen buiten de Oostpoort, 1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

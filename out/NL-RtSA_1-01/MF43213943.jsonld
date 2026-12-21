@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213943.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Familiegeld"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213942.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Overige belastingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3DBD5493AFE445E496D29BF7B38FEAAB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4166. Kohier van het klein-familiegeld, geheven volgens resolutie van de Staten van Holland van 1673 december 22 van stad en district Rotterdam, 1674"
+        ]
+      },
+      "navDate": "1674-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3DBD5493AFE445E496D29BF7B38FEAAB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kohier van het klein-familiegeld, geheven volgens resolutie van de Staten van Holland van 1673 december 22 van stad en district Rotterdam, 1674"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

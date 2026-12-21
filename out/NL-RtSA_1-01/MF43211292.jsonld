@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211292.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van het dorpsbestuur en andere instellingen te Moordrecht, 1682-1793"
+    ]
+  },
+  "navDate": "1682-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211287.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Moordrecht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/896280993EA94BC08D8BA832BABFA6BD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2026. ambachtsbewaarders, 1682/83, 1734/35-1736/37 afschriften; armmeesters, 1687/88 afschriften, 1700/01; kerkmeesters, 1687/88 afschriften, 1700/01, 1682-1736"
+        ]
+      },
+      "navDate": "1682-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/896280993EA94BC08D8BA832BABFA6BD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "ambachtsbewaarders, 1682/83, 1734/35-1736/37 afschriften; armmeesters, 1687/88 afschriften, 1700/01; kerkmeesters, 1687/88 afschriften, 1700/01, 1682-1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/82D47D13130A42A3ACCEDEFD9BF0067C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2027. ambachtsbewaarders, 1738/39-1769/70, afschriften, 1738-1769"
+        ]
+      },
+      "navDate": "1738-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/82D47D13130A42A3ACCEDEFD9BF0067C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "ambachtsbewaarders, 1738/39-1769/70, afschriften, 1738-1769"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/476F135E35204AACBF9168939CB0F91C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2028. ambachtsbewaarders, 1770/71-1793/94, afschriften, 1770-1794"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/476F135E35204AACBF9168939CB0F91C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "ambachtsbewaarders, 1770/71-1793/94, afschriften, 1770-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

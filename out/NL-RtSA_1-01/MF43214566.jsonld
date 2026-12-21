@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214566.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "'Memoriën, requesten etc'. Stukken van allerlei aard, 1571-1793"
+    ]
+  },
+  "navDate": "1571-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214482.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/19E883CD6CF7402F8180D42217A63F33",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4666. Band 2, 1571-1793"
+        ]
+      },
+      "navDate": "1571-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/19E883CD6CF7402F8180D42217A63F33",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 2, 1571-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

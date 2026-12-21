@@ -1,0 +1,58 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212656.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Ingekomen stukken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212636.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemene zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212657.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met requesten aan het stadsbestuur, waarop beslissingen met financiële consequenties gevallen zijn, gecopieerd ten behoeve van de rekenkamer, 1710-1810"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z"
+    }
+  ]
+}

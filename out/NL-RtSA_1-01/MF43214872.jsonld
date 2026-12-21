@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214872.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken inzake de bouw van de Delftse Poort, 1764-1772"
+    ]
+  },
+  "navDate": "1764-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214841.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Projecten, alfabetisch op onderwerp"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2C7A98B7111A4F8E8A620771FDF550F5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4930. Bouwdossier met lijst, 1768-1772"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2C7A98B7111A4F8E8A620771FDF550F5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bouwdossier met lijst, 1768-1772"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211135.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Recht van nakoop"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4A5719B20B494C84BD3EE59561356F37",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1909. Akte van transport van een twaalfde deel van percelen land in het ambacht Kralingen door Frederik van Duvenvoorde aan Gerard van Assendelft, 1550-1698"
+        ]
+      },
+      "navDate": "1550-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4A5719B20B494C84BD3EE59561356F37",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport van een twaalfde deel van percelen land in het ambacht Kralingen door Frederik van Duvenvoorde aan Gerard van Assendelft, 1550-1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FBD0E7463FCF469887B83878BC87A3ED",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1910. Akten van transport van gedeelten van een perceel land in het ambacht Kralingen door Jacob Vechterszoon aan Gerard van Assendelft, 1553-1698"
+        ]
+      },
+      "navDate": "1553-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FBD0E7463FCF469887B83878BC87A3ED",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van transport van gedeelten van een perceel land in het ambacht Kralingen door Jacob Vechterszoon aan Gerard van Assendelft, 1553-1698"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0A0B5F4D45F84CE0A44EA5D614AADE28",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1911. Mandement van maintenue van het Hof van Holland en deurwaardersbericht inzake een proces tussen W. van Alphen als voogd van de ambachtsheer enerzijds en Bartholomeus van Muye, Jan Cornelisz. Boer en Cornelis Cornelisz. Stolckman anderzijds over inbreuk die deze zouden hebben gemaakt op het recht van nakoop, 1668"
+        ]
+      },
+      "navDate": "1668-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0A0B5F4D45F84CE0A44EA5D614AADE28",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Mandement van maintenue van het Hof van Holland en deurwaardersbericht inzake een proces tussen W. van Alphen als voogd van de ambachtsheer enerzijds en Bartholomeus van Muye, Jan Cornelisz. Boer en Cornelis Cornelisz. Stolckman anderzijds over inbreuk die deze zouden hebben gemaakt op het recht van nakoop, 1668"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

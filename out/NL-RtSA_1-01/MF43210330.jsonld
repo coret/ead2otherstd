@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210330.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(187, 192-197, 199, 201-205), Akten van verkoop en van transport van panden in de <br/>omgeving van de oude Beurs, Westnieuwland, Vissersdijk, Blaak, ten behoeve van de bouw van een nieuwe Beurs, 1612-1734"
+    ]
+  },
+  "navDate": "1612-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210269.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendomsbewijzen en rechtstitels"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AAF0408953354B04B079ED24D0590DFE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1436. (202) prot. nr. 4364, aan de noordzijde van de Beurs, belend ten oosten de vorige aankoop, door Elizabeth Tracy, weduwe Adriaan Hoogendijk, 1730, met bijlage 1730, 1730"
+        ]
+      },
+      "navDate": "1730-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AAF0408953354B04B079ED24D0590DFE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(202) prot. nr. 4364, aan de noordzijde van de Beurs, belend ten oosten de vorige aankoop, door Elizabeth Tracy, weduwe Adriaan Hoogendijk, 1730, met bijlage 1730, 1730"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

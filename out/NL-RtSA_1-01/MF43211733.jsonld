@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211733.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de aan- en verkoop van percelen land en water onder Hazerswoude door de stad Rotterdam, 1594-1654"
+    ]
+  },
+  "navDate": "1594-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211728.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hazerswoude"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/907605463B1A4FEC9C1CE69239866C3A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2371. Akten van overdracht met bijlagen, 1652-1654, 1652-1654"
+        ]
+      },
+      "navDate": "1652-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/907605463B1A4FEC9C1CE69239866C3A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van overdracht met bijlagen, 1652-1654, 1652-1654"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

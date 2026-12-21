@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214111.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers, houdende aantekening van de boedels en de geëxecuteerde onroerende goederen waarover vonnis van preferentie en concurrentie gewezen wordt, en die vallen onder het consignatie-beheer van de stadssecretaris, 1744-1800"
+    ]
+  },
+  "navDate": "1744-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214110.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DD451317ACC04DC2828B997FB9BE46CC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4289. 1744-1749, 1744-1749"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DD451317ACC04DC2828B997FB9BE46CC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1744-1749, 1744-1749"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/110B5F62B87B41CFA34F936F13862404",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4291. 1752-1755, 1752-1755"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/110B5F62B87B41CFA34F936F13862404",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1752-1755, 1752-1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1BE849A71DBA422AB3EB065E535CD691",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4292. 1755-1759, 1755-1759"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1BE849A71DBA422AB3EB065E535CD691",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1755-1759, 1755-1759"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FFA34E31266E4FE2AE77B094A7C07784",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4297. 1773-1776, 1773-1776"
+        ]
+      },
+      "navDate": "1773-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FFA34E31266E4FE2AE77B094A7C07784",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1773-1776, 1773-1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1285D1BC8E6D481E9A9438F21DDB5859",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4302. 1787-1789, 1787-1789"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1285D1BC8E6D481E9A9438F21DDB5859",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1787-1789, 1787-1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211018.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende geschillen over het pondgeld van de openbare verkopingen tussen het bestuur van Cool en de stadsvenduemeester te Rotterdam c.q. het stadsbestuur, 1691-1791, 1691-1791omslag en 1 pak"
+    ]
+  },
+  "navDate": "1691-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211011.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/49D510B8B5764156853F7E270B8451DB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1821. Omslag, 1691-1791"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/49D510B8B5764156853F7E270B8451DB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Omslag, 1691-1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B62CF2658DE646F89170CA969E7FCE6E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1822. 1 Pak, 1691-1791"
+        ]
+      },
+      "navDate": "1691-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B62CF2658DE646F89170CA969E7FCE6E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1 Pak, 1691-1791"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

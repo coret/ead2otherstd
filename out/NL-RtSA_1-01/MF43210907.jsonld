@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210907.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Openbare orde"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/136A4B0D21C54084A514F349730E52AF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1749. (2650) Stukken betreffende de instelling van een buurwacht te Bergschenhoek, 1692"
+        ]
+      },
+      "navDate": "1692-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/136A4B0D21C54084A514F349730E52AF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2650) Stukken betreffende de instelling van een buurwacht te Bergschenhoek, 1692"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

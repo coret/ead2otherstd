@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209802.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de ondertekening van de verklaring van afkeer van het ancien regime, 1798-1801"
+    ]
+  },
+  "navDate": "1798-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209778.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Nationaal burgerrecht en verkiezingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AFE20E18E2D946B3A900EB5EAF09ED70",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "999. Wijksgewijze alfabetische index op het vorige nr, 1798-1801"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AFE20E18E2D946B3A900EB5EAF09ED70",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Wijksgewijze alfabetische index op het vorige nr, 1798-1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/72A6B4E37A954F69B4AD0266981ED3C4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1000. Publicatie van de stad terzake de genoemde verklaring, 1798, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/72A6B4E37A954F69B4AD0266981ED3C4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicatie van de stad terzake de genoemde verklaring, 1798, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

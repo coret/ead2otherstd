@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214358.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van taxatie door schepenen van onroerend goed binnen Rotterdam in verband met de collaterale successie, op grond van de resolutie van de Staten van Holland van 1755 november 1, 1756-1811"
+    ]
+  },
+  "navDate": "1756-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214357.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Collaterale successie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2B43C611A631493A97B799846AE2FCA1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4504. 1783-1801, 1783-1801"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2B43C611A631493A97B799846AE2FCA1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1783-1801, 1783-1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

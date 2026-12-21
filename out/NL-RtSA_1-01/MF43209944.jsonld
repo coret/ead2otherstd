@@ -1,0 +1,268 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209944.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Garnizoen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verdediging, handhaving orde en veiligheid, politionele aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/24273543C60449A38DBECFDE6A2FFF34",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1100. Akte van verhuur van een huis aan de stad door François Broekhuizen ten behoeve van de commandant van het garnizoen jonker Adolf van Metkercken, 1619"
+        ]
+      },
+      "navDate": "1619-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/24273543C60449A38DBECFDE6A2FFF34",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur van een huis aan de stad door François Broekhuizen ten behoeve van de commandant van het garnizoen jonker Adolf van Metkercken, 1619"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/46674E7C1F6B437B9021B5AE252362A6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1101. Publicatie van het college van de Weth ter voorkoming van fraude bij het dienstnemen van burgers en hun kinderen bij de in de stad gelegerde militaire compagnieën, 1631"
+        ]
+      },
+      "navDate": "1631-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/46674E7C1F6B437B9021B5AE252362A6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicatie van het college van de Weth ter voorkoming van fraude bij het dienstnemen van burgers en hun kinderen bij de in de stad gelegerde militaire compagnieën, 1631"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F2652487DBA74497B48EC6F77A754029",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1102. Aantekening van de kosten van garnizoen door enkele regimenten gemaakt in mei 1750, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F2652487DBA74497B48EC6F77A754029",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekening van de kosten van garnizoen door enkele regimenten gemaakt in mei 1750, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/112D67BF872F4F7D821F149004EA59EE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1103. Akte van attestatie van de beide onderschouten over de passage door de stad van een detachement soldaten zonder permissie van het stadsbestuur, 1777"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/112D67BF872F4F7D821F149004EA59EE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie van de beide onderschouten over de passage door de stad van een detachement soldaten zonder permissie van het stadsbestuur, 1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0B4E727EE9DC4261BCAF34AE1DAE7336",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1104. Stukken betreffende het verblijf van een Nederlands garnizoen in 1786, 1786-1787"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0B4E727EE9DC4261BCAF34AE1DAE7336",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het verblijf van een Nederlands garnizoen in 1786, 1786-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D4F0176934EA45E4AF8DF89B67FB5918",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1105. Stukken betreffende het verblijf van een garnizoen van Pruisische huzaren en Hessische dragonders, 1787-1793"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D4F0176934EA45E4AF8DF89B67FB5918",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het verblijf van een garnizoen van Pruisische huzaren en Hessische dragonders, 1787-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2EBAD096F7D34D659077BF48EB209B84",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1106. Stukken betreffende het verblijf van het Franse leger te Rotterdam, 1795-1796"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2EBAD096F7D34D659077BF48EB209B84",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het verblijf van het Franse leger te Rotterdam, 1795-1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/85AC6083521E4A318DBE1946728A2007",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1107. Orders voor het Hollandse garnizoen binnen de stad, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/85AC6083521E4A318DBE1946728A2007",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Orders voor het Hollandse garnizoen binnen de stad, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/651E52C6C0E44C379FB5EC3DA82C6102",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1108. Rekening door O. Verhellouw, serviesmeester, van de serviesgelden uitgekeerd aan ingekwartierde militairen, 1787-1798"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/651E52C6C0E44C379FB5EC3DA82C6102",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening door O. Verhellouw, serviesmeester, van de serviesgelden uitgekeerd aan ingekwartierde militairen, 1787-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/11B1604FCC1D41CCB01DD3D7AD18B7DC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1109. Akte van verhuur door N.J. Storm van 's-Gravezande aan de stad van twee pakhuiszolders aan de Bierhaven voor de berging van militaire goederen, 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/11B1604FCC1D41CCB01DD3D7AD18B7DC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verhuur door N.J. Storm van 's-Gravezande aan de stad van twee pakhuiszolders aan de Bierhaven voor de berging van militaire goederen, 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

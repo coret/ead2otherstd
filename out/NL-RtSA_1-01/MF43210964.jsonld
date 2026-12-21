@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210964.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de rentmeesters van de heerlijkheid Katendrecht, 1720-1861"
+    ]
+  },
+  "navDate": "1720-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210963.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bestuur"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E6CEBF63D8B487B814849002AA0ADFB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1785. 1720, 1724-1742, gewaarmerkt afschrift van de secretaris-rentmeester, 1720-1742"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E6CEBF63D8B487B814849002AA0ADFB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1720, 1724-1742, gewaarmerkt afschrift van de secretaris-rentmeester, 1720-1742"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/835B046793EE4670AD67007D4B51C490",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1786. 1743-1762, , gewaarmerkt afschrift van de secretaris-rentmeester, 1743-1762"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/835B046793EE4670AD67007D4B51C490",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1743-1762, , gewaarmerkt afschrift van de secretaris-rentmeester, 1743-1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0DAF7A23AF53440B9385DCE3A5DA2366",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1787. 1763-1782, , gewaarmerkt afschrift van de secretaris-rentmeester, 1763-1782"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0DAF7A23AF53440B9385DCE3A5DA2366",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1763-1782, , gewaarmerkt afschrift van de secretaris-rentmeester, 1763-1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9E97B7B83FE84D0BBA5059E3B58EAC79",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1788. 1783-1824, vanaf 1811 grossen, 1783-1824"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9E97B7B83FE84D0BBA5059E3B58EAC79",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1783-1824, vanaf 1811 grossen, 1783-1824"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CE1BF8DC23EE4CF48E0ABBE5CC08AC24",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1789. 1825-1857, 1861, grossen, 1825-1861"
+        ]
+      },
+      "navDate": "1825-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CE1BF8DC23EE4CF48E0ABBE5CC08AC24",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1825-1857, 1861, grossen, 1825-1861"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209965.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kohieren van de belasting ter dekking van de onkosten voor het onderhoud van de Garde soldée, 1812-1813"
+    ]
+  },
+  "navDate": "1812-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209958.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schutterij en garde soldée"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7676DD5A8FA24FCC863E9A347450D595",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1137. Kohier 1812/13, Franstalig, 1812"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7676DD5A8FA24FCC863E9A347450D595",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kohier 1812/13, Franstalig, 1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/02523C5887C24EA0B2BE9FF601C290E6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1138. Kohier 1812, Nederlandstalig, 1812"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/02523C5887C24EA0B2BE9FF601C290E6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kohier 1812, Nederlandstalig, 1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/19E5FDA3D0CA428280698A3DD952853F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1139. Kohier 1813, Nederlandstalig, 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/19E5FDA3D0CA428280698A3DD952853F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kohier 1813, Nederlandstalig, 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

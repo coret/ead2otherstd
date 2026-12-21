@@ -1,0 +1,128 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212635.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Administratie van de rekenkamer"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212591.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212636.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemene zaken"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212684.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Jaarrekeningen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213207.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Boekhouding"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213288.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Leningen en subsidies verstrekt aan en door de stad"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213388.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke accijnzen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213600.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke retributies en heffingen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213816.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Gemene landsbelastingen, beschreven middelen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214015.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Generaliteitsmiddelen en rijksbelastingen, 1805"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z"
+    }
+  ]
+}

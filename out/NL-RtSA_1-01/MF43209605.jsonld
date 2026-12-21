@@ -1,0 +1,398 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209605.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken uitsluitend dan wel voornamelijk ambtenaren van de stad betreffende"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209537.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Betrekkingen, ambtenaren en huishoudelijke zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209606.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met instructies voor stedelijke ambtenaren, 1602-1713"
+        ]
+      },
+      "navDate": "1602-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0D68F8E2C194458B91C399AF27BDEBFA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "860. Instructies voor stedelijke officieren en ambtenaren met bijgevoegde lijsten van salarissen en emolumenten, ca. 1775, afschriften en gedrukte exemplaren, gebundeld, genummerd en van inhoudsopgave voorzien, ca. 1775"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0D68F8E2C194458B91C399AF27BDEBFA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructies voor stedelijke officieren en ambtenaren met bijgevoegde lijsten van salarissen en emolumenten, ca. 1775, afschriften en gedrukte exemplaren, gebundeld, genummerd en van inhoudsopgave voorzien, ca. 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9C1A0C374A304781A5D3906F4E538A33",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "861. Concept instructies, genummerd 30-65a, incompleet, met toegevoegd ongenummerde instructies uit dezelfde periode, 2de helft 18de eeuw, begin 19de eeuw, 2de helft 18de eeuw, begin 19de eeuw"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9C1A0C374A304781A5D3906F4E538A33",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concept instructies, genummerd 30-65a, incompleet, met toegevoegd ongenummerde instructies uit dezelfde periode, 2de helft 18de eeuw, begin 19de eeuw, 2de helft 18de eeuw, begin 19de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/394AE76C3052467C8A8B1531D5B4689F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "862. Stukken betreffende de aanstelling, werkzaamheden en bezoldiging van de stadssecretarissen, 1739-1810"
+        ]
+      },
+      "navDate": "1739-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/394AE76C3052467C8A8B1531D5B4689F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de aanstelling, werkzaamheden en bezoldiging van de stadssecretarissen, 1739-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C24DA1C1B823488F9BF0BAE0A5F7370A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "863. Lijst met alle sinds 1618 gefungeerd hebbende pensionarissen en secretarissen, zowel van de secretarie als van andere bestuurslichamen, 1755"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C24DA1C1B823488F9BF0BAE0A5F7370A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst met alle sinds 1618 gefungeerd hebbende pensionarissen en secretarissen, zowel van de secretarie als van andere bestuurslichamen, 1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209609.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de procedures tussen Maria van Reigersbergen, weduwe Hugo de Groot, met haar kinderen enerzijds, en de stad anderzijds over de pretenties, voortvloeiend uit het ontslag van de Groot als pensionaris in 1618, gevoerd voor het Hof en de Hoge Raad te 's Gravenhage; en tussen de Staten van Holland enerzijds en de stad anderzijds in dezelfde zaak voor dezelfde hoven; 1649-1662, 1613-1618"
+        ]
+      },
+      "navDate": "1613-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/925C3EFF74F548FBBB41C774BE021B47",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "867. Declaratie van mr. Pieter de Groot over hem nog toekomend salaris als pensionaris van Rotterdam van 1672, afschrift, 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/925C3EFF74F548FBBB41C774BE021B47",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Declaratie van mr. Pieter de Groot over hem nog toekomend salaris als pensionaris van Rotterdam van 1672, afschrift, 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CDEFA2DCDD234101A254E4C6538D1CE7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "868. Stukken betreffende de ontslagaanvrage van de pensionaris mr. Gerard Meerman, 1766"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CDEFA2DCDD234101A254E4C6538D1CE7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de ontslagaanvrage van de pensionaris mr. Gerard Meerman, 1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1594C3F1C1DF4543A01E796D653EA9FE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "869. Stukken betreffende de werkzaamheden en de bezoldiging van de substituut- secretarissen en klerken, 1708-1807"
+        ]
+      },
+      "navDate": "1708-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1594C3F1C1DF4543A01E796D653EA9FE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de werkzaamheden en de bezoldiging van de substituut- secretarissen en klerken, 1708-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BD08474E576F49128447B06BB99CFFA2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "870. Concept-instructie voor de kamerbewaarder van burgemeesteren en vroedschappen, met lijst van emolumenten, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BD08474E576F49128447B06BB99CFFA2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concept-instructie voor de kamerbewaarder van burgemeesteren en vroedschappen, met lijst van emolumenten, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/17AEA31E3BFC41A89E07C3F5B537FD32",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "871. Instructies voor de thesaurier extra-ordinaris, 1626-1631"
+        ]
+      },
+      "navDate": "1626-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/17AEA31E3BFC41A89E07C3F5B537FD32",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructies voor de thesaurier extra-ordinaris, 1626-1631"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/276211CB630141198474038911065EC0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "872. Stukken betreffende de werkzaamheden van de hellebaardiers, 1753-1789"
+        ]
+      },
+      "navDate": "1753-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/276211CB630141198474038911065EC0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de werkzaamheden van de hellebaardiers, 1753-1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/75E555BEAFA6402F8AA50B71C1D78659",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "873. Akten op zegel overgelegd door de hellebaardiers voor het in 1810 verdiende salaris met emolumenten, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/75E555BEAFA6402F8AA50B71C1D78659",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten op zegel overgelegd door de hellebaardiers voor het in 1810 verdiende salaris met emolumenten, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/72030B97A0504257902B67F1AF857F9C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "874. Akten van aanstelling van de aanplakkers van publicaties en advertenties, 1669 en 1789 in gewaarmerkte afschriften van 1742 en 1798, en 1806 in origineel"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/72030B97A0504257902B67F1AF857F9C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van aanstelling van de aanplakkers van publicaties en advertenties, 1669 en 1789 in gewaarmerkte afschriften van 1742 en 1798, en 1806 in origineel"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F6AF939C1044E19A09707830E2C1585",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "875. Instructie voor de kastelein van het stadhuis, 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F6AF939C1044E19A09707830E2C1585",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructie voor de kastelein van het stadhuis, 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F48008B126C14E35B36FCE37A194DB34",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "876. Reglement van een weduwenfonds voor stedelijke ambtenaren, met aanbiedingsbrief aan de burgemeester, 1809"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F48008B126C14E35B36FCE37A194DB34",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement van een weduwenfonds voor stedelijke ambtenaren, met aanbiedingsbrief aan de burgemeester, 1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F63E470FD954F90BCA87274BBF24E22",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "877. Contract tussen de stad en Daniel Koene, essayeur van de Munt te Dordrecht voor het maken van stempels en het slaan van 4000 vroedschapspenningen, 1705"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F63E470FD954F90BCA87274BBF24E22",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en Daniel Koene, essayeur van de Munt te Dordrecht voor het maken van stempels en het slaan van 4000 vroedschapspenningen, 1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

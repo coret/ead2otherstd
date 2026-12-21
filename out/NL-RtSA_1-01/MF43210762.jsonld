@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210762.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Droogmaking"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210748.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Benthuizen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/489594D4355E48D4832E29788A2BABA3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1652. Akten houdende overeenkomst tussen het ambachtsbestuur van Benthuizen en Pieter Gerrit Verbeek c.s. onder goedkeuring van Rotterdam, voor het droogmaken van de Noordpias en andere bijgelegen plassen, 1724"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/489594D4355E48D4832E29788A2BABA3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten houdende overeenkomst tussen het ambachtsbestuur van Benthuizen en Pieter Gerrit Verbeek c.s. onder goedkeuring van Rotterdam, voor het droogmaken van de Noordpias en andere bijgelegen plassen, 1724"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0DEDE5B13F3B4F4897CA175B5244FF72",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1653. Stukken betreffende de droogmaking van de Noordpias onder Hazerswoude, Benthuizen, Noord-Waddinxveen, Hoogeveen, Zoeterwoude en Benthoorn, 1757-1765, met afschriften van stukken uit 1759, 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0DEDE5B13F3B4F4897CA175B5244FF72",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de droogmaking van de Noordpias onder Hazerswoude, Benthuizen, Noord-Waddinxveen, Hoogeveen, Zoeterwoude en Benthoorn, 1757-1765, met afschriften van stukken uit 1759, 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/27291A435B1F43E083B279D2AB420E3E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1654. Stukken betreffende verhuur van drooggevallen gronden, 1765-1780"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/27291A435B1F43E083B279D2AB420E3E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende verhuur van drooggevallen gronden, 1765-1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/328D6FB2CFB345C889B5AC5F202321C1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1655. Jaarrekeningen van de droogmaking 'De Noordpias' voor wat betreft het aandeel van Benthuizen door schout en ambachtsbewaarders van dit dorp, 1759-1792"
+        ]
+      },
+      "navDate": "1759-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/328D6FB2CFB345C889B5AC5F202321C1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Jaarrekeningen van de droogmaking 'De Noordpias' voor wat betreft het aandeel van Benthuizen door schout en ambachtsbewaarders van dit dorp, 1759-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A06A79AB5FE744BF95339CBB3589137D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1656. Akten van machtiging op personen voor het afhoren van de droogmakingsrekeningen voor burgemeesteren van Rotterdam, 1777-1782"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A06A79AB5FE744BF95339CBB3589137D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van machtiging op personen voor het afhoren van de droogmakingsrekeningen voor burgemeesteren van Rotterdam, 1777-1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0226BEB1858D476EA3AB46102D6783F4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1657. Stukken betreffende de schuld van Benthuizen aan Rotterdam vanwege de gelden geleend voor de droogmaking van 1759, 1773-1826"
+        ]
+      },
+      "navDate": "1773-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0226BEB1858D476EA3AB46102D6783F4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de schuld van Benthuizen aan Rotterdam vanwege de gelden geleend voor de droogmaking van 1759, 1773-1826"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

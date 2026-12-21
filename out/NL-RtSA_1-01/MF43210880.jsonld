@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210880.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(2631-2634) Rekeningen van de administrerend kerkmeester van de kerk van Hillegersberg over 1683/1684, 1713-1793"
+    ]
+  },
+  "navDate": "1713-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210861.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D5CACA7D45224A1DA6B45F201820E9F9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1727. 1683/1684-1732/1733, 1683-1733"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D5CACA7D45224A1DA6B45F201820E9F9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1683/1684-1732/1733, 1683-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DC2CA58DDEAA4AB99CC2AA9C91363456",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1728. 1733/1734-1754/1755, 1733-1755"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DC2CA58DDEAA4AB99CC2AA9C91363456",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1733/1734-1754/1755, 1733-1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4F4C85DB17D444E1A9DED1C668142AD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1729. 1755/1756-1774/1775, 1755-1775"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4F4C85DB17D444E1A9DED1C668142AD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1755/1756-1774/1775, 1755-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B0F554ABFA474CB3A02901DE60F03706",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1730. 1775/1776-1792/1793, 1775-1793"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B0F554ABFA474CB3A02901DE60F03706",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1775/1776-1792/1793, 1775-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

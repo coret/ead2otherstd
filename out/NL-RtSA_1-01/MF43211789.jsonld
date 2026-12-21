@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211789.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Goederenvervoer over de weg (wagenveren)"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211786.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Goederenvervoer"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BF259A9AF1FD483C8FE8F73B91DE2131",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2412. Ordonnanties van het wagenveer op Dordrecht, 1644-1805"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BF259A9AF1FD483C8FE8F73B91DE2131",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnanties van het wagenveer op Dordrecht, 1644-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/18CFACFE47EA4242B0F7415D462BE547",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2413. Stukken betreffende het (post)wagenveer op Gouda, 1759-1782"
+        ]
+      },
+      "navDate": "1759-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/18CFACFE47EA4242B0F7415D462BE547",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het (post)wagenveer op Gouda, 1759-1782"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/19DFC55655084DBAB68000DCE5551C7D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2414. Stukken betreffende de oprichting van en organisatie van een wagenveer op Nijmegen, 1791-1794"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/19DFC55655084DBAB68000DCE5551C7D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de oprichting van en organisatie van een wagenveer op Nijmegen, 1791-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/450D4E6B7BA044ACABA2CF82C6EA9DE5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2415. Ordonnantie van Schiedam voor het wagenveer met Rotterdam (1683) on-gewaarmerkt afschrift, 1683"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/450D4E6B7BA044ACABA2CF82C6EA9DE5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnantie van Schiedam voor het wagenveer met Rotterdam (1683) on-gewaarmerkt afschrift, 1683"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73D2CCE2170E4A848985A69C5C9ED3F7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2416. Stukken betreffende de aanvragen van particulieren bij de Staten van Holland om geoctrooieerd te worden voor een vaste postwagenverbinding tussen Katendrecht en Antwerpen, 1723-1725"
+        ]
+      },
+      "navDate": "1723-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73D2CCE2170E4A848985A69C5C9ED3F7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de aanvragen van particulieren bij de Staten van Holland om geoctrooieerd te worden voor een vaste postwagenverbinding tussen Katendrecht en Antwerpen, 1723-1725"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/68E9BF3F65B741FFB468B6F8514E381B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2417. Dossier van het geschil rond het wagenveer te Katendrecht gebracht voor burgemeesteren van Rotterdam, 1763-1789"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/68E9BF3F65B741FFB468B6F8514E381B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van het geschil rond het wagenveer te Katendrecht gebracht voor burgemeesteren van Rotterdam, 1763-1789"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9CB75268D1964878BA13C18860858D4A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2418. Stukken betreffende het tarief van het wagenveer te Katendrecht, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9CB75268D1964878BA13C18860858D4A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het tarief van het wagenveer te Katendrecht, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

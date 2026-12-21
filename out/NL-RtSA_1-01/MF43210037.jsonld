@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210037.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken door de secretarissen niet in de voorgaande serie opgenomen, hoewel daarop betrekking hebbend, 1784-1786"
+    ]
+  },
+  "navDate": "1784-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210015.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De patriottentijd"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A940084F5FC6410BAA76440EC4B79FD1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1175. 1784/85, 1784"
+        ]
+      },
+      "navDate": "1784-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A940084F5FC6410BAA76440EC4B79FD1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1784/85, 1784"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/057F4B2493B64CC49C71E4749E728187",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1176. 1785/86, 1785"
+        ]
+      },
+      "navDate": "1785-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/057F4B2493B64CC49C71E4749E728187",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1785/86, 1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

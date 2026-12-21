@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211745.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten waarbij Jacob Lenerts Jonck de vrije doorvaart van en naar Rotterdam toestaat door zijn bezit bij de Donderdam, 1631-1650"
+    ]
+  },
+  "navDate": "1631-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211744.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart van de Rotte over de Donderdam door Waddinxveen naar de Gouwe"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B14A39C152AE443FB7E4B497F7721F1F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2383. Geliasseerde afschriften van beide akten, ca. 1650, 1650"
+        ]
+      },
+      "navDate": "1650-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B14A39C152AE443FB7E4B497F7721F1F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Geliasseerde afschriften van beide akten, ca. 1650, 1650"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

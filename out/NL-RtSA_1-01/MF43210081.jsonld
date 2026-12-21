@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210081.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Toezicht op vreemdelingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verdediging, handhaving orde en veiligheid, politionele aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2F59FA89E3884431B6F17D494C67CF2E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1207. Stukken betreffende het toezicht op William Witcomb en de Schotse luitenant Calder, 1788"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2F59FA89E3884431B6F17D494C67CF2E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het toezicht op William Witcomb en de Schotse luitenant Calder, 1788"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8BE028C4D7364650AC2DE66FB0DA1BA1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1208. Stukken betreffende de registratie en admissie van emigranten hier te lande in het algemeen en te Rotterdam in het bijzonder, 1792-1794"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8BE028C4D7364650AC2DE66FB0DA1BA1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de registratie en admissie van emigranten hier te lande in het algemeen en te Rotterdam in het bijzonder, 1792-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA0AE28BF73E4442B94905FAF82381E4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1209. Naamlijsten van voornamelijk Franse en Belgische emigranten, met bijlagen, 1792-1794"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA0AE28BF73E4442B94905FAF82381E4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Naamlijsten van voornamelijk Franse en Belgische emigranten, met bijlagen, 1792-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87B26A42D28646D7BF889E0CC4268FE0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1210. Attesten van de zogenaamde Franse commissarissen, afgegeven voor emigranten met het oog op de stedelijke verblijfsvergunningen, en akten houdende voorlopige admissie, met aantekeningen in dorso over het vertrek van betrokkenen, 1793-1794"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87B26A42D28646D7BF889E0CC4268FE0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Attesten van de zogenaamde Franse commissarissen, afgegeven voor emigranten met het oog op de stedelijke verblijfsvergunningen, en akten houdende voorlopige admissie, met aantekeningen in dorso over het vertrek van betrokkenen, 1793-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A8249DF7502749C48697EA6BD77C3E60",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1211. Publicaties van het gewestelijk bestuur over het verblijf van Franse emigranten en andere vreemdelingen in ons land, 1794-1795"
+        ]
+      },
+      "navDate": "1794-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A8249DF7502749C48697EA6BD77C3E60",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicaties van het gewestelijk bestuur over het verblijf van Franse emigranten en andere vreemdelingen in ons land, 1794-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/901E3D08D6A14AB39075F0294D791816",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1212. Register van doorreizende vreemdelingen, samengesteld naar de opgaven van de logementhouders, 1794-1795"
+        ]
+      },
+      "navDate": "1794-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/901E3D08D6A14AB39075F0294D791816",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van doorreizende vreemdelingen, samengesteld naar de opgaven van de logementhouders, 1794-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E4B563F45027484C83F8C57572F01091",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1213. Verklaringen van rondreizende kramers, op grond van de publicatie van het uitvoerend bewind d.d. 1799 augustus 16, dat zij hun domicilie te Rotterdam hebben, 1799-1802"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E4B563F45027484C83F8C57572F01091",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verklaringen van rondreizende kramers, op grond van de publicatie van het uitvoerend bewind d.d. 1799 augustus 16, dat zij hun domicilie te Rotterdam hebben, 1799-1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

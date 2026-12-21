@@ -1,0 +1,132 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210773.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Financiële administratie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210748.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Benthuizen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210774.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de verpondingen, het morgengeld en de binnenlandse kosten van Benthuizen, 1703-1791"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5154C8507BFA436E8F64FAF82FD2EA6E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1662. Rekeningen van de steek of personele omslag, 1702-1708"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5154C8507BFA436E8F64FAF82FD2EA6E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van de steek of personele omslag, 1702-1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F09E4398982846B3BA9C14ACB58D99F0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1663. Rekeningen van het lastgeld van de turf, 1702-1734"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F09E4398982846B3BA9C14ACB58D99F0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van het lastgeld van de turf, 1702-1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210779.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de kerkmeesters, 1706-1792"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210782.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de armmeesters, 1704-1792"
+        ]
+      },
+      "navDate": "1704-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210785.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de heerlijke rechten te Benthuizen, 1714-1852"
+        ]
+      },
+      "navDate": "1714-01-01T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208841.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bijlagen bij de voorgaande serie resoluties, 1795-1808"
+    ]
+  },
+  "navDate": "1795-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208795.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De op de vroedschap gevolgde colleges, 1795-1813"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9AEBA20E9E674038B20AAAD7CDD2B665",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "228. 1795 januari-maart 4, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9AEBA20E9E674038B20AAAD7CDD2B665",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795 januari-maart 4, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BCA6CF2AB97E4CE5B3A1A0E49C8C99E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "229. 1795 maart 4-december, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BCA6CF2AB97E4CE5B3A1A0E49C8C99E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795 maart 4-december, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7C7E56C10C4C4489B2773A027D11EB56",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "231. 1797 februari-november 6, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7C7E56C10C4C4489B2773A027D11EB56",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1797 februari-november 6, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/356D36800B6B49A1AD95176565F14D5F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "234. 1800, 1800"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/356D36800B6B49A1AD95176565F14D5F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1800, 1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/965F7300A5F14915A6526DC48389A597",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "236. 1802, 1802"
+        ]
+      },
+      "navDate": "1802-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/965F7300A5F14915A6526DC48389A597",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1802, 1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/926220C25444452E8BB455840E8399B7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "238. 1805-1806, 1805-1806"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/926220C25444452E8BB455840E8399B7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1805-1806, 1805-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/23C5670030784678AECE1CEE49DB00BF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "239. 1807-1808 juni, 1807-1808"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/23C5670030784678AECE1CEE49DB00BF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1807-1808 juni, 1807-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

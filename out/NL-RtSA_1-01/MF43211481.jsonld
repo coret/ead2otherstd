@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211481.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende het proces in diverse instanties voor het Hof en de Hoge Raad gevoerd over het stapelrecht tussen Dordrecht en Rotterdam (1299-1588), 1618-1624"
+    ]
+  },
+  "navDate": "1618-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211465.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De Dordtse stapel- en marktrechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EB6BBCD9DA734DE7AE30F55D77B32EAF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2175. 1618-1624, 1618-1624"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EB6BBCD9DA734DE7AE30F55D77B32EAF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1618-1624, 1618-1624"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C1FAA627C7A74CFF92982DE18568BCAC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2176. 1619-1624, 1619-1624"
+        ]
+      },
+      "navDate": "1619-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C1FAA627C7A74CFF92982DE18568BCAC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1619-1624, 1619-1624"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

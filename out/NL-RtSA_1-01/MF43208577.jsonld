@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208577.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Privileges van algemene aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208576.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E58ED507B17F4FD9B99111AC6C0F3623",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1. Akte houdende verlening van een nader omschreven stadsrecht aan de poorters van Rotterdam door graaf Willem IV, 1340"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E58ED507B17F4FD9B99111AC6C0F3623",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende verlening van een nader omschreven stadsrecht aan de poorters van Rotterdam door graaf Willem IV, 1340"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F4A0E5A23FAF46739C72FE0D0498CCE5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "13. Akte houdende verlening van een nieuw stadswapen door keizer Napoleon I, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F4A0E5A23FAF46739C72FE0D0498CCE5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende verlening van een nieuw stadswapen door keizer Napoleon I, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208804.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De raad der gemeente"
+    ]
+  },
+  "navDate": "1795-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208796.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van provisionele wethouders en raden, de raad en de municipaliteit, 1795-1808"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/14D4B3147D8E4756A12F73EB0B1C2F09",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "194. 1796 mei juli, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/14D4B3147D8E4756A12F73EB0B1C2F09",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1796 mei juli, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/53C36FA17CE34DE498939F665EE369FD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "195. 1796 augustus oktober, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/53C36FA17CE34DE498939F665EE369FD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1796 augustus oktober, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DA106CF5C7F1498D9A8D72CAD6789AA7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "196. 1796 november 1797 januari, 1796-1797"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DA106CF5C7F1498D9A8D72CAD6789AA7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1796 november 1797 januari, 1796-1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AEC80634811C4A25A5E0261FE7822584",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "197. 1797 februari april, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AEC80634811C4A25A5E0261FE7822584",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1797 februari april, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/63F1C2511E354046922969E8D9A0DC73",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "198. 1797 mei juli, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/63F1C2511E354046922969E8D9A0DC73",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1797 mei juli, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/35CF1BC3280E41CE8139444207A4B252",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "199. 1797 augustus november 6, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/35CF1BC3280E41CE8139444207A4B252",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1797 augustus november 6, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CC4961B0E9E347CAB2578EE27CB764B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "200. 1797 november 6 1798 maart 16, 1797-1798"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CC4961B0E9E347CAB2578EE27CB764B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1797 november 6 1798 maart 16, 1797-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

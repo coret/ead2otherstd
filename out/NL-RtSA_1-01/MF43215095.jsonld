@@ -1,0 +1,80 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215095.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen gedeelte"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215094.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inventaris"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215096.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers 'van d'Resolutien, Uijtspraeke en Gewijsden bij en Handelingen gepasseert voor d'Edele Heeren Commissarissen van de Bank van Leeninge deser Stad Rotterdam', 1669-1905"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A3931135074E4F38BF64B8413978A2C6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5104. Uittreksels uit en opgaven van de resoluties van de vroedschap betreffende de Lombarden en de leenbank, 1537-1728"
+        ]
+      },
+      "navDate": "1537-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A3931135074E4F38BF64B8413978A2C6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Uittreksels uit en opgaven van de resoluties van de vroedschap betreffende de Lombarden en de leenbank, 1537-1728"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

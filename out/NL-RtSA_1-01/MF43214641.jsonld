@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214641.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Personeel en organisatie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214625.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van bijzondere aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9F6736A670B94591BF1ED0255BC16A98",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4739. Aantekeningen uit de resolutiën van de Vroedschap betreffende de klokkenist- klokkeluider (later opwinder der uurwerken), 1576-1715"
+        ]
+      },
+      "navDate": "1576-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9F6736A670B94591BF1ED0255BC16A98",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen uit de resolutiën van de Vroedschap betreffende de klokkenist- klokkeluider (later opwinder der uurwerken), 1576-1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D3309B2D659F4264897648AD857AD5E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4740. Register van ambtelijke en persoonlijke gegevens betreffende de stadswerklieden, 1770-1829"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D3309B2D659F4264897648AD857AD5E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van ambtelijke en persoonlijke gegevens betreffende de stadswerklieden, 1770-1829"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

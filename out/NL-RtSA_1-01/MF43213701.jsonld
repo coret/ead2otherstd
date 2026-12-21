@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213701.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Zeetijdingengeld"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213601.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Retributies"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/54553C76F35447679B215CE918815D01",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3971. Memoriaal van de zeetijdingen, afkomstig van de secretaris van de rekenkamer, 1715-1743"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/54553C76F35447679B215CE918815D01",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memoriaal van de zeetijdingen, afkomstig van de secretaris van de rekenkamer, 1715-1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/07274731DEE04BF090843C54EFF41030",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3972. Afrekeningen van de commies ter admiraliteit op de Maze, belast met de inning van de gelden geheven ten behoeve van de zeetijdingen, 1716-1810"
+        ]
+      },
+      "navDate": "1716-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/07274731DEE04BF090843C54EFF41030",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Afrekeningen van de commies ter admiraliteit op de Maze, belast met de inning van de gelden geheven ten behoeve van de zeetijdingen, 1716-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211910.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van verstrekte zeebrieven, 1744-1873"
+    ]
+  },
+  "navDate": "1744-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211909.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C4BDA1D6578342CBB078042AB0EC9671",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2517. 1744-1756, 1744-1756"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C4BDA1D6578342CBB078042AB0EC9671",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1744-1756, 1744-1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C2D292A52029435190B816100C05F415",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2518. 1756-1762, 1756-1762"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C2D292A52029435190B816100C05F415",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1756-1762, 1756-1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ECAF99FEE6144E708A898143C52F867A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2519. 1762-1792, 1762-1792"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ECAF99FEE6144E708A898143C52F867A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1762-1792, 1762-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FD992F88D7494513A0C2874379B0D86E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2520. 1793-1873, 1793-1873"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FD992F88D7494513A0C2874379B0D86E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1793-1873, 1793-1873"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

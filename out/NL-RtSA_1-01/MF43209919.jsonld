@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209919.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers van ter secretarie geregistreerde huwelijkse voorwaarden respectievelijk op grond van het plakaat van de Staten van Holland d.d. 1624 juli 30 en van de artikelen 93-98 van het wetboek Napoleon ingericht voor het koninkrijk Holland, 1625-1811"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209918.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Naturalisatie en diversen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F9D0876B8D154277808C9C4B642DBB9B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1093. 1625-1705, 1625-1705"
+        ]
+      },
+      "navDate": "1625-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F9D0876B8D154277808C9C4B642DBB9B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1625-1705, 1625-1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8E0C963D80BF4F01AD7F160708A9AC3A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1094. 1809-1811, 1809-1811"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8E0C963D80BF4F01AD7F160708A9AC3A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1809-1811, 1809-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

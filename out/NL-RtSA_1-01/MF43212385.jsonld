@@ -1,0 +1,108 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212385.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Periode van de Staten en opvolgende besturen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212367.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Landszaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212386.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemene stukken"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212514.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Politieke zaken"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212523.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële en economische zaken"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212539.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Militaire zaken"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212556.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Relaties met de Verenigde Oost- en Westindische Compagnie"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212561.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Relaties met binnen- en buitenlandse vorsten voornamelijk van ceremoniële aard"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

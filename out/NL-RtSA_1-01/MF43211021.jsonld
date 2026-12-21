@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211021.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kohieren van de verpondingen van het (voormalige) ambacht Cool, 1735-1811"
+    ]
+  },
+  "navDate": "1735-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211011.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C9CBB369EA554DD384CCCC112DFA2FCA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1823. 1735, kort bijgehouden, 1735"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C9CBB369EA554DD384CCCC112DFA2FCA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1735, kort bijgehouden, 1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1CB89B4D78F54A23995867B23D0B406B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1825. ca. 1811, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1CB89B4D78F54A23995867B23D0B406B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "ca. 1811, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

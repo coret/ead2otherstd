@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213930.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de 100ste en 200ste penning op de ambten door de stad aan het gemene land gedaan, 1728-1802"
+    ]
+  },
+  "navDate": "1728-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213915.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De 100ste en 200ste penning op de ambten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D04D90AE64D54DD888D94DF7AF17CBE7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4160. 1752-1763, 1752-1763"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D04D90AE64D54DD888D94DF7AF17CBE7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1752-1763, 1752-1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/628F63E39698490B93BCB6D587C7A0D2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4162. 1776-1787, 1776-1787"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/628F63E39698490B93BCB6D587C7A0D2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1776-1787, 1776-1787"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A38C236AA05848BDAEA017145521D5B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4163. 1788-1794, 1788-1794"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A38C236AA05848BDAEA017145521D5B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1788-1794, 1788-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4C02EA38AB0445F0A1FC19B13B500FD1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4164. 1795-1802, 1795-1802"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4C02EA38AB0445F0A1FC19B13B500FD1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795-1802, 1795-1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

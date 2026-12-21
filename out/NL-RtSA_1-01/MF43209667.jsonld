@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209667.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken dienende ter staving van de bevoegdheden van de stad in Overschie van 1454-1622, 1621-1622"
+    ]
+  },
+  "navDate": "1621-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209662.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1B7F30DB911F48CEB01D5BFB4EC807B7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "906. Stukken betreffende criminele bevoegdheden van 1537-1601, afschriften 1622, 'Aktens possessoir in 't crimineel', 1537-1622"
+        ]
+      },
+      "navDate": "1537-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1B7F30DB911F48CEB01D5BFB4EC807B7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende criminele bevoegdheden van 1537-1601, afschriften 1622, 'Aktens possessoir in 't crimineel', 1537-1622"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D036ACA40E49451CBCD4F4DA18A75584",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "907. Stukken betreffende civiele bevoegdheden van 1454-1622, afschriften 1621/22, 'Aktens possessoir in 't civil', 1454-1622"
+        ]
+      },
+      "navDate": "1454-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D036ACA40E49451CBCD4F4DA18A75584",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende civiele bevoegdheden van 1454-1622, afschriften 1621/22, 'Aktens possessoir in 't civil', 1454-1622"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9FCBE85A0CF64E93AFE13F4F96F50F29",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "908. Stukken betreffende de brandschouw in de Rotterdamse jurisdictie, die jaarlijks werd gehouden met de schouw te Rubroek van 1562-1622, afschriften, deels gewaarmerkt, 1622, 1562-1622"
+        ]
+      },
+      "navDate": "1562-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9FCBE85A0CF64E93AFE13F4F96F50F29",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de brandschouw in de Rotterdamse jurisdictie, die jaarlijks werd gehouden met de schouw te Rubroek van 1562-1622, afschriften, deels gewaarmerkt, 1622, 1562-1622"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

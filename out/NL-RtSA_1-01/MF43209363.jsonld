@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209363.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers met de ingekomen requesten en daarop genomen besluiten, 1778-1796"
+    ]
+  },
+  "navDate": "1778-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209245.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties, missiven en requesten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9BFAD36870A948249C6B95F73FDBB65E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "680. 1778 maart-1781 april, 1778-1781"
+        ]
+      },
+      "navDate": "1778-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9BFAD36870A948249C6B95F73FDBB65E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1778 maart-1781 april, 1778-1781"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/32897314BA9C4DB9995E7B6FDF0A3211",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "681. 1790 december-1792 november, 1790-1792"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/32897314BA9C4DB9995E7B6FDF0A3211",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1790 december-1792 november, 1790-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/38EDB973AE61487ABBE6F7DCC2D5A87B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "682. 1794 oktober-1796 oktober, 1794-1796"
+        ]
+      },
+      "navDate": "1794-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/38EDB973AE61487ABBE6F7DCC2D5A87B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1794 oktober-1796 oktober, 1794-1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

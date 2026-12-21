@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210708.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers met de benoemingen van dorpsfunctionarissen in deze heerlijkheden, 1592-1826"
+    ]
+  },
+  "navDate": "1592-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210702.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87A14608DCFD4D1A86D721D52773DAD4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1605. 1592-1671 mei 8, 1592-1671"
+        ]
+      },
+      "navDate": "1592-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87A14608DCFD4D1A86D721D52773DAD4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1592-1671 mei 8, 1592-1671"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6A94BEEBA5524C10878710A84118A56B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1606. 1671 mei 11-1728 april, 1671-1728"
+        ]
+      },
+      "navDate": "1671-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6A94BEEBA5524C10878710A84118A56B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1671 mei 11-1728 april, 1671-1728"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/45B7BE34EF294048AB03F305AFEA6BC4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1607. 1728 mei-1752 juli, 1728-1752"
+        ]
+      },
+      "navDate": "1728-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/45B7BE34EF294048AB03F305AFEA6BC4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1728 mei-1752 juli, 1728-1752"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/62775F973E1845788215CA28CF28980C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1608. 1753 april-1780 juni, 1753-1780"
+        ]
+      },
+      "navDate": "1753-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/62775F973E1845788215CA28CF28980C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1753 april-1780 juni, 1753-1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2F516418640D4F6782EF960104A0FA4A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1609. 1780 juli-1826, 1780-1826"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2F516418640D4F6782EF960104A0FA4A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1780 juli-1826, 1780-1826"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211012.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekening van het ambacht Cool, 1703-1793"
+    ]
+  },
+  "navDate": "1703-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211011.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C17DB12E60454AE3B3B1B47AB471E586",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1814. 1703/04, 1705/06-1717/18, 1719/20-1733/34, 1703-1733"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C17DB12E60454AE3B3B1B47AB471E586",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1703/04, 1705/06-1717/18, 1719/20-1733/34, 1703-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0FC62256ACAB4D4FBCA4FFD4F0BB4518",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1816. 1751/52- 1770/71, 1751-1770"
+        ]
+      },
+      "navDate": "1751-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0FC62256ACAB4D4FBCA4FFD4F0BB4518",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1751/52- 1770/71, 1751-1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1B91C0C2371641BDB26FC29FBEA097CA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1817. 1771/72-1790/91, 1771-1790"
+        ]
+      },
+      "navDate": "1771-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1B91C0C2371641BDB26FC29FBEA097CA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1771/72-1790/91, 1771-1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/191A4A2D20DB49F999F8032C0FE40BB2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1818. 1791/92-1793/94, 1791-1793"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/191A4A2D20DB49F999F8032C0FE40BB2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1791/92-1793/94, 1791-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

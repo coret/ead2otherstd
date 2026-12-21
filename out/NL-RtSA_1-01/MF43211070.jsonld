@@ -1,0 +1,112 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211070.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rentmeesters-administratie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211069.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Beheer van goederen en rechten van de ambachtsheren"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1D8E83AF4AAE441A930BE13D4861E501",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1855. Instructies voor de rentmeester en stadhouder van de lenen van het huis Kralingen (Honingen), 1721-1801"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1D8E83AF4AAE441A930BE13D4861E501",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructies voor de rentmeester en stadhouder van de lenen van het huis Kralingen (Honingen), 1721-1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211071.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de rentmeester, 1668-1811"
+        ]
+      },
+      "navDate": "1668-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CFE417850B714914AE73E965BEB9815C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1861. Rekening van de rentmeester, 1675"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CFE417850B714914AE73E965BEB9815C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekening van de rentmeester, 1675"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211077.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "'Blaffert van de incomsten van Cralingen', 1722-1810"
+        ]
+      },
+      "navDate": "1722-01-01T00:00:00Z"
+    }
+  ]
+}

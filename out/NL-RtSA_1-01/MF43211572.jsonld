@@ -1,0 +1,244 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211572.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Gedeputeerden van de Groote Visscherij en haringvaert in Holland en West-Friesland en van hetzelfde op de Maze"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211556.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Haringvisserij (Grote Visserij)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211573.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Agenda's ('punten van beschrijving') met daarop genomen resoluties van beide colleges met enkele bijlagen, 1702-1794"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211576.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met agenda's en de daarop genomen resoluties van beide colleges, 1702-1794"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/82E8342F389F4B2DB1989036B999C9F2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2249. Notulen betreffende de beëdiging van stuurlieden en bootsgezellen 'ten haringh', 1675-1683"
+        ]
+      },
+      "navDate": "1675-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/82E8342F389F4B2DB1989036B999C9F2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Notulen betreffende de beëdiging van stuurlieden en bootsgezellen 'ten haringh', 1675-1683"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A89C5A7EE0E1406F9489B172BDE7F2FE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2250. Ingekomen stukken bij burgemeesteren betreffende de 'Grote Visserij', waaronder het gedrukte reglement van de visserij en de pilotage van 1708, 1662-1796"
+        ]
+      },
+      "navDate": "1662-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A89C5A7EE0E1406F9489B172BDE7F2FE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen stukken bij burgemeesteren betreffende de 'Grote Visserij', waaronder het gedrukte reglement van de visserij en de pilotage van 1708, 1662-1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7A5CC194C0C4462F9152B9A9687647A7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2251. Ingekomen stukken bij de penningmeesters van de 'Grote Visserij' te Rotterdam, 1676-1735"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7A5CC194C0C4462F9152B9A9687647A7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen stukken bij de penningmeesters van de 'Grote Visserij' te Rotterdam, 1676-1735"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/230036C60BEC4FBB850707AE311C303A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2252. Instructie van de Gedeputeerden van de 'Grote Visserij' voor de penningmeesters in alle betrokken steden, 1578"
+        ]
+      },
+      "navDate": "1578-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/230036C60BEC4FBB850707AE311C303A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructie van de Gedeputeerden van de 'Grote Visserij' voor de penningmeesters in alle betrokken steden, 1578"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2975C9BFA3A54596B15693E64F9F3B1D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2253. Dossier van het proces voor het Hof van Holland gevoerd tussen de steden Delft, Rotterdam en Schiedam contra Den Briel en de penningmeesters van de 'Grote Visserij' aldaar over de afdracht van lastgelden, 1596"
+        ]
+      },
+      "navDate": "1596-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2975C9BFA3A54596B15693E64F9F3B1D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van het proces voor het Hof van Holland gevoerd tussen de steden Delft, Rotterdam en Schiedam contra Den Briel en de penningmeesters van de 'Grote Visserij' aldaar over de afdracht van lastgelden, 1596"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/33CE6CE63543466090673D76653170C9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2254. Reglement van de 'Grote Visserij' in Zuid-Holland, opgesteld door gedeputeerden van Delft, Rotterdam, Schiedam en Brielle, 1676-1708"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/33CE6CE63543466090673D76653170C9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Reglement van de 'Grote Visserij' in Zuid-Holland, opgesteld door gedeputeerden van Delft, Rotterdam, Schiedam en Brielle, 1676-1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5D7C82E85DFA42968429C23BBC5611DD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2255. Request van haringverkopers en haringexporteurs aan het stadsbestuur van Amsterdam, 1727"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5D7C82E85DFA42968429C23BBC5611DD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van haringverkopers en haringexporteurs aan het stadsbestuur van Amsterdam, 1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/26DC120380B14DBAB4C7CD8D61375F7F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2256. Memoriën van kooplieden te Rotterdam voor penningmeesters van de 'Grote Visserij' betreffende bescherming van het monopolie op de haringhandel der vanouds erkende steden tegen die van Vlaardingen en andere plaatsen, met desbetreffende vroedschapsresolutie, 1729-1731"
+        ]
+      },
+      "navDate": "1729-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/26DC120380B14DBAB4C7CD8D61375F7F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memoriën van kooplieden te Rotterdam voor penningmeesters van de 'Grote Visserij' betreffende bescherming van het monopolie op de haringhandel der vanouds erkende steden tegen die van Vlaardingen en andere plaatsen, met desbetreffende vroedschapsresolutie, 1729-1731"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

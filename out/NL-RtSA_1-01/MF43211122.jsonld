@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211122.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Recht van de wind"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9C3E441CFF9740F0A2F85F6DFDE87EA8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1898. Akte van uitgifte in erfpacht van de molen werf met het recht van de wind, gelegen aan de Cralingsedijk, door Gerrit van Assendelft aan Gerrit Meeuszoon, 1551-1700"
+        ]
+      },
+      "navDate": "1551-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9C3E441CFF9740F0A2F85F6DFDE87EA8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van uitgifte in erfpacht van de molen werf met het recht van de wind, gelegen aan de Cralingsedijk, door Gerrit van Assendelft aan Gerrit Meeuszoon, 1551-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DA6817A3CEEE4AABA7D414C6656FE91A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1899. Vidimus door schout en schepenen van Kralingen van een akte anno 1605 waarbij Johan van Assendelft vergunning verleent aan Pieter Gerrebrands-zoon, molenaar, om een molen te bouwen op zijn land in de Voorpolder en die te exploiteren, tegen betaling van 8 gulden per jaar, 1625, met afschrift ca. 1700 waarin tevens opgenomen afschrift van inv. nr. 1900"
+        ]
+      },
+      "navDate": "1605-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DA6817A3CEEE4AABA7D414C6656FE91A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vidimus door schout en schepenen van Kralingen van een akte anno 1605 waarbij Johan van Assendelft vergunning verleent aan Pieter Gerrebrands-zoon, molenaar, om een molen te bouwen op zijn land in de Voorpolder en die te exploiteren, tegen betaling van 8 gulden per jaar, 1625, met afschrift ca. 1700 waarin tevens opgenomen afschrift van inv. nr. 1900"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9ADD3BBA232D44D19AD2FD28F2CF4332",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1900. Akte van verpachting van het recht van de wind door Willem van Zundert als rentmeester van de ambachtsheer van Kralingen aan Jan Jacobs-zoon, molenaar, voor 8 gulden per jaar, 1643"
+        ]
+      },
+      "navDate": "1643-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9ADD3BBA232D44D19AD2FD28F2CF4332",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verpachting van het recht van de wind door Willem van Zundert als rentmeester van de ambachtsheer van Kralingen aan Jan Jacobs-zoon, molenaar, voor 8 gulden per jaar, 1643"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

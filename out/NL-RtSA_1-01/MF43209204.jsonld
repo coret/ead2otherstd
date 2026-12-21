@@ -1,0 +1,80 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209204.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Toepassing en handhaving van de stedelijke keuren en verordeningen van derden"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208897.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Dagelijks bestuur"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209205.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Plakaten en verordeningen van de Staten-Generaal, de Staten van Holland, de stad Rotterdam en verdere overheidslichamen, afgekondigd vanaf het stadhuis te Rotterdam, 1600-1813"
+        ]
+      },
+      "navDate": "1600-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4E6E7E9D928E42479912E36893E97863",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "551. Missiven van de Staten van Holland aan het College van de Weth, met aantekening van het besluit tot publicatie en tot het stellen van sancties op overtreding, en van gedane publicatie, 1723-1793"
+        ]
+      },
+      "navDate": "1723-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4E6E7E9D928E42479912E36893E97863",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven van de Staten van Holland aan het College van de Weth, met aantekening van het besluit tot publicatie en tot het stellen van sancties op overtreding, en van gedane publicatie, 1723-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

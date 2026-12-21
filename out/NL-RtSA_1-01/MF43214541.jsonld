@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214541.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "'Recueil van bijlagen bij de notulen'. Stukken welke in de vergaderingen van fabriekmeesters hebben gediend, 1688-1845"
+    ]
+  },
+  "navDate": "1688-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214482.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/514A3E43B54B4B859B05866A9E11932C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4643. 1688-1799, 1688-1799"
+        ]
+      },
+      "navDate": "1688-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/514A3E43B54B4B859B05866A9E11932C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1688-1799, 1688-1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EF63C32540B54D429509C7BE27AD05BA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4650. 1829-1838, 1829-1838"
+        ]
+      },
+      "navDate": "1829-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EF63C32540B54D429509C7BE27AD05BA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1829-1838, 1829-1838"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E731EBBCC6584B99803DEED4421F15CD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4651. 1839-1843, 1839-1843"
+        ]
+      },
+      "navDate": "1839-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E731EBBCC6584B99803DEED4421F15CD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1839-1843, 1839-1843"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4F694FCE624E446DB524D41BB0CF1928",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4652. 1838-1840, 1838-1840"
+        ]
+      },
+      "navDate": "1838-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4F694FCE624E446DB524D41BB0CF1928",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1838-1840, 1838-1840"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4DA562A7EF8D4308BE99FBD5717D33FF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4653. 1838-1845, 1838-1845"
+        ]
+      },
+      "navDate": "1838-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4DA562A7EF8D4308BE99FBD5717D33FF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1838-1845, 1838-1845"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2502A89930894E9285C35931A62E2123",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4654. 1840, 1840"
+        ]
+      },
+      "navDate": "1840-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2502A89930894E9285C35931A62E2123",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1840, 1840"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4A5BE54109154F71A1C4598894D131CF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4655. 1808-1845, 1808-1845"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4A5BE54109154F71A1C4598894D131CF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1808-1845, 1808-1845"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

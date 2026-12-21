@@ -1,0 +1,198 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211183.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Financiën"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211172.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Het bestuur van het ambacht"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/906D2F1BB2E241C18BF5120DE77FB4BB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1943. Rekeningen, 1687-1725"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/906D2F1BB2E241C18BF5120DE77FB4BB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen, 1687-1725"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211184.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van de omslag der binnenlandse kosten, 1726-1793"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/458851EF550A45779B16B5B89AC98FD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1947. Molenrekeningen, 1726-1746"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/458851EF550A45779B16B5B89AC98FD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Molenrekeningen, 1726-1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211188.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van turfmeters, 1726-1793"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211192.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van Kerkmeesteren, 1726-1793"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211196.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rekeningen van Heilige-Geestmeesteren, 1725-1793"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F1338932A0604A9A9412591E1017DE9E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1957. Rekeningen van brandmeesteren, 1732-1756"
+        ]
+      },
+      "navDate": "1732-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F1338932A0604A9A9412591E1017DE9E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van brandmeesteren, 1732-1756"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7C78DEB643254581971D4FC8FBC2FC26",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1958. Stukken betreffende het afhoren van de rekeningen en hun onderlinge verhouding daarbij, en onregelmatigheden in de financiële administratie van het ambacht, 1766"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7C78DEB643254581971D4FC8FBC2FC26",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het afhoren van de rekeningen en hun onderlinge verhouding daarbij, en onregelmatigheden in de financiële administratie van het ambacht, 1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5A961702B6EE45CDACC2E58BD8CE5927",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1960. Requesten aan de regering van Rotterdam betreffende het afkoopgeld voor verveningen en remissie voor de betaling der verponding, 1723-1758"
+        ]
+      },
+      "navDate": "1723-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5A961702B6EE45CDACC2E58BD8CE5927",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten aan de regering van Rotterdam betreffende het afkoopgeld voor verveningen en remissie voor de betaling der verponding, 1723-1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

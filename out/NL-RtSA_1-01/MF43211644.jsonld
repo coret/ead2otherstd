@@ -1,0 +1,268 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211644.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De weg naar Delft via Berkel"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211600.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Wegen en binnenvaarten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7D385338DB2140508873985AB4E1DD67",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2298. Inventaris van loket 34, 'Berkel', midden 18de eeuw"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7D385338DB2140508873985AB4E1DD67",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van loket 34, 'Berkel', midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/64078AE418F74BE0864DA84149C84EDA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2299. Stukken betreffende de overtoom in de landscheiding tussen Bleiswijk en Berkel, 1541-1601"
+        ]
+      },
+      "navDate": "1541-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/64078AE418F74BE0864DA84149C84EDA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de overtoom in de landscheiding tussen Bleiswijk en Berkel, 1541-1601"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4C4C39CD1B514153817E0BF84C80C89D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2300. Vidimus door schepenen van Rotterdam van het accoord gesloten tussen ingezetenen en dorpsbestuurders van Berkel over de vernieuwing van de kerkheul aldaar en de vrijheid van ambachtsbewaarders om vrije doorvaart te vergunnen, 1606, met een kwitantie voor Rotterdam van die ambachtsbewaarders, 1606, en met gelijktijdig afschrift van het vidimus, 1606"
+        ]
+      },
+      "navDate": "1606-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4C4C39CD1B514153817E0BF84C80C89D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vidimus door schepenen van Rotterdam van het accoord gesloten tussen ingezetenen en dorpsbestuurders van Berkel over de vernieuwing van de kerkheul aldaar en de vrijheid van ambachtsbewaarders om vrije doorvaart te vergunnen, 1606, met een kwitantie voor Rotterdam van die ambachtsbewaarders, 1606, en met gelijktijdig afschrift van het vidimus, 1606"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DA51028A9F97454186D1111EB67700B2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2301. Stukken betreffende de passage buiten de stad Delft om over de singels, 1619"
+        ]
+      },
+      "navDate": "1619-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DA51028A9F97454186D1111EB67700B2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de passage buiten de stad Delft om over de singels, 1619"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6D382BA9B88649EEB61A62623732D970",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2302. Stukken betreffende een woning met landerijen gelegen onder Hillegersberg aan de Berkelse zijde bij de landscheiding tussen Schieland en Delfland, in 1621 gekocht door Rotterdam van Claes Jansz. Versijden en in 1628 verkocht aan Jacob Jansz. Edelman, met de bepaling dat een perceel aan de Berkelse zijde eigendom blijft van de stad onder vruchtgebruik van de koper, 1565-1628"
+        ]
+      },
+      "navDate": "1565-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6D382BA9B88649EEB61A62623732D970",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een woning met landerijen gelegen onder Hillegersberg aan de Berkelse zijde bij de landscheiding tussen Schieland en Delfland, in 1621 gekocht door Rotterdam van Claes Jansz. Versijden en in 1628 verkocht aan Jacob Jansz. Edelman, met de bepaling dat een perceel aan de Berkelse zijde eigendom blijft van de stad onder vruchtgebruik van de koper, 1565-1628"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DF06C8D987BE4D22A2C428C5BE507FA0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2304. Consent van de hoogheemraden van Schieland voor de vernieuwing van de overtocht over de landscheiding tussen Schieland en Delfland bij Berkel, 1658-1659"
+        ]
+      },
+      "navDate": "1658-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DF06C8D987BE4D22A2C428C5BE507FA0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Consent van de hoogheemraden van Schieland voor de vernieuwing van de overtocht over de landscheiding tussen Schieland en Delfland bij Berkel, 1658-1659"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/70AE49B36C804002802F443AE5E46984",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2305. Contract tussen de stad en Johan van der Hoeven als ambachtsheer van Berkel en Rodenrijs over gebruik en onderhoud van de weg van Bergschenhoek door het dorp van Berkel, 1715"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/70AE49B36C804002802F443AE5E46984",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en Johan van der Hoeven als ambachtsheer van Berkel en Rodenrijs over gebruik en onderhoud van de weg van Bergschenhoek door het dorp van Berkel, 1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7936EC5F3BC642BF979C06A4243E88E8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2306. Contract tussen de stad en het dorpsbestuur van Berkel over het onderhoud van de windas op de landscheiding, 1715"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7936EC5F3BC642BF979C06A4243E88E8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en het dorpsbestuur van Berkel over het onderhoud van de windas op de landscheiding, 1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/03177DC728604E82AA192864546E9649",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2307. Verslagen van de inspectie van trekschuiten met hun paarden op de route naar Delft, 1746-1748"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/03177DC728604E82AA192864546E9649",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verslagen van de inspectie van trekschuiten met hun paarden op de route naar Delft, 1746-1748"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A9DEA0043DD04767ADB29CAC53CDF72C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2308. Stukken betreffende weg van Bergschenhoek naar Berkel, 1695-1765"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A9DEA0043DD04767ADB29CAC53CDF72C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende weg van Bergschenhoek naar Berkel, 1695-1765"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

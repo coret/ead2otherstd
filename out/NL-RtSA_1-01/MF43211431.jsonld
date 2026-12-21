@@ -1,0 +1,664 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211431.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Nijverheid, bedrijfsvestiging"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211313.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Economische zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/67DF056FB54F4DBCBB4EA98FD6A81B1F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2128. Ordonnanties en keuren betreffende het verbod tot vestiging van neringen en handwerk in het gebied van de 300 roeden om de stadsvrijheid heen, 1642-1719"
+        ]
+      },
+      "navDate": "1642-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/67DF056FB54F4DBCBB4EA98FD6A81B1F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ordonnanties en keuren betreffende het verbod tot vestiging van neringen en handwerk in het gebied van de 300 roeden om de stadsvrijheid heen, 1642-1719"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1964E3D6F7434D38B3C3408593F24FFD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2129. Lijsten van neringdoenden buiten de stad, 1715-1720"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1964E3D6F7434D38B3C3408593F24FFD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van neringdoenden buiten de stad, 1715-1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/295237A8C3A4452E8660ACD38FEC7F35",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2130. Request van tappers buiten de Oostpoort aan baljuw en vierschaar van Schieland om uitstel van het bevel tot sluiting, met apostille, 1727"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/295237A8C3A4452E8660ACD38FEC7F35",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van tappers buiten de Oostpoort aan baljuw en vierschaar van Schieland om uitstel van het bevel tot sluiting, met apostille, 1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/568898BFA69F469A8F32F24B8013AD2E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2131. Extract uit de keurboeken met bepalingen over bedrijfsvestiging en uitoefening binnen de stad (1623-1659), midden 17de eeuw, geschreven, 1720"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/568898BFA69F469A8F32F24B8013AD2E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extract uit de keurboeken met bepalingen over bedrijfsvestiging en uitoefening binnen de stad (1623-1659), midden 17de eeuw, geschreven, 1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/093024EB5A2D42E7803C71409660250C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2132. Register van jaarlijks geadmitteerde slagers van koeien en varkens, 1707-1829"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/093024EB5A2D42E7803C71409660250C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van jaarlijks geadmitteerde slagers van koeien en varkens, 1707-1829"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/760ADF72AADB4A31A70491552C59D595",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2133. Register van geadmitteerde kruiers, 1734-1829"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/760ADF72AADB4A31A70491552C59D595",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van geadmitteerde kruiers, 1734-1829"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C85F25D6EE0B45719AE8B44D9C06486C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2134. Register van mossel- en alikruikenverkoopsters met bijlagen, 1778-1831"
+        ]
+      },
+      "navDate": "1778-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C85F25D6EE0B45719AE8B44D9C06486C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van mossel- en alikruikenverkoopsters met bijlagen, 1778-1831"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D953D25ADB194579AE4F7F81F923E01A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2135. Register van geadmitteerde kramers in zeep, zout etc., de zogenaamde kleine kramers, 1777-1805"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D953D25ADB194579AE4F7F81F923E01A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van geadmitteerde kramers in zeep, zout etc., de zogenaamde kleine kramers, 1777-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EA84A4436AA44DD786C1C87BC635731D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2136. Stukken betreffende het verlenen van een tappersvergunning aan Trijntje Tesselaar, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EA84A4436AA44DD786C1C87BC635731D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het verlenen van een tappersvergunning aan Trijntje Tesselaar, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D73AC988BBDA4018ABF1505D6DAB74FF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2137. Contract tussen de stad en Claes Jansz. Wijtmans en compagnie over de exploitatie van een glasblazerij op een terrein tussen de Jufferstraat en de Glashaven, 1614"
+        ]
+      },
+      "navDate": "1614-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D73AC988BBDA4018ABF1505D6DAB74FF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en Claes Jansz. Wijtmans en compagnie over de exploitatie van een glasblazerij op een terrein tussen de Jufferstraat en de Glashaven, 1614"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2F77FE7123E74409B20076AFF9E9C2B6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2138. Contract tussen de stad en Ot Jansz. Molenaar voor het oprichten van een volmolen aan de Leuvehaven (W.Z.), 1620"
+        ]
+      },
+      "navDate": "1620-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2F77FE7123E74409B20076AFF9E9C2B6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en Ot Jansz. Molenaar voor het oprichten van een volmolen aan de Leuvehaven (W.Z.), 1620"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7546D8EC16C346F483540AEC011DA617",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2139. Contract tussen Pieter de Corne, drappier van Leiden, en de polderbestu-ren van de Bergpolder en Blommersdijk, onder bemiddeling van de stad, voor het oprichten van een volmolen op een rietveld in de Schie tegenover de Scherpendrechtse kade, onder bepaalde voorwaarden, onder andere door de stad te presteren, met apostille van burgemeesteren, 1657"
+        ]
+      },
+      "navDate": "1657-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7546D8EC16C346F483540AEC011DA617",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen Pieter de Corne, drappier van Leiden, en de polderbestu-ren van de Bergpolder en Blommersdijk, onder bemiddeling van de stad, voor het oprichten van een volmolen op een rietveld in de Schie tegenover de Scherpendrechtse kade, onder bepaalde voorwaarden, onder andere door de stad te presteren, met apostille van burgemeesteren, 1657"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7FB83CB28D2E42958F167013A7FF58C5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2140. Akte voor schepenen van Rotterdam, waarbij Adriaan van der Linde zich borg stelt voor de subsidie van de stad aan Mathijs van Wechelen te Antwerpen ten behoeve van de oprichting van een textielfabriek, onder vidi-mering van het daartoe opgestelde contract d.d, 1671-1672"
+        ]
+      },
+      "navDate": "1671-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7FB83CB28D2E42958F167013A7FF58C5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte voor schepenen van Rotterdam, waarbij Adriaan van der Linde zich borg stelt voor de subsidie van de stad aan Mathijs van Wechelen te Antwerpen ten behoeve van de oprichting van een textielfabriek, onder vidi-mering van het daartoe opgestelde contract d.d, 1671-1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/174BE54D92AD49D084475FD914F14346",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2141. Contract voor notaris O. van Voorst, tussen Gualtherus Hennequin, koopman en meester van het glashuis, en de hoofdluiden van het glas- en aardewerkverkopersgilde met betrekking tot de verplichte glasafname door laatstgenoemden van het glashuis, de vaststelling der prijzen, en de wering van kramers, onder consent van de stad, 1690"
+        ]
+      },
+      "navDate": "1690-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/174BE54D92AD49D084475FD914F14346",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract voor notaris O. van Voorst, tussen Gualtherus Hennequin, koopman en meester van het glashuis, en de hoofdluiden van het glas- en aardewerkverkopersgilde met betrekking tot de verplichte glasafname door laatstgenoemden van het glashuis, de vaststelling der prijzen, en de wering van kramers, onder consent van de stad, 1690"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E6275A87349D446EAE0891A7D283A708",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2142. Stukken betreffende het octrooi van de Staten van Holland verleend aan Gerard Verschuer en Anna Maria Pila zijn echtgenote voor de productie van bepaalde kleurstoffen, 1694"
+        ]
+      },
+      "navDate": "1694-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E6275A87349D446EAE0891A7D283A708",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het octrooi van de Staten van Holland verleend aan Gerard Verschuer en Anna Maria Pila zijn echtgenote voor de productie van bepaalde kleurstoffen, 1694"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/153B12E8EB784B88BAE3E9BF2723E54B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2143. Contract tussen de stad en Gerardus Nieuwenburgh over de oprichting en exploitatie van een bombazijnweverij en -ververij, concept, 1695"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/153B12E8EB784B88BAE3E9BF2723E54B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract tussen de stad en Gerardus Nieuwenburgh over de oprichting en exploitatie van een bombazijnweverij en -ververij, concept, 1695"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/85DCCE833FCB4A78AC81F301C347E0AB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2144. Stukken betreffende de steun aan Johan Lastdrager voor het oprichten van een fabriek van kamerbehangsel op het terrein van de herberg buiten de Schiedamsche Poort, 1714-1716"
+        ]
+      },
+      "navDate": "1714-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/85DCCE833FCB4A78AC81F301C347E0AB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de steun aan Johan Lastdrager voor het oprichten van een fabriek van kamerbehangsel op het terrein van de herberg buiten de Schiedamsche Poort, 1714-1716"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F558A347A3A14573A77C166D162EEA8A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2145. Schuldbekentenissen van Chr. en J. Jongeneel en van J. Schendelaar over een renteloos voorschot voor de exploitatie van een tapijtweverij, 1800-1802"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F558A347A3A14573A77C166D162EEA8A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Schuldbekentenissen van Chr. en J. Jongeneel en van J. Schendelaar over een renteloos voorschot voor de exploitatie van een tapijtweverij, 1800-1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0DBF4ED08E5B41DD9F1DE7EC80462BB5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2146. Opgave van het arbeidsloon voor het persen en pakken der lijnwaden, 1687"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0DBF4ED08E5B41DD9F1DE7EC80462BB5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Opgave van het arbeidsloon voor het persen en pakken der lijnwaden, 1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1F38AFE0B60D49CE947D21C475CDC7A2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2147. Memorie over de kostprijs van lingotten, 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1F38AFE0B60D49CE947D21C475CDC7A2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie over de kostprijs van lingotten, 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C6F83A5666624DBE85DF629BE63520BB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2148. Resoluties van de bijeenkomsten van de gezamenlijke Hollandse laken-gilden onder authorisatie van de Staten, 1693-1793"
+        ]
+      },
+      "navDate": "1693-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C6F83A5666624DBE85DF629BE63520BB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resoluties van de bijeenkomsten van de gezamenlijke Hollandse laken-gilden onder authorisatie van de Staten, 1693-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7A467B535E3D451CA249E9019EAA93A6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2149. Besluit van burgemeesteren in een geschil tussen gecommitteerden van de verfverkopers en Pieter de Kooker, mede-verfkoopman, over de hoeveelheid hout die laatstgenoemde mag laten raspen in het werkhuis, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7A467B535E3D451CA249E9019EAA93A6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Besluit van burgemeesteren in een geschil tussen gecommitteerden van de verfverkopers en Pieter de Kooker, mede-verfkoopman, over de hoeveelheid hout die laatstgenoemde mag laten raspen in het werkhuis, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9D59B67343AC4EA9973252D1107261DD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2150. Stukken betreffende het voldoende aanwezig zijn van ramen om manufacturen te drogen en te verven, 1725"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9D59B67343AC4EA9973252D1107261DD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het voldoende aanwezig zijn van ramen om manufacturen te drogen en te verven, 1725"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4F103FA7362149A1B007238285D9FC9B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2151. Lijst van de korenmolens in 1791, met lijst waarop door de secretarie is aangetekend aan welke molenaars verklaringen verstrekt zijn met het oog op de impostheffing, 1791-1805"
+        ]
+      },
+      "navDate": "1791-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4F103FA7362149A1B007238285D9FC9B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van de korenmolens in 1791, met lijst waarop door de secretarie is aangetekend aan welke molenaars verklaringen verstrekt zijn met het oog op de impostheffing, 1791-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AAEB501E611D4D59A9956F1B117DD223",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2151a. Nota's, houdende adviezen van fabrieksmeesters over de uitbreiding van het aantal distilleerderijen, 1792"
+        ]
+      },
+      "navDate": "1792-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AAEB501E611D4D59A9956F1B117DD223",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Nota's, houdende adviezen van fabrieksmeesters over de uitbreiding van het aantal distilleerderijen, 1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/711A3D2C3BC94E608F0208E6B5DF63A6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2152. Resolutie van de Weth d.d. 16-2-1793 betreffende het commissoriaal stellen van een propositie van burgemeester Van der Heim om alleen Engelse eest bij het brouwen te permitteren, 1793/94, afschrift, met aantekeningen over de behandeling"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/711A3D2C3BC94E608F0208E6B5DF63A6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resolutie van de Weth d.d. 16-2-1793 betreffende het commissoriaal stellen van een propositie van burgemeester Van der Heim om alleen Engelse eest bij het brouwen te permitteren, 1793/94, afschrift, met aantekeningen over de behandeling"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/62846A8AC1E84FEFA061EB2E85CE2562",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2153. Resolutie van de wethouders houdende verhoging van het maalloon der graanmolenaars, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/62846A8AC1E84FEFA061EB2E85CE2562",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resolutie van de wethouders houdende verhoging van het maalloon der graanmolenaars, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D305BBB52D844EADB6C594BD204C03A4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2154. Register houdende verklaringen op grond van diverse wetten van scheepseigenaren varend op West-Indië met betrekking tot de herbouw en equi-page van hun schepen, 1811-1815"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D305BBB52D844EADB6C594BD204C03A4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende verklaringen op grond van diverse wetten van scheepseigenaren varend op West-Indië met betrekking tot de herbouw en equi-page van hun schepen, 1811-1815"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

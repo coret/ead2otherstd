@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209791.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de verkiezing van representanten voor de 2de Nationale Vergadering en het referendum voor het aanvaarden van de Constitutie, respectievelijk op 1 en 8 augustus 1797"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209778.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Nationaal burgerrecht en verkiezingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E48589B61DE44838B08D5C179153DDD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "988. Stukken betreffende de samenstelling van de kiezerslijst in juli 1797. 1 pak. Bevat: 1. wijkopgaven van manspersonen boven de 20 jaar; 2. opgaven van de kerkbesturen van personen langer dan 3 maanden ondersteund, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E48589B61DE44838B08D5C179153DDD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de samenstelling van de kiezerslijst in juli 1797. 1 pak. Bevat: 1. wijkopgaven van manspersonen boven de 20 jaar; 2. opgaven van de kerkbesturen van personen langer dan 3 maanden ondersteund, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/393DAF47E58545F2B3451E84BA3278A3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "989. Processen-verbaal van de aanwijzing van kiesmannen door de Grondvergaderingen op 1 augustus 1797, met lijsten van aanwezige kiezers, 1797, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/393DAF47E58545F2B3451E84BA3278A3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Processen-verbaal van de aanwijzing van kiesmannen door de Grondvergaderingen op 1 augustus 1797, met lijsten van aanwezige kiezers, 1797, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/11BD86203E8E4C329F448CB5465B3BEF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "990. Lijsten van op 8 augustus 1797 aanwezige stemgerechtigden in de Grondvergaderingen, 1797, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/11BD86203E8E4C329F448CB5465B3BEF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van op 8 augustus 1797 aanwezige stemgerechtigden in de Grondvergaderingen, 1797, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8E237D8899E64CFC81B22AED55ADE6CE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "991. Missiven van de gemeentebesturen van Cool en Kralingen met opgave van de verkozen kiesmannen in hun gemeenten die samen met een deel van Rotterdam het 44ste district vormen, 1797, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8E237D8899E64CFC81B22AED55ADE6CE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven van de gemeentebesturen van Cool en Kralingen met opgave van de verkozen kiesmannen in hun gemeenten die samen met een deel van Rotterdam het 44ste district vormen, 1797, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3E83CAA5929D486DB56538FC5717844F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "992. Einduitslagen, lijsten van de stembureaus met hun bezetting, voorschriften en formulieren betreffende de verkiezingen en het referendum, 1 omslag, 1797"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3E83CAA5929D486DB56538FC5717844F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Einduitslagen, lijsten van de stembureaus met hun bezetting, voorschriften en formulieren betreffende de verkiezingen en het referendum, 1 omslag, 1797"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

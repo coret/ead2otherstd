@@ -1,0 +1,338 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208909.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208908.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Burgemeesteren en opvolgers"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/22A13D09345F4266A187D3444CE5655E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "272. Memoriaal van het gepasseerde in burgemeesterskamer met aantekeningen van financiële aard, 1608-1625"
+        ]
+      },
+      "navDate": "1608-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/22A13D09345F4266A187D3444CE5655E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memoriaal van het gepasseerde in burgemeesterskamer met aantekeningen van financiële aard, 1608-1625"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3B13724795384BD0AC034EEB1206A899",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "273. Memoriaal als voren, tevens protocol van akten voor burgemeesteren verleden, 1632-1647"
+        ]
+      },
+      "navDate": "1632-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3B13724795384BD0AC034EEB1206A899",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memoriaal als voren, tevens protocol van akten voor burgemeesteren verleden, 1632-1647"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208910.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties, vergunningen en aanstellingen, genomen, verstrekt en verricht door burgemeesteren, 1646-1693"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208914.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van burgemeesteren, 1681-1795"
+        ]
+      },
+      "navDate": "1681-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6CFB9B3473DD40F6A5576D78B65FD23D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "286. Index op inventaris nr. 281, met restant van een tafel op de resoluties, 1646 en 1712/13"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6CFB9B3473DD40F6A5576D78B65FD23D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Index op inventaris nr. 281, met restant van een tafel op de resoluties, 1646 en 1712/13"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5702A2FE865048DB902D4DB2AAB1F294",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "287. Aantekeningen van diverse besoignes"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5702A2FE865048DB902D4DB2AAB1F294",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Aantekeningen van diverse besoignes"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/560ADB4ACFE84816BF5E1D120701D9A9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "288. Resoluties van wethouders, 1795-1798"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/560ADB4ACFE84816BF5E1D120701D9A9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resoluties van wethouders, 1795-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208924.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van de wethouderschap, 1803-1808"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/82E169BFA04948AF8465B90D6E0AFB0A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "301. Bijlagen van deze resoluties, 1803-1806"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/82E169BFA04948AF8465B90D6E0AFB0A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen van deze resoluties, 1803-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208937.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Concept resoluties, 1803-1808"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9F1C6DB7D07A4FCAB08F3BCE874CCFB1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "307. Resoluties van de gedeputeerde wethouders voor de dagelijkse politie, 1803-1808"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9F1C6DB7D07A4FCAB08F3BCE874CCFB1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resoluties van de gedeputeerde wethouders voor de dagelijkse politie, 1803-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208943.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van algemene politie genomen door burgemeester en wethouders, c.q. maire en adjuncten, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4457D40159B841EB94ADA27322EA465A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "312. Concepten van deze resoluties, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4457D40159B841EB94ADA27322EA465A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concepten van deze resoluties, 1808-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208949.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van dagelijkse politie genomen door burgemeester en wethouders, c.q. maire en adjuncten, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FB398E3E22544AEA9680308B3982C846",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "316. Concepten van deze resoluties, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FB398E3E22544AEA9680308B3982C846",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Concepten van deze resoluties, 1808-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1536627F6D204B94BA11BAAB9041129C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "317. Register van besluiten van de burgemeester c.q. maire, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1536627F6D204B94BA11BAAB9041129C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van besluiten van de burgemeester c.q. maire, 1808-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208954.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verbaal van het gepasseerde voor de burgemeester c.q. maire, 1808-1811"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z"
+    }
+  ]
+}

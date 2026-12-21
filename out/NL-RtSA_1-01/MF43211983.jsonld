@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211983.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Zeetijdingen van Maassluis, 1765-1822"
+    ]
+  },
+  "navDate": "1765-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211982.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Zeetijdingen (in- en uitvarende schepen)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CFE8F0F2EB58457B97CBBD0E85E2E1F2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2573. 1765-1785, 1765-1785"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CFE8F0F2EB58457B97CBBD0E85E2E1F2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1765-1785, 1765-1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/88C3D173A7B54AF09F371F11A72FC5F4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2574. 1786-1800, 1786-1800"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/88C3D173A7B54AF09F371F11A72FC5F4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1786-1800, 1786-1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F976E6F706C24E0F860716E93524439E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2575. 1801-1822, 1801-1822"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F976E6F706C24E0F860716E93524439E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1801-1822, 1801-1822"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

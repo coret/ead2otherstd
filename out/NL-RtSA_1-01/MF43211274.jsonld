@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211274.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Moerkapelle"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210701.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Heerlijke goederen en rechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D3632A5508DA4E2F94C05C4725864D57",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2011. Inventarissen van het loket 16a Moerkapelle, begin 18de eeuw en midden 18de eeuw, december 1853"
+        ]
+      },
+      "navDate": "1853-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D3632A5508DA4E2F94C05C4725864D57",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van het loket 16a Moerkapelle, begin 18de eeuw en midden 18de eeuw, december 1853"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/94FB0A9585704C2FA1CF37D2D11A7DFA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2012. Diverse akten en stukken met betrekking tot Moerkapelle, 1646-1773"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/94FB0A9585704C2FA1CF37D2D11A7DFA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Diverse akten en stukken met betrekking tot Moerkapelle, 1646-1773"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C151F52209844A288A32A8B6768D1478",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2013. Stukken betreffende de aankoop van de ambachtsheerlijkheid Moerkapelle door de stad Rotterdam van de erven van Daniël van Hogendorp (1677), 1677"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C151F52209844A288A32A8B6768D1478",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de aankoop van de ambachtsheerlijkheid Moerkapelle door de stad Rotterdam van de erven van Daniël van Hogendorp (1677), 1677"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AB5120691ED947B9807061AFBF23FC91",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2014. Ingekomen requesten bij burgemeesteren, van schout en kerkmeesters, van A. van Selms, van C. van Alphen, 1724-1767"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AB5120691ED947B9807061AFBF23FC91",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Ingekomen requesten bij burgemeesteren, van schout en kerkmeesters, van A. van Selms, van C. van Alphen, 1724-1767"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/64EDB7ACDCFB4658B7EC07B4BE55F557",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2015. Missive van het gemeentebestuur van Moerkapelle over de aanstelling van Klaas Verschriek als marktschipper tussen Moerkapelle en Rotterdam, 1837"
+        ]
+      },
+      "navDate": "1837-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/64EDB7ACDCFB4658B7EC07B4BE55F557",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missive van het gemeentebestuur van Moerkapelle over de aanstelling van Klaas Verschriek als marktschipper tussen Moerkapelle en Rotterdam, 1837"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

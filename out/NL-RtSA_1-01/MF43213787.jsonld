@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213787.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Journalen van de belasting op het houden van honden, 1806-1807"
+    ]
+  },
+  "navDate": "1806-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213786.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hondenbelasting"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8AE9FFF60EE14683B5084B48F5823C9C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4042. 1806 juli, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8AE9FFF60EE14683B5084B48F5823C9C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806 juli, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211806.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de regeling van het beurtveer Arnhem-Rotterdam v.v, 1792"
+    ]
+  },
+  "navDate": "1792-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211805.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Binnenlandse beurtvaart (per plaats)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/32CA7DF34C664A4EAE615E8A3594E07C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2430. 1676-1679, 1676-1679"
+        ]
+      },
+      "navDate": "1676-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/32CA7DF34C664A4EAE615E8A3594E07C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1676-1679, 1676-1679"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9FEF56262B4B421DA8F35CEC9808453B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2431. 1779-1792, 1779-1792"
+        ]
+      },
+      "navDate": "1779-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9FEF56262B4B421DA8F35CEC9808453B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1779-1792, 1779-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

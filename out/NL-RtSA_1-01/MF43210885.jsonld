@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210885.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(2635-2637) Rekeningen van de administrerend kerkmeester van de kerk van Bergschenhoek over 1683/1684, 1691-1793"
+    ]
+  },
+  "navDate": "1691-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210861.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A6C33A126C684373B70927A792A64EB0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1731. 1683/1684-1743/1744, 1683-1744"
+        ]
+      },
+      "navDate": "1683-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A6C33A126C684373B70927A792A64EB0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1683/1684-1743/1744, 1683-1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C78365E82D07400EB5E641E1025725D6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1732. 1744/1745-1774/1775, 1744-1775"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C78365E82D07400EB5E641E1025725D6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1744/1745-1774/1775, 1744-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B8FB3FA8595448B18A7A754744D0B4D7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1733. 1775/1776-1792/1793, 1775-1793"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B8FB3FA8595448B18A7A754744D0B4D7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1775/1776-1792/1793, 1775-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

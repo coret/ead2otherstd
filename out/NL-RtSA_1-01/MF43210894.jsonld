@@ -1,0 +1,312 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210894.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Waterstaat"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4692B4A482B74312AEE7B435723F2FC9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1737. (2642) Bezwaren van die van Hillegersberg en Rotteban wegens verscheidene punten in de generale en nieuwe keuren van de hoge heemraden van Schieland"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4692B4A482B74312AEE7B435723F2FC9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2642) Bezwaren van die van Hillegersberg en Rotteban wegens verscheidene punten in de generale en nieuwe keuren van de hoge heemraden van Schieland"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/766834CE573C4811A8E1A36D1C4E0D6F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1738. (2643) Memorie betreffende de door de ambachten Hillegersberg en Bleiswijk te fourneren sommen voor het jaarlijks onderhoud van de Hoge Boezem, 1766"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/766834CE573C4811A8E1A36D1C4E0D6F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2643) Memorie betreffende de door de ambachten Hillegersberg en Bleiswijk te fourneren sommen voor het jaarlijks onderhoud van de Hoge Boezem, 1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A4257168C4064AE9A464514C6ECAB7B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1739. (2644) Kohier der morgentalen der veenlieden, 1682"
+        ]
+      },
+      "navDate": "1682-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A4257168C4064AE9A464514C6ECAB7B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2644) Kohier der morgentalen der veenlieden, 1682"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E927B61329C843839D2AEBC7F1D909BD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1740. (2645) Stukken betreffende de regeling der lasten van de veenlanden, 1709-1711"
+        ]
+      },
+      "navDate": "1709-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E927B61329C843839D2AEBC7F1D909BD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2645) Stukken betreffende de regeling der lasten van de veenlanden, 1709-1711"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/832B5918C7514F8E9BAFC2A191F25E59",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1741. (2646) Stukken betreffende de veenderij in de Bergpolder, 1768-1775"
+        ]
+      },
+      "navDate": "1768-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/832B5918C7514F8E9BAFC2A191F25E59",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2646) Stukken betreffende de veenderij in de Bergpolder, 1768-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BCC845D64F2C4E83844B2687A36323BA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1742. Stukken betreffend een bestuurlijk competentiegeschil tussen het bestuur van Hillegersberg en de ambachtsbewaarders van Rubroek (1762), afschriften, 1762"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BCC845D64F2C4E83844B2687A36323BA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffend een bestuurlijk competentiegeschil tussen het bestuur van Hillegersberg en de ambachtsbewaarders van Rubroek (1762), afschriften, 1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5989C06BFD6F477CA975501CE17F85AF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1743. (2647) Stukken betreffende de administratie van de afkooppenningen en het last-geld der polders Rubroek en Spiegelnisse, 1779-1783"
+        ]
+      },
+      "navDate": "1779-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5989C06BFD6F477CA975501CE17F85AF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2647) Stukken betreffende de administratie van de afkooppenningen en het last-geld der polders Rubroek en Spiegelnisse, 1779-1783"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/09417F9495054C6EA2DD05D283ACC4D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1744. Rekeningen van het lastgeld van de polder Rubroek en Spiegelnisse gedaan door schout en ambachtsbewaarders van Hillegersberg, 1783-1792"
+        ]
+      },
+      "navDate": "1783-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/09417F9495054C6EA2DD05D283ACC4D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van het lastgeld van de polder Rubroek en Spiegelnisse gedaan door schout en ambachtsbewaarders van Hillegersberg, 1783-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F1FC1D13BEC34E92A408B4A56B9AE671",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1745. Rekeningen van de afkooppenningen van de veenlanden van Rubroek alsmede van de afkoop van de Hoge Boezem, 1756-1792"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F1FC1D13BEC34E92A408B4A56B9AE671",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen van de afkooppenningen van de veenlanden van Rubroek alsmede van de afkoop van de Hoge Boezem, 1756-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/55B700C27C2641DDA8D0EEAC3D714A2E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1746. Rekeningen als voren van de Spiegelnisser Rottekade, 1759-1792"
+        ]
+      },
+      "navDate": "1759-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/55B700C27C2641DDA8D0EEAC3D714A2E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Rekeningen als voren van de Spiegelnisser Rottekade, 1759-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/49CF89E083484AFAB3B82139C622F668",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1747. (2648) Conditiën betreffende het participeren en intekenen in de geoctroieerde bedijking en droogmaking van Bleiswijk en een gedeelte van Hillegersberg, plan van voordelen voor de participanten en reglement wegens het bedijken en droogmaken en wegens het beheer van de Droogmaking"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/49CF89E083484AFAB3B82139C622F668",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2648) Conditiën betreffende het participeren en intekenen in de geoctroieerde bedijking en droogmaking van Bleiswijk en een gedeelte van Hillegersberg, plan van voordelen voor de participanten en reglement wegens het bedijken en droogmaken en wegens het beheer van de Droogmaking"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/31F6F285EB1C4C4EBF2F6E39DE37ABEE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1748. (2649) Stukken betreffende een proces tussen de curatoren in de gerepudieerde boedel van wijlen Gerard Verboom en de voogden der minderjarige erfgenamen van Neeltje Harteveld, weduwe van Jacob Hoos, wegens het onderhoud van de wegen en kaden vermeld in de acte van koop en verkoop van enige goederen te Hillegersberg, 1807"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/31F6F285EB1C4C4EBF2F6E39DE37ABEE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2649) Stukken betreffende een proces tussen de curatoren in de gerepudieerde boedel van wijlen Gerard Verboom en de voogden der minderjarige erfgenamen van Neeltje Harteveld, weduwe van Jacob Hoos, wegens het onderhoud van de wegen en kaden vermeld in de acte van koop en verkoop van enige goederen te Hillegersberg, 1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211152.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Overige rechten van de ambachtsheren, zowel in als buiten Kralingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/30AE52ADB98941FBA44E729B5215D9D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1918. Akte van transport van een rente van 3 pond 3 schellingen per jaar door Heilige-Geestmeesteren van Kralingen aan Gerrit van Assendelft, 1537"
+        ]
+      },
+      "navDate": "1537-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/30AE52ADB98941FBA44E729B5215D9D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van transport van een rente van 3 pond 3 schellingen per jaar door Heilige-Geestmeesteren van Kralingen aan Gerrit van Assendelft, 1537"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211153.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van belening van ambachtsheren van Kralingen door de proosdij van de kerk van St. Marie te Utrecht met een jaarlijkse onlosbare erfrente van 175 gulden ten laste van de halve tiende van Alblas, 1559-1653"
+        ]
+      },
+      "navDate": "1559-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211158.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van belening van sterfmannen voor de stad Rotterdam door de proosdij van de kerk van St. Marie te Utrecht met een jaarlijkse onlosbare erf rente van 175 gulden ten laste van de halve tiende van Alblas, 1669-1792"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7FF2ADF41808484C8D61A84C244242BA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1932. Publicatie van de proosdij inzake verheffing van de lenen, 1715"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7FF2ADF41808484C8D61A84C244242BA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicatie van de proosdij inzake verheffing van de lenen, 1715"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/97D0163419ED45918B7B86582BC7D1E6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1933. Brief van Paulus Boogaert, ambachtsheer van Alblasserdam, inzake aflossing van de rente, 1779, met bijlage (resolutie vroedschap), 1780"
+        ]
+      },
+      "navDate": "1779-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/97D0163419ED45918B7B86582BC7D1E6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Brief van Paulus Boogaert, ambachtsheer van Alblasserdam, inzake aflossing van de rente, 1779, met bijlage (resolutie vroedschap), 1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

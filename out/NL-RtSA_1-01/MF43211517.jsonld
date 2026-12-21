@@ -1,0 +1,576 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211517.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Buitenlandse handel"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211463.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Handel"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BF933EC515E8444CAB1E9AA750A17577",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2198. Akte houdende een overeenkomst tussen Rotterdam en Schiedam over het uitrusten van een oorlogsschip voor de bescherming van de koopvaardij, 1479"
+        ]
+      },
+      "navDate": "1479-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BF933EC515E8444CAB1E9AA750A17577",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende een overeenkomst tussen Rotterdam en Schiedam over het uitrusten van een oorlogsschip voor de bescherming van de koopvaardij, 1479"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A9F360AD2053495BBC2D7A3A0B1C58E3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2199. Akte van attestatie, voor burgemeesteren, van Rotterdamse schippers over de aktiviteiten van de Duinkerker zeerovers, 1595"
+        ]
+      },
+      "navDate": "1595-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A9F360AD2053495BBC2D7A3A0B1C58E3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie, voor burgemeesteren, van Rotterdamse schippers over de aktiviteiten van de Duinkerker zeerovers, 1595"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2640DF5AFD7C427B9A207AD85492A0D5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2200. Stukken betreffende het weren van Rotterdams bier te Wezel, 1629-1648"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2640DF5AFD7C427B9A207AD85492A0D5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het weren van Rotterdams bier te Wezel, 1629-1648"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/62DD54484C7D4BEE870D2139EB2BDE8F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2201. Contract met de Merchant Adventurers te Londen over de vestiging van de Engelse Court te Rotterdam, 1635-1700"
+        ]
+      },
+      "navDate": "1635-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/62DD54484C7D4BEE870D2139EB2BDE8F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contract met de Merchant Adventurers te Londen over de vestiging van de Engelse Court te Rotterdam, 1635-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8E79311FF3994D87847D621F482FA1B7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2202. Stukken betreffende de onderhandelingen en de relaties met de Merchant Adventurers, 1631-1669"
+        ]
+      },
+      "navDate": "1631-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8E79311FF3994D87847D621F482FA1B7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de onderhandelingen en de relaties met de Merchant Adventurers, 1631-1669"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE541EB780F84985AE5D1C98B163F006",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2203. Stukken betreffende de relaties met de Schotse Court, 1661-1696"
+        ]
+      },
+      "navDate": "1661-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE541EB780F84985AE5D1C98B163F006",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de relaties met de Schotse Court, 1661-1696"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B3C8D7E0F52242ED9F7D36CD5EE566B2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2204. Stukken betreffende de handel van de Republiek met Frankrijk, 1671-1718"
+        ]
+      },
+      "navDate": "1671-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B3C8D7E0F52242ED9F7D36CD5EE566B2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de handel van de Republiek met Frankrijk, 1671-1718"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EF0329E4E2D34DF4A4F3F7BB409C9DAC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2205. Stukken met gegevens over de verscheping van goederen uit Rotterdam naar Vlaanderen en Brabant in de jaren 1684-1687, 1687"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EF0329E4E2D34DF4A4F3F7BB409C9DAC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken met gegevens over de verscheping van goederen uit Rotterdam naar Vlaanderen en Brabant in de jaren 1684-1687, 1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/91ECA7F5650F43E4B6E1657CF3A8EF6B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2206. Stukken betreffende de bokkinghandel van Rotterdam op Frankrijk, 1688-1734"
+        ]
+      },
+      "navDate": "1688-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/91ECA7F5650F43E4B6E1657CF3A8EF6B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de bokkinghandel van Rotterdam op Frankrijk, 1688-1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/54460E0EEB9948F6B461B860F48C4A59",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2207. Verzoek van de Engelse kapitein William Sanders om vergeving voor het hinderen van koopvaardijschepen en burgers, 1690"
+        ]
+      },
+      "navDate": "1690-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/54460E0EEB9948F6B461B860F48C4A59",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verzoek van de Engelse kapitein William Sanders om vergeving voor het hinderen van koopvaardijschepen en burgers, 1690"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/54BBF255BBDA46218A67ECF6543DF250",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2208. Stukken betreffende de Levantse Handel en het lastgeld, 1695-1696"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/54BBF255BBDA46218A67ECF6543DF250",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de Levantse Handel en het lastgeld, 1695-1696"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F3239DCF71B1490BB4340AAE88BED5B9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2209. Stukken betreffende de klacht van Arent Westerhoff te Amsterdam bij het Hof van Holland over de inbreuk op het contract, dat hij met Rotterdam gesloten heeft over de belening van de onder zijn stapelrecht vallende Tecklenburgse en Westfaalse linnen producten, 1698-1703"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F3239DCF71B1490BB4340AAE88BED5B9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de klacht van Arent Westerhoff te Amsterdam bij het Hof van Holland over de inbreuk op het contract, dat hij met Rotterdam gesloten heeft over de belening van de onder zijn stapelrecht vallende Tecklenburgse en Westfaalse linnen producten, 1698-1703"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A307100E5D2B41CEA6E561762BB12839",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2210. Stukken betreffende het plan, een overeenkomst te sluiten met de hertog van Courland inzake wederzijdse handelsbetrekkingen, 1699"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A307100E5D2B41CEA6E561762BB12839",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het plan, een overeenkomst te sluiten met de hertog van Courland inzake wederzijdse handelsbetrekkingen, 1699"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B6F3DE7A254C496BA94EDB09676F12DD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2211. Akte van attestatie voor notaris S. de Moraaz te Dordrecht, van inwoners aldaar over de sluisgelden die te Gouda en Amsterdam betaald moeten worden voor de houtvlotten van Koblenz naar Zaandam, 1700"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B6F3DE7A254C496BA94EDB09676F12DD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie voor notaris S. de Moraaz te Dordrecht, van inwoners aldaar over de sluisgelden die te Gouda en Amsterdam betaald moeten worden voor de houtvlotten van Koblenz naar Zaandam, 1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5EE4274ACE004539A69BB13428F8A3CE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2212. Stukken betreffende de handel van de Republiek op Spanje, 1700-1745"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5EE4274ACE004539A69BB13428F8A3CE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de handel van de Republiek op Spanje, 1700-1745"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2EDCC064187547B88EF386127943A105",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2213. Dossier inzake de schadeloosstelling van kooplieden die gedupeerd waren door de Engelse aanval in 1702 op de Spaanse retourvloot in de baai van Vigos, 1702-1708"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2EDCC064187547B88EF386127943A105",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier inzake de schadeloosstelling van kooplieden die gedupeerd waren door de Engelse aanval in 1702 op de Spaanse retourvloot in de baai van Vigos, 1702-1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9A23ECE24EDD433FA509A80D23108EEA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2214. Stukken betreffende de steenkolenhandel van Rotterdam op Engeland, 1718-1790"
+        ]
+      },
+      "navDate": "1718-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9A23ECE24EDD433FA509A80D23108EEA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de steenkolenhandel van Rotterdam op Engeland, 1718-1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9DAB463A937545A1A9AEC76E03855661",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2216. Memorie van mr. P.J. van Berckel c.s., eigenaars en reders van De Vrouwe Catharina, aan burgemeesteren over de confiscatie van hun schip door de Engelsen, 1763"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9DAB463A937545A1A9AEC76E03855661",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van mr. P.J. van Berckel c.s., eigenaars en reders van De Vrouwe Catharina, aan burgemeesteren over de confiscatie van hun schip door de Engelsen, 1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9F0D1555B2C94CC89CCAA35DA2889A47",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2217. Memorie over de nadelige positie van Rotterdam voor de handel in Engels tin of lood vanwege de ontduiking van waagrechten en andere heffingen in Zeeland, midden 18de eeuw"
+        ]
+      },
+      "navDate": "1740-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9F0D1555B2C94CC89CCAA35DA2889A47",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie over de nadelige positie van Rotterdam voor de handel in Engels tin of lood vanwege de ontduiking van waagrechten en andere heffingen in Zeeland, midden 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CB07C2059C8048578FBA0E36A596F23D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2218. Lijst van de Rijnvaartschippers aan wie een verklaring is gegeven, volgens resolutie van de Staten van 1770 mei 11, dat zij niet verder gaan dan Emmerik of Wezel en derhalve niet komen op het gebied van de keurvorst van de Palts, 1770"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CB07C2059C8048578FBA0E36A596F23D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van de Rijnvaartschippers aan wie een verklaring is gegeven, volgens resolutie van de Staten van 1770 mei 11, dat zij niet verder gaan dan Emmerik of Wezel en derhalve niet komen op het gebied van de keurvorst van de Palts, 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/55D2D727594342C0AB4BFFF9C9AA8601",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2219. Dossier inzake de steenkolenhandel van Rotterdam op Schotland, 1776-1777"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/55D2D727594342C0AB4BFFF9C9AA8601",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier inzake de steenkolenhandel van Rotterdam op Schotland, 1776-1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F7FFCBA7BC346ED884667C246DDBC33",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2220. Stukken betreffende de problemen rond de Rijnhandel veroorzaakt door de waagvoorschriften te Keulen, 1790-1792"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F7FFCBA7BC346ED884667C246DDBC33",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de problemen rond de Rijnhandel veroorzaakt door de waagvoorschriften te Keulen, 1790-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A8795BE0E8D44ED7A5F36F6AEE6E1F61",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2221. Stukken met betrekking tot het handelsverbod op Engeland en controle daarop, 1806-1807"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A8795BE0E8D44ED7A5F36F6AEE6E1F61",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken met betrekking tot het handelsverbod op Engeland en controle daarop, 1806-1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6CECF25C607F41A5AF98E8AF96AF659E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2222. Dossier betreffende de pogingen van Rotterdam om betrokken te worden bij de verkoop van het 1/3 aandeel in de kolonie Suriname dat toebehoorde aan de erfgenamen van gouverneur van Aerssen van Sommelsdijk, 1695-1708"
+        ]
+      },
+      "navDate": "1695-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6CECF25C607F41A5AF98E8AF96AF659E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier betreffende de pogingen van Rotterdam om betrokken te worden bij de verkoop van het 1/3 aandeel in de kolonie Suriname dat toebehoorde aan de erfgenamen van gouverneur van Aerssen van Sommelsdijk, 1695-1708"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

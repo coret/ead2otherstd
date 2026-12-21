@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212482.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van de Staten van Holland, ten dele met naar Rotterdam gezonden agenda's en met extracten uit de resoluties van de vroedschap terzake, 1577-1605"
+    ]
+  },
+  "navDate": "1577-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212386.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemene stukken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4DC477899E654715A3CA8A8C6C8C356B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2968. 1577-1580, 1577-1580"
+        ]
+      },
+      "navDate": "1577-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4DC477899E654715A3CA8A8C6C8C356B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1577-1580, 1577-1580"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B24E271CB3EC4632B8343FD67CD946C1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2969. 1586-1587, 1586-1587"
+        ]
+      },
+      "navDate": "1586-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B24E271CB3EC4632B8343FD67CD946C1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1586-1587, 1586-1587"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ADF5EEBE3A154DB08E15443AA8A0F74A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2970. 1587-1589, 1587-1589"
+        ]
+      },
+      "navDate": "1587-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ADF5EEBE3A154DB08E15443AA8A0F74A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1587-1589, 1587-1589"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BBFE17941B4647B8B3966436E7CEC975",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2971. 1590-1595, 1590-1595"
+        ]
+      },
+      "navDate": "1590-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BBFE17941B4647B8B3966436E7CEC975",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1590-1595, 1590-1595"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A738E733A93C458784219C6A76E94AF8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2972. 1596-1600, 1596-1600"
+        ]
+      },
+      "navDate": "1596-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A738E733A93C458784219C6A76E94AF8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1596-1600, 1596-1600"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B4CEE104495A48F0838CC0241B51C103",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2973. 1601-1605, 1601-1605"
+        ]
+      },
+      "navDate": "1601-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B4CEE104495A48F0838CC0241B51C103",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1601-1605, 1601-1605"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

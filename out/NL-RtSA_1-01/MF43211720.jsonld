@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211720.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Hoogeveen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211682.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart over de Rotte via de Hildam naar de Oude Rijn"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/743D4F73F28A444CA3DCE71CD4E11A09",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2361. Verbaal van onderzoek van de Zijpe in Benthuizen met omringend land, met een pentekening van de geografische situatie, 1618"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/743D4F73F28A444CA3DCE71CD4E11A09",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verbaal van onderzoek van de Zijpe in Benthuizen met omringend land, met een pentekening van de geografische situatie, 1618"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C7310FD747AE4783BC52FFA2F1276C94",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2362. Stukken betreffende eigendom, opmeting en onderhoud van de Hilse Quakel over de Hoogeveense Vaart in Benthuizen, 1626-1648"
+        ]
+      },
+      "navDate": "1626-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C7310FD747AE4783BC52FFA2F1276C94",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende eigendom, opmeting en onderhoud van de Hilse Quakel over de Hoogeveense Vaart in Benthuizen, 1626-1648"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F66553485954E79B27F97CD3EA01C00",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2363. Stukken betreffende een proces over de Hilse Quakel voor Hof en Hoge Raad tussen Dordrecht, Haarlem en Gouda enerzijds en Benthuizen, Benthoorn en Rotterdam anderzijds, 1646-1652"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F66553485954E79B27F97CD3EA01C00",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces over de Hilse Quakel voor Hof en Hoge Raad tussen Dordrecht, Haarlem en Gouda enerzijds en Benthuizen, Benthoorn en Rotterdam anderzijds, 1646-1652"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F74A3FDDF9E44650B4DD1B2815107228",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2364. Stukken betreffende de vernieuwing van de Gooltjesbrug over de Hoogeveense vaart, op grond van afspraken met Dordrecht, Haarlem en Gouda, 1656"
+        ]
+      },
+      "navDate": "1656-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F74A3FDDF9E44650B4DD1B2815107228",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de vernieuwing van de Gooltjesbrug over de Hoogeveense vaart, op grond van afspraken met Dordrecht, Haarlem en Gouda, 1656"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/02EF4D210C024134A1683D20A9BEFACD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2365. Stukken betreffende de sluis tussen de Hoogeveense vaart en de Oude Rijn, (1605, 1609-1660"
+        ]
+      },
+      "navDate": "1609-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/02EF4D210C024134A1683D20A9BEFACD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de sluis tussen de Hoogeveense vaart en de Oude Rijn, (1605, 1609-1660"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

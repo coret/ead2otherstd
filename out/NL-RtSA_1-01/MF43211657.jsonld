@@ -1,0 +1,268 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211657.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211656.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De binnenvaart naar Amsterdam"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/10A569DF73DF4FE58AF332DFE8738FDF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2403. Kaart van de binnenvaartroute van de Rotte naar de Oude Rijn, eerste helft 17de eeuw, met 19de eeuwse copie"
+        ]
+      },
+      "navDate": "1600-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/10A569DF73DF4FE58AF332DFE8738FDF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kaart van de binnenvaartroute van de Rotte naar de Oude Rijn, eerste helft 17de eeuw, met 19de eeuwse copie"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3B4FB9E93F1C4A87A8AA0265A6F324AF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2309. Register van bescheiden met betrekking tot de binnenvaart 'dienende tot naerrichtinge ende conservatie dezer stadsgerechticheden', 1638-1648"
+        ]
+      },
+      "navDate": "1638-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3B4FB9E93F1C4A87A8AA0265A6F324AF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van bescheiden met betrekking tot de binnenvaart 'dienende tot naerrichtinge ende conservatie dezer stadsgerechticheden', 1638-1648"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B9AAAA0B40014BC8AB49B3D3CFFE1DAF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2310. Lijst van de contracten en eigendomsbewijzen vanaf 1590 ten behoeve van de binnenvaart, liggend in de laden 2 en 4 van de charterkamer, 1684"
+        ]
+      },
+      "navDate": "1684-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B9AAAA0B40014BC8AB49B3D3CFFE1DAF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van de contracten en eigendomsbewijzen vanaf 1590 ten behoeve van de binnenvaart, liggend in de laden 2 en 4 van de charterkamer, 1684"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC7F99ECD56C4E03AAECBAA51BA66D5D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2311. Memorie van vermiste stukken concernerende de binnenvaart, laatste deel 17de eeuw"
+        ]
+      },
+      "navDate": "1645-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC7F99ECD56C4E03AAECBAA51BA66D5D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van vermiste stukken concernerende de binnenvaart, laatste deel 17de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/40B9C098E164466294E257FAD8A09369",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2312. Inventaris van loket 20: 'Binnenvaart op Amsterdam in 't generaal en stukken behorende tot meer dan één van de gespecificeerde vaarten of vallend buiten die vaarten'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/40B9C098E164466294E257FAD8A09369",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van loket 20: 'Binnenvaart op Amsterdam in 't generaal en stukken behorende tot meer dan één van de gespecificeerde vaarten of vallend buiten die vaarten'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B47899C959044B6B8284913CEF9AE370",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2313. Memorie van rechten en plichten van de stad langs de binnenvaartroutes, 1638"
+        ]
+      },
+      "navDate": "1638-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B47899C959044B6B8284913CEF9AE370",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie van rechten en plichten van de stad langs de binnenvaartroutes, 1638"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C78B23F9D154E46BA04384F70F00EBF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2314. Memorie rakende de binnenvaart met gegevens van 1255, 1458-1690"
+        ]
+      },
+      "navDate": "1458-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C78B23F9D154E46BA04384F70F00EBF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie rakende de binnenvaart met gegevens van 1255, 1458-1690"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F27AC782B1684E68A71C7D8EBB71798F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2315. Memorie rakende de binnenvaart met gegevens van 1458-1700, met inhoudsopgave, concept en net exemplaar"
+        ]
+      },
+      "navDate": "1458-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F27AC782B1684E68A71C7D8EBB71798F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memorie rakende de binnenvaart met gegevens van 1458-1700, met inhoudsopgave, concept en net exemplaar"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1DC2A909E3554977BEDE3CF2B546B8D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2317. Octrooi van Maximiliaan en Maria houdende in ruil voor een consent van de 'Staten' van Holland de bevestiging van verschillende privileges, onder welke die van een nieuwe binnenvaart door Holland (1480), afschrift van een gewaarmerkt extract uit het privilegeregister van Amsterdam, 1480"
+        ]
+      },
+      "navDate": "1480-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1DC2A909E3554977BEDE3CF2B546B8D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Octrooi van Maximiliaan en Maria houdende in ruil voor een consent van de 'Staten' van Holland de bevestiging van verschillende privileges, onder welke die van een nieuwe binnenvaart door Holland (1480), afschrift van een gewaarmerkt extract uit het privilegeregister van Amsterdam, 1480"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/44D87BE0E9F44484B8977584D6772A7A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2318. Stukken betreffende een onderzoek om een trekpad aan te leggen langs de binnenvaartroute naar Amsterdam van Rotterdam tot aan het Waddinxveense verlaat, 1656-1661"
+        ]
+      },
+      "navDate": "1656-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/44D87BE0E9F44484B8977584D6772A7A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een onderzoek om een trekpad aan te leggen langs de binnenvaartroute naar Amsterdam van Rotterdam tot aan het Waddinxveense verlaat, 1656-1661"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

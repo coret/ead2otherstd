@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210924.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken van algemene aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210923.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hogenban (onder overschie)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D8F93E47B95C476E8FD75AE7FBCA4B98",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1760. (533) Inventaris van het loket nr. 9 'Hoogenban', 1765-1770"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D8F93E47B95C476E8FD75AE7FBCA4B98",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(533) Inventaris van het loket nr. 9 'Hoogenban', 1765-1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D1479CF82FC74CCC88AF31DD7F6AA4A2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1761. (533) Leenakten en memories over de positie van de Hogenban van 1438-1570, afschriften eind 16de eeuw- 1668"
+        ]
+      },
+      "navDate": "1438-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D1479CF82FC74CCC88AF31DD7F6AA4A2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(533) Leenakten en memories over de positie van de Hogenban van 1438-1570, afschriften eind 16de eeuw- 1668"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6E0786C8DF2A4B81A8789E9D76BDD0B2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1762. (533) Dossier van de pensionaris Wijckerheld Bisdom met betrekking tot de Hogenban, 1777"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6E0786C8DF2A4B81A8789E9D76BDD0B2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(533) Dossier van de pensionaris Wijckerheld Bisdom met betrekking tot de Hogenban, 1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

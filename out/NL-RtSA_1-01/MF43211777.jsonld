@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211777.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Overige routes"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211600.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Wegen en binnenvaarten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BFDBB1EE63664B1283E549FA1AE50AB4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2405. Stukken betreffende een geschil tussen Gouda en Schoonhoven over de vaart door de Goejanverwellesluis (1568) afschriften ca, 1600"
+        ]
+      },
+      "navDate": "1600-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BFDBB1EE63664B1283E549FA1AE50AB4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil tussen Gouda en Schoonhoven over de vaart door de Goejanverwellesluis (1568) afschriften ca, 1600"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7B6B8EADB9694D8BA99A1E297887416D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2406. Akte houdende consent van de grafelijkheidskamer voor de Rotterdamse marktschippers om 's nachts de tol te Schoonhoven te passeren (1597), gewaarmerkt afschrift met een aantekening, 1612"
+        ]
+      },
+      "navDate": "1612-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7B6B8EADB9694D8BA99A1E297887416D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende consent van de grafelijkheidskamer voor de Rotterdamse marktschippers om 's nachts de tol te Schoonhoven te passeren (1597), gewaarmerkt afschrift met een aantekening, 1612"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

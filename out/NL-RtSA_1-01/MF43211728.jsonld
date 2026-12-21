@@ -1,0 +1,134 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211728.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Hazerswoude"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211682.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart over de Rotte via de Hildam naar de Oude Rijn"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211729.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Contract tussen Maximiliaan van Cruiningen als heer van Hazerswoude en de stad Rotterdam voor een vrije doorvaart door het ambacht tot in de Rijn, 1590"
+        ]
+      },
+      "navDate": "1590-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211733.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de aan- en verkoop van percelen land en water onder Hazerswoude door de stad Rotterdam, 1594-1654"
+        ]
+      },
+      "navDate": "1594-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/17946D78FA36474FBB22E1067A698113",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2374. Stukken betreffende het proces voor de Hoge Raad tussen het ambachts-bestuur van Hazerswoude en Gouda over de vernieuwing van de Westbrug aldaar, 1626"
+        ]
+      },
+      "navDate": "1626-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/17946D78FA36474FBB22E1067A698113",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het proces voor de Hoge Raad tussen het ambachts-bestuur van Hazerswoude en Gouda over de vernieuwing van de Westbrug aldaar, 1626"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/23170D99FBF747BCAD2CE9B9B1C5150D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2375. Stukken betreffende het proces van Rotterdam tegen de ambachtsbesturen van Hazerswoude, Benthuizen en Benthoorn over de generale Hazerswoudse bepoldering, gevoerd 1646- 1649 voor de vierschaar van Rijnland; 1649-1650 voor het Hof van Holland met Rotterdam zijn gevoegd Haarlem en Gouda; en dat eindigde 1651 met een appointement van de Hoge Raad op een request van Rotterdam, 1646-1651"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/23170D99FBF747BCAD2CE9B9B1C5150D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het proces van Rotterdam tegen de ambachtsbesturen van Hazerswoude, Benthuizen en Benthoorn over de generale Hazerswoudse bepoldering, gevoerd 1646- 1649 voor de vierschaar van Rijnland; 1649-1650 voor het Hof van Holland met Rotterdam zijn gevoegd Haarlem en Gouda; en dat eindigde 1651 met een appointement van de Hoge Raad op een request van Rotterdam, 1646-1651"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8B18BCDFC92C426D9A0DF2E02E83BABF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2376. Stukken betreffende de tolheffing toegestaan door Rijnland ten behoeve van de Hazerswoudse bepoldering (1659), afschriften, vermoedelijk gelijktijdig, 1659"
+        ]
+      },
+      "navDate": "1659-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8B18BCDFC92C426D9A0DF2E02E83BABF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de tolheffing toegestaan door Rijnland ten behoeve van de Hazerswoudse bepoldering (1659), afschriften, vermoedelijk gelijktijdig, 1659"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

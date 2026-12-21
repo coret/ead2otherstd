@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214662.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Register van de maandelijkse betalingen aan arbeidslonen en geleverde goederen en diensten, 1724-1839"
+    ]
+  },
+  "navDate": "1724-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214661.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Boekhouding"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EBBD0C94A7464BF7A41EF5539D49FC57",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4744. 1724 nov.-1763, 1724-1763"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EBBD0C94A7464BF7A41EF5539D49FC57",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1724 nov.-1763, 1724-1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CB818DB929294A478C06FA27127D68D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4745. 1764-1805, 1764-1805"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CB818DB929294A478C06FA27127D68D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1764-1805, 1764-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

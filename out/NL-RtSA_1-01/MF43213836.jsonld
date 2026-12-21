@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213836.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kohieren van de verpondingen van de dorpen, ressorterend onder het kwartier Rotterdam. Aangelegd 1629, afschriften, vermoedelijk gelijktijdig, 1629"
+    ]
+  },
+  "navDate": "1629-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213835.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ordinaris verpondingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CF2BDA6A9F2040C7B8296FF4A65A90F5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4082. Bleiswijk, 1629"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CF2BDA6A9F2040C7B8296FF4A65A90F5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bleiswijk, 1629"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C143C31464684B258FA0BC5CEED46D9D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4084. Hillegersberg en Rotteban, Schiebroek, 1629"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C143C31464684B258FA0BC5CEED46D9D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Hillegersberg en Rotteban, Schiebroek, 1629"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

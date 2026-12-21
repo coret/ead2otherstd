@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214597.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rapporten van de stadsarchitect en stadsbazen aan de Commissie van Beheer over de uitvoering van stadswerken, en requesten door derden om te mogen bouwen, 1839-1855"
+    ]
+  },
+  "navDate": "1839-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214482.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EEF28E539DAD485EB6DAC240AC74D030",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4700. 1850, 1850"
+        ]
+      },
+      "navDate": "1850-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EEF28E539DAD485EB6DAC240AC74D030",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1850, 1850"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4FD5DBB1DEDE48F28A06816B06CD4CD4",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4701. 1851, 1851"
+        ]
+      },
+      "navDate": "1851-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4FD5DBB1DEDE48F28A06816B06CD4CD4",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1851, 1851"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A5A53F28347D4F01B0369825380AD3B1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4702. 1852, 1852"
+        ]
+      },
+      "navDate": "1852-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A5A53F28347D4F01B0369825380AD3B1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1852, 1852"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/72A7B9E76F1B4B1B99B42F89E22F568C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4703. 1853, 1853"
+        ]
+      },
+      "navDate": "1853-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/72A7B9E76F1B4B1B99B42F89E22F568C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1853, 1853"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B53EFF4A74F54BF0B8F0A7F44985F67F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4704. 1855, 1855"
+        ]
+      },
+      "navDate": "1855-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B53EFF4A74F54BF0B8F0A7F44985F67F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1855, 1855"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

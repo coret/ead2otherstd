@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210862.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(2616-2618) Rekeningen van schout en ambachtsbewaarders wegens het grafelijkheids- lastgeld en het lastgeld en de boeten over 1712-1792, afschriften"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210861.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/36A175CB47634D0D813C719B97A9D1FA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1712. 1712-1743, 1712-1743"
+        ]
+      },
+      "navDate": "1712-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/36A175CB47634D0D813C719B97A9D1FA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1712-1743, 1712-1743"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/99C29D1377674D19861D7BECE5A2EA36",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1713. 1744-1774, 1744-1774"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/99C29D1377674D19861D7BECE5A2EA36",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1744-1774, 1744-1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B19D8C6CA8F64F2BA4EE37A91713B37B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1714. 1775-1792, 1775-1792"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B19D8C6CA8F64F2BA4EE37A91713B37B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1775-1792, 1775-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

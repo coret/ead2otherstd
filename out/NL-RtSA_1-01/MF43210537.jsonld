@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210537.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Beheer van eigendommen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210268.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendommen en bezittingen, niet vallend onder de bijzondere of heerlijke eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/ED9B4F3570B34D629FD488E5FDD7B3EC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1505. Stukken betreffende het beheer van het logement te 's-Gravenhage, 1696-1799"
+        ]
+      },
+      "navDate": "1696-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/ED9B4F3570B34D629FD488E5FDD7B3EC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het beheer van het logement te 's-Gravenhage, 1696-1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8A3C65C0D9BA42E39EF59E093D316611",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1506. Inventaris van de inboedel van het logement, 1752, met aantekeningen, 1752"
+        ]
+      },
+      "navDate": "1752-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8A3C65C0D9BA42E39EF59E093D316611",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van de inboedel van het logement, 1752, met aantekeningen, 1752"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/954755A208B9465BB2CA794B357FD9E8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1507. Inventaris van het roerende goed op het stadsbinnenjacht met enkele stukken betreffende dit schip, 1745-1786"
+        ]
+      },
+      "navDate": "1745-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/954755A208B9465BB2CA794B357FD9E8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van het roerende goed op het stadsbinnenjacht met enkele stukken betreffende dit schip, 1745-1786"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/20191799EC414CB6BC6463A80A803DC8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1508. Stukken betreffende het gebruik van de Doelen na een uitbreiding, 1764-1780"
+        ]
+      },
+      "navDate": "1764-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/20191799EC414CB6BC6463A80A803DC8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het gebruik van de Doelen na een uitbreiding, 1764-1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

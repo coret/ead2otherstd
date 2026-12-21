@@ -1,0 +1,224 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210753.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Bestuur"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210748.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Benthuizen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2CCE1A8312D140F7AD20E567254DA274",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1640. Stukken ingekomen bij de stad als heren van Benthuizen, 1724-1849"
+        ]
+      },
+      "navDate": "1724-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2CCE1A8312D140F7AD20E567254DA274",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken ingekomen bij de stad als heren van Benthuizen, 1724-1849"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B2017F9CFBD640889FBE2223C147D06D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1641. Stukken betreffende de aanstelling van ambachtsfunctionarissen, 1708-1776"
+        ]
+      },
+      "navDate": "1708-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B2017F9CFBD640889FBE2223C147D06D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de aanstelling van ambachtsfunctionarissen, 1708-1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/35CD3D13341044C3B4101322F47F9690",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1644. Akte houdende overeenkomst tussen Gerard van Wijngaarden als heer van Benthuizen en de stad Gouda, waarbij de stad beleend wordt met het recht van overtoom op de Hildam en het recht van doorvaart naar de Oude Rijn onder condities van een uitspraak van het Hof en de Rekenkamer (1589), gewaarmerkte copie van de secretaris van Gouda Cornelis Jobsz., 1589, met een bijlage (1589), 1589"
+        ]
+      },
+      "navDate": "1589-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/35CD3D13341044C3B4101322F47F9690",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst tussen Gerard van Wijngaarden als heer van Benthuizen en de stad Gouda, waarbij de stad beleend wordt met het recht van overtoom op de Hildam en het recht van doorvaart naar de Oude Rijn onder condities van een uitspraak van het Hof en de Rekenkamer (1589), gewaarmerkte copie van de secretaris van Gouda Cornelis Jobsz., 1589, met een bijlage (1589), 1589"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D317A147412D4A4E9BC60660365D18C9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1645. Stukken betreffende de belening door de stad Rotterdam, als heer van Benthuizen, van de stad Gouda, met het recht van overtoom op de Hildam (1589-1699), 1720"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D317A147412D4A4E9BC60660365D18C9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de belening door de stad Rotterdam, als heer van Benthuizen, van de stad Gouda, met het recht van overtoom op de Hildam (1589-1699), 1720"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/84795B7455F340CDA3A0805FA0451670",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1646. Akte houdende overeenkomst tussen de steden Rotterdam en Gouda tot vernietiging van een onlosbare rente door Gouda verplicht te betalen volgens de overeenkomst van 1589, 1821-1823"
+        ]
+      },
+      "navDate": "1821-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/84795B7455F340CDA3A0805FA0451670",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte houdende overeenkomst tussen de steden Rotterdam en Gouda tot vernietiging van een onlosbare rente door Gouda verplicht te betalen volgens de overeenkomst van 1589, 1821-1823"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C9EA5AF49A284F9E9B16F2931A4D3408",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1647. Stukken betreffende het onderhoud van de sluis in de Hoogeveense vaart en de Gooltjesbrug, waarin bijgedragen moet worden door de steden Gouda, Haarlem en Dordrecht, 1604-1709"
+        ]
+      },
+      "navDate": "1604-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C9EA5AF49A284F9E9B16F2931A4D3408",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het onderhoud van de sluis in de Hoogeveense vaart en de Gooltjesbrug, waarin bijgedragen moet worden door de steden Gouda, Haarlem en Dordrecht, 1604-1709"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BCE9F1951EFB4B45B3E13D5D9A19C742",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1648. Stukken betreffende een geschil over het ius patronatus lopend 1768-1777, gelijktijdige afschriften, en deels gewaarmerkte afschriften van stukken 1386-1751, 1770"
+        ]
+      },
+      "navDate": "1770-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BCE9F1951EFB4B45B3E13D5D9A19C742",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een geschil over het ius patronatus lopend 1768-1777, gelijktijdige afschriften, en deels gewaarmerkte afschriften van stukken 1386-1751, 1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DC82BD6F959D4ED985626E87C9060C7A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1649. Akten van verhuur der heerlijke visrechten te Benthuizen, 1800-1822"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DC82BD6F959D4ED985626E87C9060C7A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur der heerlijke visrechten te Benthuizen, 1800-1822"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

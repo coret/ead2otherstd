@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209779.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de verkiezingen voor de Nationale Vergadering en het Provinciaal bestuur van Holland, 1796"
+    ]
+  },
+  "navDate": "1796-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209778.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Nationaal burgerrecht en verkiezingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D0BCB6D92FBF40C38C0A7C4EC3B7B0AB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "979. Lijsten van stemgerechtigde burgers in de Grondvergaderingen van het 41e t/m 44e district (Rotterdam, met 106 Grondvergaderingen), januari 1796, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D0BCB6D92FBF40C38C0A7C4EC3B7B0AB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijsten van stemgerechtigde burgers in de Grondvergaderingen van het 41e t/m 44e district (Rotterdam, met 106 Grondvergaderingen), januari 1796, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E08E6B29E0094317A8EABEF76D2EFD1D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "980. Processen-verbaal van de aanwijzing van kiesmannen door de Grondvergaderingen met het oog op de verkiezing van representanten voor de Nationale Vergadering op 26 januari 1796, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E08E6B29E0094317A8EABEF76D2EFD1D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Processen-verbaal van de aanwijzing van kiesmannen door de Grondvergaderingen met het oog op de verkiezing van representanten voor de Nationale Vergadering op 26 januari 1796, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AC6C4DCB2C35486C8E1F71E72F433B29",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "981. Processen-verbaal van de aanwijzing van kiesmannen door de Grondvergaderingen met het oog op de verkiezing van representanten voor het provinciaal bestuur op 16 februari 1796; met verklaringen van vertrouwen in het plaatselijk bestuur, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AC6C4DCB2C35486C8E1F71E72F433B29",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Processen-verbaal van de aanwijzing van kiesmannen door de Grondvergaderingen met het oog op de verkiezing van representanten voor het provinciaal bestuur op 16 februari 1796; met verklaringen van vertrouwen in het plaatselijk bestuur, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F79E3B919B5641AF8248E9FCFA44D676",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "982. Einduitslagen, lijsten van de stembureau's met hun bezetting, voorschriften en formulieren betreffende beide verkiezingen, genummerd A 1-6, B 1-2, 1796"
+        ]
+      },
+      "navDate": "1796-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F79E3B919B5641AF8248E9FCFA44D676",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Einduitslagen, lijsten van de stembureau's met hun bezetting, voorschriften en formulieren betreffende beide verkiezingen, genummerd A 1-6, B 1-2, 1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

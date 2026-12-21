@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210866.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(2620-2623) Rekeningen van schout en ambachtsbewaarders wegens de afkooppenningen, de penningen geprocedeerd bij verkoping van de geabandonneerde landen en de interessen van de rentebrieven, obligatiën en schuldbrieven over 1715-1792, afschriften"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210861.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/948E83DF11184DE2BEEB8641A573C75E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1716. 1715-1732, 1715-1732"
+        ]
+      },
+      "navDate": "1715-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/948E83DF11184DE2BEEB8641A573C75E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1715-1732, 1715-1732"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7E141EB2B6E84D39A3B741986AFC9482",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1717. 1733-1753, 1733-1753"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7E141EB2B6E84D39A3B741986AFC9482",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1733-1753, 1733-1753"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6DBA0B1B89A6410D91EADE1489D37263",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1718. 1754-1774, 1754-1774"
+        ]
+      },
+      "navDate": "1754-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6DBA0B1B89A6410D91EADE1489D37263",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1754-1774, 1754-1774"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/72DC908358164A89B1E80E2EF06F8DD3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1719. 1775-1792, 1775-1792"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/72DC908358164A89B1E80E2EF06F8DD3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1775-1792, 1775-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

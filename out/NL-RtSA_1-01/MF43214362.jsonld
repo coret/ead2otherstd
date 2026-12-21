@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214362.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Jaarregisters van overledenen, gehouden door de secretaris belast met de invordering van de collaterale successie op grond van art. 25 van de ordonnantie van 1805 october 4, 1806-1811"
+    ]
+  },
+  "navDate": "1806-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214357.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Collaterale successie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B140B611198E424E8517E91F4513DB4C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4506. 1806, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B140B611198E424E8517E91F4513DB4C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/384D5937D9644A739E586B42ADB85AAC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4507. 1807, 1807"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/384D5937D9644A739E586B42ADB85AAC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1807, 1807"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76B808AB8F684B5DA252AC4357287EEE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4509. 1809, 1809"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76B808AB8F684B5DA252AC4357287EEE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1809, 1809"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211889.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Buitenlandse beurtvaart"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211798.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schippersbeurtvaart"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A2274885EDCF41E5A71256232FDF019C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2504. Missiven van Mechelen met betrekking tot de beurtvaart tussen beide steden, 1518-1616"
+        ]
+      },
+      "navDate": "1518-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A2274885EDCF41E5A71256232FDF019C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven van Mechelen met betrekking tot de beurtvaart tussen beide steden, 1518-1616"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/33ADA50F020648CDBCDD4A50A376EE7F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2512. Stukken betreffende het recht van vrije lading voor Rotterdamse schippers te Dieppe onder bedinging van een wederzijds recht, 1619"
+        ]
+      },
+      "navDate": "1619-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/33ADA50F020648CDBCDD4A50A376EE7F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het recht van vrije lading voor Rotterdamse schippers te Dieppe onder bedinging van een wederzijds recht, 1619"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0296C1D4C65B4C12B7FAC4D071FB1205",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2513. Stukken betreffende de beurtvaart op Rouen en St. Valery, 1656-1687"
+        ]
+      },
+      "navDate": "1656-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0296C1D4C65B4C12B7FAC4D071FB1205",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de beurtvaart op Rouen en St. Valery, 1656-1687"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

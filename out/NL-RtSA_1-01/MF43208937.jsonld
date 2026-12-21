@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208937.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Concept resoluties, 1803-1808"
+    ]
+  },
+  "navDate": "1803-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208909.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8F1E1076971A4E338FA2E1F0819EFAF8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "302. 1803, 1803"
+        ]
+      },
+      "navDate": "1803-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8F1E1076971A4E338FA2E1F0819EFAF8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1803, 1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/314D270FEB76443CBC5F1D4D37AFDAF5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "303. 1804, 1804"
+        ]
+      },
+      "navDate": "1804-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/314D270FEB76443CBC5F1D4D37AFDAF5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1804, 1804"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8EFA84290BD54367BD406FF1B782DC09",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "304. 1805, 1805"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8EFA84290BD54367BD406FF1B782DC09",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1805, 1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/94B8D6D33E084B5A9FF077D32F06971F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "305. 1806, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/94B8D6D33E084B5A9FF077D32F06971F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/90836F545A55451AB5C35853159852A5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "306. 1807-1808 januari 29, 1807-1808"
+        ]
+      },
+      "navDate": "1807-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/90836F545A55451AB5C35853159852A5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1807-1808 januari 29, 1807-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

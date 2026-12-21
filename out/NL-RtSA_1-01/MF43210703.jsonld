@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210703.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van burgemeesteren ten aanzien van de heerlijkheden de stad in eigendom toebehorende, 1705-1849"
+    ]
+  },
+  "navDate": "1705-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210702.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemeen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/00B92178F1684FC7B46E9DDCC6E8C376",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1601. 1705-1753, 1705-1753"
+        ]
+      },
+      "navDate": "1705-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/00B92178F1684FC7B46E9DDCC6E8C376",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1705-1753, 1705-1753"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/549C3B9CEC994562B099EBA317AF4CB7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1602. 1755-1780 april 27, 1755-1780"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/549C3B9CEC994562B099EBA317AF4CB7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1755-1780 april 27, 1755-1780"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/00BAF51785D84E849FF6B4B1D07D9019",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1603. 1780 april 29-1795 mei 6, 1780-1795"
+        ]
+      },
+      "navDate": "1780-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/00BAF51785D84E849FF6B4B1D07D9019",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1780 april 29-1795 mei 6, 1780-1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1F47EA5F2C534963848145968EA1A03C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1604. 1795 januari 20 (sic)-1849, 1795-1849"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1F47EA5F2C534963848145968EA1A03C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795 januari 20 (sic)-1849, 1795-1849"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

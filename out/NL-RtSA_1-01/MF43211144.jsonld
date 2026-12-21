@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211144.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Recht van zwanendrift"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/64747348825C429F9E9D71FF14104E4A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1913. Akte, waarbij Margaretha gravin van der Marck een schikking treft met Nicolaas van Assendelft in een proces over diens recht tot het houden van vier paar zwanen, 1570"
+        ]
+      },
+      "navDate": "1570-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/64747348825C429F9E9D71FF14104E4A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, waarbij Margaretha gravin van der Marck een schikking treft met Nicolaas van Assendelft in een proces over diens recht tot het houden van vier paar zwanen, 1570"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

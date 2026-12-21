@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215257.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Uitspraak- en inspectieboeken 1710 april 25-1856 juni 25"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215256.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inventaris"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D0FDECD6B9FA4543B52BA735303A911A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5209. 1710 april 25-1719 mei 9, 1710-1719"
+        ]
+      },
+      "navDate": "1710-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D0FDECD6B9FA4543B52BA735303A911A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1710 april 25-1719 mei 9, 1710-1719"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0BCCB111D24D4B8CAABB7FF91C11D07F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5210. 1719 mei 22-1726 november 7, 1719-1726"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0BCCB111D24D4B8CAABB7FF91C11D07F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1719 mei 22-1726 november 7, 1719-1726"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DF8909CFBC434F17BC27C6BB1C7A097A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5211. 1727 januari 16-1739 februari 18, 1727-1739"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DF8909CFBC434F17BC27C6BB1C7A097A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1727 januari 16-1739 februari 18, 1727-1739"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

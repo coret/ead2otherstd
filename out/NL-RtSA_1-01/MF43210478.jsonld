@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210478.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de uitgifte van percelen aan de Leuvehaven, met de daarop gevolgde procedures, 1612-1622"
+    ]
+  },
+  "navDate": "1612-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210471.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van verkoop en uitgifte in erfpacht door de stad"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4876B1802DE6448B8E1410834951B169",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1471. Stukken betreffende de met de verkoop samenhangende procedures, 1612-1622, 1612-1622"
+        ]
+      },
+      "navDate": "1612-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4876B1802DE6448B8E1410834951B169",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de met de verkoop samenhangende procedures, 1612-1622, 1612-1622"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

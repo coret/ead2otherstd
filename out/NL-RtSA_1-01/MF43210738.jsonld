@@ -1,0 +1,168 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210738.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Landsheerlijke goederen en rechten aangekocht uit de domeinen tijdens de eerste jaren van de opstand"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210701.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Heerlijke goederen en rechten"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210739.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de aankoop door de stad Rotterdam van percelen grafelijkheidsdomeinen en rechten te weten: <br/>1 baljuw- en schoutambt van Rotterdam <br/>2 baljuw- en dijkgraafambt van Schieland <br/>3 het recht van de waag in Rotterdam <br/>4 het recht van de zegelrij en ellemaat <br/>5 de erfpacht van panden in de 's Gravenstraat en Lomberdstraat <br/>6 een 'maat' die Pieter Allartsz. in pacht heeft <br/>7 het recht van de gruit <br/>8 de bier- en de roertol van de wijnen <br/>9 voormalige geestelijke goederen te Charlois, 1575-1581"
+        ]
+      },
+      "navDate": "1575-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/96500B33C0964AFCAC998CDAFB2A03B2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1633. Instructies en ordonnanties voor baljuw en schout van de stad (1571) -1645, waaronder concepten en afschriften"
+        ]
+      },
+      "navDate": "1571-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/96500B33C0964AFCAC998CDAFB2A03B2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Instructies en ordonnanties voor baljuw en schout van de stad (1571) -1645, waaronder concepten en afschriften"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8A4936524DBF4040BBFBAD7F85C7F5A9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1634. Stukken met betrekking tot de betwisting door Adriaan van der Does van zijn verval van het dijkgraaf- en baljuwsambt van Schieland, en door Philips van Assendelft van zijn verval van een rente op dit ambt, (1563-1578), waaronder de benoeming van Van der Does in 1563 in gewaarmerkt extract, 1676"
+        ]
+      },
+      "navDate": "1563-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8A4936524DBF4040BBFBAD7F85C7F5A9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken met betrekking tot de betwisting door Adriaan van der Does van zijn verval van het dijkgraaf- en baljuwsambt van Schieland, en door Philips van Assendelft van zijn verval van een rente op dit ambt, (1563-1578), waaronder de benoeming van Van der Does in 1563 in gewaarmerkt extract, 1676"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AB8537B4B83B4BD5A423A1DF4A5DD22D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1635. Dossier van het geschil tussen de stad en mr. Aarnout van Zuylen van Nijevelt als baljuw-dijkgraaf van Schieland over het al dan niet tijdelijk bekleden van dit ambt, 1707"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AB8537B4B83B4BD5A423A1DF4A5DD22D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier van het geschil tussen de stad en mr. Aarnout van Zuylen van Nijevelt als baljuw-dijkgraaf van Schieland over het al dan niet tijdelijk bekleden van dit ambt, 1707"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F727238EA41241089858536C28A886A5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1636. Stukken betreffende een protest van de minderheid in de vroedschap tegen een herbenoeming van mr. Aarnout van Zuylen van Nijevelt, 1718"
+        ]
+      },
+      "navDate": "1718-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F727238EA41241089858536C28A886A5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een protest van de minderheid in de vroedschap tegen een herbenoeming van mr. Aarnout van Zuylen van Nijevelt, 1718"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1DB6D43B0A504830812AC152AC2308C9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1637. Stukken betreffende het recht van de gruit, 1750-1761"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1DB6D43B0A504830812AC152AC2308C9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het recht van de gruit, 1750-1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

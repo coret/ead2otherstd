@@ -1,0 +1,466 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208812.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De municipaliteit"
+    ]
+  },
+  "navDate": "1795-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208796.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van provisionele wethouders en raden, de raad en de municipaliteit, 1795-1808"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/31D7E5D12BB1404F893E6DA3B2AFA076",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "201. 1798 maart 17 juni 17, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/31D7E5D12BB1404F893E6DA3B2AFA076",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1798 maart 17 juni 17, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5DEC41C030E64E5A87DB5AC4853D045F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "202. 1798 juni 18 september, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5DEC41C030E64E5A87DB5AC4853D045F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1798 juni 18 september, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1E69F7E5E61B4C54A4166BC6F49F8F21",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "203. 1798 oktober december, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1E69F7E5E61B4C54A4166BC6F49F8F21",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1798 oktober december, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/61884502353B4D1C9EF26B3501C3A26F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "204. 1799 januari maart, 1799"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/61884502353B4D1C9EF26B3501C3A26F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1799 januari maart, 1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4FFBBD8EB7E04794B68C7B0B7002C257",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "205. 1799 april juni, 1799"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4FFBBD8EB7E04794B68C7B0B7002C257",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1799 april juni, 1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1E8A7EAE9F9E43D3880B2FE2292596A5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "206. 1799 juli september, 1799"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1E8A7EAE9F9E43D3880B2FE2292596A5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1799 juli september, 1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/880FA1F31FFF424FB7D574A2746A3381",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "207. 1799 oktober december, 1799"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/880FA1F31FFF424FB7D574A2746A3381",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1799 oktober december, 1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87969B4B5935480AA315F64986C2898C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "208. 1800 januari maart, 1800"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87969B4B5935480AA315F64986C2898C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1800 januari maart, 1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4F7AB06B7433411991F2073FD433CD68",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "209. 1800 april juni, 1800"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4F7AB06B7433411991F2073FD433CD68",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1800 april juni, 1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/58DB6DE0EC284D2AACC02D74C14AAE83",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "210. 1800 juli september, 1800"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/58DB6DE0EC284D2AACC02D74C14AAE83",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1800 juli september, 1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/89B4602491C6450AA1012B6D940F2154",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "211. 1800 oktober december, 1800"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/89B4602491C6450AA1012B6D940F2154",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1800 oktober december, 1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2BD4C89E4F9F464DA4F342943E0CFB54",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "212. 1801 januari maart, 1801"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2BD4C89E4F9F464DA4F342943E0CFB54",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1801 januari maart, 1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/24133F88927C4D62A410FDC58A241285",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "213. 1801 april juni, 1801"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/24133F88927C4D62A410FDC58A241285",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1801 april juni, 1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/38A25051507E4B5E8545F585C0FF1F8D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "214. 1801 juli september, 1801"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/38A25051507E4B5E8545F585C0FF1F8D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1801 juli september, 1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/02C03E74490F40C79115B36554FF234B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "215. 1801 oktober december, 1801"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/02C03E74490F40C79115B36554FF234B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1801 oktober december, 1801"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AF97777346EA494EA2747224BD0D2BF1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "216. 1802 januari maart, 1802"
+        ]
+      },
+      "navDate": "1802-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AF97777346EA494EA2747224BD0D2BF1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1802 januari maart, 1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7076822789FA41CCB83D4605BFC87AF9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "217. 1802 april juni, 1802"
+        ]
+      },
+      "navDate": "1802-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7076822789FA41CCB83D4605BFC87AF9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1802 april juni, 1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/94A3153DF9E449F5981D7148BFC687D1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "218. 1802 juli september, 1802"
+        ]
+      },
+      "navDate": "1802-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/94A3153DF9E449F5981D7148BFC687D1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1802 juli september, 1802"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2ED93DEC9A4540C28D645BF07CEFC4ED",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "219. 1802 oktober-1803 januari 26, 1802-1803"
+        ]
+      },
+      "navDate": "1802-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2ED93DEC9A4540C28D645BF07CEFC4ED",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1802 oktober-1803 januari 26, 1802-1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

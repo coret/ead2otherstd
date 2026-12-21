@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209630.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Register met formulieren van akten en brieven, 1810"
+    ]
+  },
+  "navDate": "1810-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209629.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Huishoudelijke zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B09501AD02194BEF859CB587196B3D0A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "880. ca. 1775, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B09501AD02194BEF859CB587196B3D0A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "ca. 1775, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8B282A7ABDBE44D286C2967DEE1FC8E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "881. ca. 1775, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8B282A7ABDBE44D286C2967DEE1FC8E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "ca. 1775, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA59BEF3F8A14DB78B9E1B52805B6B3E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "882. ca. 1800/1810, 1800-1810"
+        ]
+      },
+      "navDate": "1800-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA59BEF3F8A14DB78B9E1B52805B6B3E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "ca. 1800/1810, 1800-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

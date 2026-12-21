@@ -1,0 +1,108 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215075.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Archieven van stedelijke commissies en instellingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Oud Archief van de Stad Rotterdam (OSA)"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215076.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de commissarissen van de leenbank 1635-1905"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215137.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de commissarissen van de wisselbank 1660-1813"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215207.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de commissarissen van de Goudse straatweg 1678-1857"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215245.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de redetrekkers of rooimeesters 1707-1857"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215274.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de commissarissen c.q. Het bureau belast met de inkwartiering, verzorging en kazernering van militairen 1795-1896"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215371.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de Dijkgraaf en Heemraden van Katendrecht 1726-1887"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

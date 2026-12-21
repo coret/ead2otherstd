@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211588.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Walvisvangst"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211555.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Zeevisserij"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FA9C3023ADA04934853C0898F1A99B47",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2257. Memories betreffende de walvisvangst, 1669-1722"
+        ]
+      },
+      "navDate": "1669-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FA9C3023ADA04934853C0898F1A99B47",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memories betreffende de walvisvangst, 1669-1722"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

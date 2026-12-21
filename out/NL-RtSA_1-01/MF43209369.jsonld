@@ -1,0 +1,168 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209369.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Privilegeregisters"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208576.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken van algemene aard"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5EB6E7A0A8DB4C46BB802B94C14DBD59",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "683. Register, houdende afschriften van akten van 1336-1485, 1516 en 1548, aangelegd midden 15de eeuw, 'Privilegiën en handvesten der stad Rotterdam', 1 band, 1336-1485, 1516 en 1548"
+        ]
+      },
+      "navDate": "1336-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5EB6E7A0A8DB4C46BB802B94C14DBD59",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register, houdende afschriften van akten van 1336-1485, 1516 en 1548, aangelegd midden 15de eeuw, 'Privilegiën en handvesten der stad Rotterdam', 1 band, 1336-1485, 1516 en 1548"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E164404A1ED64272B642794FAD9F6B65",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "684. Oude omslag van het katern thans in inventaris nr. 683, 1336-1485, 1516 en 1548"
+        ]
+      },
+      "navDate": "1336-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E164404A1ED64272B642794FAD9F6B65",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Oude omslag van het katern thans in inventaris nr. 683, 1336-1485, 1516 en 1548"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4E6D0D77725D4F619815052C4DD8157B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "685. Register, houdende afschriften van akten van 1328-1673, aangelegd 1571, 'Perkamenten recueil der privilegiën van de stad Rotterdam', 1328-1673, 1571"
+        ]
+      },
+      "navDate": "1328-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4E6D0D77725D4F619815052C4DD8157B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register, houdende afschriften van akten van 1328-1673, aangelegd 1571, 'Perkamenten recueil der privilegiën van de stad Rotterdam', 1328-1673, 1571"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209370.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers, 1270-1704"
+        ]
+      },
+      "navDate": "1270-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5D8E2CE716C443A6A2B10179C0ECE546",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "688. Groot privilege van hertogin Maria van Bourgondië, (1477), vermoedelijk gelijktijdig, gewaarmerkt afschrift, gevolgd door afschriften van de akte houdende consent tot vestiging te Rotterdam aan de 'broodzusters', (1485) en van eden voor functionarissen van de stad"
+        ]
+      },
+      "navDate": "1477-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5D8E2CE716C443A6A2B10179C0ECE546",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Groot privilege van hertogin Maria van Bourgondië, (1477), vermoedelijk gelijktijdig, gewaarmerkt afschrift, gevolgd door afschriften van de akte houdende consent tot vestiging te Rotterdam aan de 'broodzusters', (1485) en van eden voor functionarissen van de stad"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8BD6726AA45A4470A7943BAFBD3E29F7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "689. Register houdende gerechtelijke vonnissen van blijvend belang van 1477-1571, 1613 en 1654 in zaken waarin Rotterdam partij was, aangelegd ca. 1575, 'Register van sententiën beroerende de stede van Rotterdamme', 1477-1571, 1613 en 1654, ca. 1575"
+        ]
+      },
+      "navDate": "1477-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8BD6726AA45A4470A7943BAFBD3E29F7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende gerechtelijke vonnissen van blijvend belang van 1477-1571, 1613 en 1654 in zaken waarin Rotterdam partij was, aangelegd ca. 1575, 'Register van sententiën beroerende de stede van Rotterdamme', 1477-1571, 1613 en 1654, ca. 1575"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

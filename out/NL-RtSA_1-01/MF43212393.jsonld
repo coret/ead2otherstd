@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212393.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties van de Staten van Holland, 1575-1698"
+    ]
+  },
+  "navDate": "1575-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212386.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Algemene stukken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5E477AA41B42434EB053ADBAF340B321",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2942. feb. 1672-okt. 1672, 1672"
+        ]
+      },
+      "navDate": "1672-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5E477AA41B42434EB053ADBAF340B321",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "feb. 1672-okt. 1672, 1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

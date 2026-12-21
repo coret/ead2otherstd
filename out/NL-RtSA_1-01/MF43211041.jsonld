@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211041.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van belening met de ambachtsheerlijkheid Kralingen en/of het slot Honingen, 1355-1657"
+    ]
+  },
+  "navDate": "1355-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211040.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verwerving, leenverband en begrenzing"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/177F8879841240C2AF210F4CBC9AF852",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1837. Belening van Ogier van Kralingen door Magaretha hertogin van Beieren met het huis Kralingen (Honingen) ca., 1383, met drie afschriften 17de en 18de eeuw; met vidimus door Willem, abt van Egmond, 1429, met twee afschriften 17de en 18de eeuw, 1383-1429"
+        ]
+      },
+      "navDate": "1383-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/177F8879841240C2AF210F4CBC9AF852",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Ogier van Kralingen door Magaretha hertogin van Beieren met het huis Kralingen (Honingen) ca., 1383, met drie afschriften 17de en 18de eeuw; met vidimus door Willem, abt van Egmond, 1429, met twee afschriften 17de en 18de eeuw, 1383-1429"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/402778F63F13489C842EDC71606F929C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1838. Belening van Jan van der Leck door Philips hertog van Bourgondie met het huis en de ambachtsheerlijkheid van Kralingen en andere heerlijkheden, 1439, gewaarmerkt afschrift uit het register der Leenkamer van Holland, met twee afschriften 18de eeuw, 1439"
+        ]
+      },
+      "navDate": "1439-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/402778F63F13489C842EDC71606F929C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Jan van der Leck door Philips hertog van Bourgondie met het huis en de ambachtsheerlijkheid van Kralingen en andere heerlijkheden, 1439, gewaarmerkt afschrift uit het register der Leenkamer van Holland, met twee afschriften 18de eeuw, 1439"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6A822EF482524C528B8B7EB035C9E596",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1839. Belening van Aleid van Kijfhoek door de hertogen Maximiliaan en Philips met het huis en de ambachtsheerlijkheid van Kralingen en andere heerlijkheden, 1485, 2 afschriften 17de en 18de eeuw, 1485"
+        ]
+      },
+      "navDate": "1485-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6A822EF482524C528B8B7EB035C9E596",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Aleid van Kijfhoek door de hertogen Maximiliaan en Philips met het huis en de ambachtsheerlijkheid van Kralingen en andere heerlijkheden, 1485, 2 afschriften 17de en 18de eeuw, 1485"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/517F26FDB3BD49C5B13A7ACADE5EA41C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1840. Belening van Gerard van Assendelft door de Staten van Holland en West-Friesland met het huis en de ambachtsheerlijkheid van Kralingen en andere heerlijkheden, 1621, met afschrift ca. 1650, 1621-1650"
+        ]
+      },
+      "navDate": "1621-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/517F26FDB3BD49C5B13A7ACADE5EA41C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Gerard van Assendelft door de Staten van Holland en West-Friesland met het huis en de ambachtsheerlijkheid van Kralingen en andere heerlijkheden, 1621, met afschrift ca. 1650, 1621-1650"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BD63033F7AC7486DBEF525A3B152C60C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1841. Belening van Margaretha van Assendelft door de Staten van Holland en West- Friesland met het huis en de ambachtsheerlijkheid van Kralingen, 1653, afschrift eind 17de eeuw, 1653"
+        ]
+      },
+      "navDate": "1653-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BD63033F7AC7486DBEF525A3B152C60C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Belening van Margaretha van Assendelft door de Staten van Holland en West- Friesland met het huis en de ambachtsheerlijkheid van Kralingen, 1653, afschrift eind 17de eeuw, 1653"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

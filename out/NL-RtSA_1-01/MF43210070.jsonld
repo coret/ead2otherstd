@@ -1,0 +1,224 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210070.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Handhaving openbare orde en veiligheid anderszins"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verdediging, handhaving orde en veiligheid, politionele aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/51A78F56D0854CA0BDAB145B46C541DE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1200a. Extract, Ordonnantie op de Klapwacht."
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/51A78F56D0854CA0BDAB145B46C541DE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extract, Ordonnantie op de Klapwacht."
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/79CA31E174414A61864337A2ADE37DA0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1200b. Verordeningen betreffende handwagens (ca. 1805) en loslopende honden (1719- 1796), 1719-1805"
+        ]
+      },
+      "navDate": "1719-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/79CA31E174414A61864337A2ADE37DA0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verordeningen betreffende handwagens (ca. 1805) en loslopende honden (1719- 1796), 1719-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A7507BAE076C4C67AD91CFAE2202D2D3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1201. Akte van attestatie van bewoners aan de Hogedijk, Goudse Singel en Goudse Weg over de klapwacht aldaar, 1757"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A7507BAE076C4C67AD91CFAE2202D2D3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van attestatie van bewoners aan de Hogedijk, Goudse Singel en Goudse Weg over de klapwacht aldaar, 1757"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/111CAE046CE04D1EB0848D66E1815CD5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1202. Verordeningen ter bevordering van de openbare veiligheid (1672/73); afschriften, 18de eeuw en concepten, 1790-1792"
+        ]
+      },
+      "navDate": "1790-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/111CAE046CE04D1EB0848D66E1815CD5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Verordeningen ter bevordering van de openbare veiligheid (1672/73); afschriften, 18de eeuw en concepten, 1790-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4F2F1B5BC60D4CA8B4A1262D81ADE04D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1203. Extract uit de resoluties van de Admiraliteit op de Maze met bepalingen over de afsluiting van 's lands werf door middel van bomen aan het einde van de Nieuwe Haven en het Haringvliet, 1781"
+        ]
+      },
+      "navDate": "1781-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4F2F1B5BC60D4CA8B4A1262D81ADE04D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extract uit de resoluties van de Admiraliteit op de Maze met bepalingen over de afsluiting van 's lands werf door middel van bomen aan het einde van de Nieuwe Haven en het Haringvliet, 1781"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BC268AA66A39446698F288959AA745AA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1204. Stukken betreffende de brandweer, 1716-1813"
+        ]
+      },
+      "navDate": "1716-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BC268AA66A39446698F288959AA745AA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de brandweer, 1716-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A405F5B347F0404497E0476B9470F3AF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1205. Quitantie van het stadsbestuur van Amsterdam voor de ontvangst van een stempel waarmee valse assignaten vervaardigd zijn, met omslag houdende aantekeningen, 1795"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A405F5B347F0404497E0476B9470F3AF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Quitantie van het stadsbestuur van Amsterdam voor de ontvangst van een stempel waarmee valse assignaten vervaardigd zijn, met omslag houdende aantekeningen, 1795"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EE29A11D804041E0910913B5AC4B247B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1206. Register van publieke vrouwen in het vierde arrondissement (dit is westelijk Rotterdam), 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EE29A11D804041E0910913B5AC4B247B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van publieke vrouwen in het vierde arrondissement (dit is westelijk Rotterdam), 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

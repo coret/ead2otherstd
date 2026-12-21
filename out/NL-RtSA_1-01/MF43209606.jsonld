@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209606.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Registers met instructies voor stedelijke ambtenaren, 1602-1713"
+    ]
+  },
+  "navDate": "1602-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209605.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken uitsluitend dan wel voornamelijk ambtenaren van de stad betreffende"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CB08F0C4FF3D483A860B7989C67D2F87",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "858. 1602-1705, 1602-1705"
+        ]
+      },
+      "navDate": "1602-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CB08F0C4FF3D483A860B7989C67D2F87",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1602-1705, 1602-1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/081CBFB4E911493794317D897AA2E391",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "859. 1701-1713, 1701-1713"
+        ]
+      },
+      "navDate": "1701-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/081CBFB4E911493794317D897AA2E391",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1701-1713, 1701-1713"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

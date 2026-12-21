@@ -1,0 +1,158 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211670.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De vaart door Zevenhuizen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211656.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De binnenvaart naar Amsterdam"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E5F5FCB3D594D4BAF04BAF555524153",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2319. Inventaris van loket 24, 'De vaart door Zevenhuizen', 1700-1760"
+        ]
+      },
+      "navDate": "1700-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E5F5FCB3D594D4BAF04BAF555524153",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris van loket 24, 'De vaart door Zevenhuizen', 1700-1760"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C92D4FAF82E044D79F587AE107E6D293",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2320. Request met appointement van hoogheemraden van Schieland voor het maken van een overtoom in de landscheiding tussen Zevenhuizen en Nieuwer-kerk nabij de Zevenhuizense Hoek, 1639"
+        ]
+      },
+      "navDate": "1639-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C92D4FAF82E044D79F587AE107E6D293",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request met appointement van hoogheemraden van Schieland voor het maken van een overtoom in de landscheiding tussen Zevenhuizen en Nieuwer-kerk nabij de Zevenhuizense Hoek, 1639"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2598AAA0A8BB4B8F8BE321461A69A342",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2321. Akten van attestatie voor de gerechten van Nieuwerkerk aan de IJssel en Moordrecht met betrekking tot een voormalig verlaat in de landscheiding tussen Zevenhuizen en Waddinxveen, (1632) z.d. vermoedelijk gelijktijdig, en voor het gerecht van Noord Waddinxveen, 1646"
+        ]
+      },
+      "navDate": "1632-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2598AAA0A8BB4B8F8BE321461A69A342",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van attestatie voor de gerechten van Nieuwerkerk aan de IJssel en Moordrecht met betrekking tot een voormalig verlaat in de landscheiding tussen Zevenhuizen en Waddinxveen, (1632) z.d. vermoedelijk gelijktijdig, en voor het gerecht van Noord Waddinxveen, 1646"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B33B405009444C918EC6465D89585C9B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2322. Contracten van de stad met Pieter Adriaansz. van der Braack te Zevenhuizen en met Boudewijn Dircksz. Zeeman te Nieuwerkerk aan de IJssel voor een vrije doorvaart over hun uitgeveende percelen aan weerszijden van de landscheiding, 1639"
+        ]
+      },
+      "navDate": "1639-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B33B405009444C918EC6465D89585C9B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Contracten van de stad met Pieter Adriaansz. van der Braack te Zevenhuizen en met Boudewijn Dircksz. Zeeman te Nieuwerkerk aan de IJssel voor een vrije doorvaart over hun uitgeveende percelen aan weerszijden van de landscheiding, 1639"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F2089F6A848A40CA96EDE7B2F5114A87",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2323. Akten van attestatie over de doorvaart door de Swanlese sloot en vrije overtocht over de kade aan de zuidzijde daarvan, 1644"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F2089F6A848A40CA96EDE7B2F5114A87",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van attestatie over de doorvaart door de Swanlese sloot en vrije overtocht over de kade aan de zuidzijde daarvan, 1644"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

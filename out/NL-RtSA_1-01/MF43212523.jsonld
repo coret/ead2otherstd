@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212523.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Financiële en economische zaken"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212385.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Periode van de Staten en opvolgende besturen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/46EE2A0F841147529A0833D3588CB5DD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3000. Missiven van de Staten-Generaal over de instelling, organisatie en beëindiging van een extra heffing genaamd de wederhelft van het last- en veilgeld, bestemd voor de betaling van premies aan kapers, 1697, alsmede met betrekking tot de wederinvoering, 1702, met aantekeningen tot 1707"
+        ]
+      },
+      "navDate": "1697-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/46EE2A0F841147529A0833D3588CB5DD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven van de Staten-Generaal over de instelling, organisatie en beëindiging van een extra heffing genaamd de wederhelft van het last- en veilgeld, bestemd voor de betaling van premies aan kapers, 1697, alsmede met betrekking tot de wederinvoering, 1702, met aantekeningen tot 1707"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4D2670DEE727455B80BFC615A3AFAE29",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3001. Stukken betreffende de invoering van een lening op te brengen door de dragers van ambten, ter Statenvergadering aanhangig gemaakt door Rotterdam, 1715/16, gedrukt, met retroacta in afschrift van de Zeeuwse ambtgeldlening in 1693"
+        ]
+      },
+      "navDate": "1693-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4D2670DEE727455B80BFC615A3AFAE29",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de invoering van een lening op te brengen door de dragers van ambten, ter Statenvergadering aanhangig gemaakt door Rotterdam, 1715/16, gedrukt, met retroacta in afschrift van de Zeeuwse ambtgeldlening in 1693"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2E326334FE6F4F498817D806326C161C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3005. Stukken betreffende onderhandelingen van de Generaliteit met Engeland inzake handelsbelangen in Amerika, 1758"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2E326334FE6F4F498817D806326C161C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende onderhandelingen van de Generaliteit met Engeland inzake handelsbelangen in Amerika, 1758"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

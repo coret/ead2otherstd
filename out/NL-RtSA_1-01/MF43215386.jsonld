@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215386.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Inventaris"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215371.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archief van de Dijkgraaf en Heemraden van Katendrecht 1726-1887"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A1EDB5414676448C81CC70A3D936189A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5301. Register van resoluties van Dijkgraaf en heemraden, 1806-1863"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A1EDB5414676448C81CC70A3D936189A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van resoluties van Dijkgraaf en heemraden, 1806-1863"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A9E279DC5EB9442E930C909710CECDFF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5317. Memoriën van ontvangst van kaaigeld, 1786-1806"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A9E279DC5EB9442E930C909710CECDFF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Memoriën van ontvangst van kaaigeld, 1786-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A458D153999544FAAC2192D1FB442B9B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "5324. Akte van aanstelling tot rentmeester voor C. Zoeteman, 1806"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A458D153999544FAAC2192D1FB442B9B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van aanstelling tot rentmeester voor C. Zoeteman, 1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

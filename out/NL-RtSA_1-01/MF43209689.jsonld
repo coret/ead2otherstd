@@ -1,0 +1,156 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209689.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Kerk en armen van Overschie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209661.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De jurisdictie in overschie en haar grenzen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/15823AFA54FC4AA9B9B79301640184C5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "919. Voorlopige overeenkomst tussen Delft en Rotterdam over het afhoren van (508) de armrekeningen van de Heilige Geest te Overschie, 1621-1625"
+        ]
+      },
+      "navDate": "1621-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/15823AFA54FC4AA9B9B79301640184C5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Voorlopige overeenkomst tussen Delft en Rotterdam over het afhoren van (508) de armrekeningen van de Heilige Geest te Overschie, 1621-1625"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209690.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(508 en 510) Stukken betreffende een hernieuwde regeling van de armenzorg te Overschie door Delft, Rotterdam en Schiedam, waarbij ook het kerkefonds was betrokken, 1757-1803"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209695.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "(553-555) Rekeningen van de kerk van Overschie, 1766-1808"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/79FAD05150B84A8AAD1FA4A9396F0833",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "927. (556) Rekeningen van de Heilige Geest armen, 1772-1776"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/79FAD05150B84A8AAD1FA4A9396F0833",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(556) Rekeningen van de Heilige Geest armen, 1772-1776"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/93F833EDBD014AFA921A6DE4546F3E84",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "928. Publicatie van de Weth houdende aankondiging van een collecte voor de (551) armenkas van de poorterij van Rotterdam onder Overschie en Beukelsdijk, 1775"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/93F833EDBD014AFA921A6DE4546F3E84",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Publicatie van de Weth houdende aankondiging van een collecte voor de (551) armenkas van de poorterij van Rotterdam onder Overschie en Beukelsdijk, 1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B9F6C6F556E247F2B6D9AB93A61F57B5",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "929. Missiven aan Rotterdam over kerkbestuurlijke zaken te Overschie, afkomstig van de municipaliteit aldaar, 1798-1806"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B9F6C6F556E247F2B6D9AB93A61F57B5",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Missiven aan Rotterdam over kerkbestuurlijke zaken te Overschie, afkomstig van de municipaliteit aldaar, 1798-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

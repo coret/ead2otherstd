@@ -1,0 +1,268 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209413.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Afschriften van de eerste tien delen met resoluties van de vroedschap, vervaardigd op last van burgemeesteren, resolutie 1750 december 7"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209412.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schaduwarchief"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F285E2C6284440CCAB1D1BB85C06C337",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "712. 1495-1512, 1495-1512"
+        ]
+      },
+      "navDate": "1495-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F285E2C6284440CCAB1D1BB85C06C337",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1495-1512, 1495-1512"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F529D650C3394A528A4DA03CBA05B661",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "713. 1533-1558, 1533-1558"
+        ]
+      },
+      "navDate": "1533-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F529D650C3394A528A4DA03CBA05B661",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1533-1558, 1533-1558"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/53BDA5E8FBBA479F9897AB5D436867E7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "714. 1574-1588 maart 25, 1574-1588"
+        ]
+      },
+      "navDate": "1574-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/53BDA5E8FBBA479F9897AB5D436867E7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1574-1588 maart 25, 1574-1588"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/132451B0DFB340369828E04C7EE20304",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "715. 1588 maart 28-1608 april, 1588-1608"
+        ]
+      },
+      "navDate": "1588-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/132451B0DFB340369828E04C7EE20304",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1588 maart 28-1608 april, 1588-1608"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/06686A483F7C414F9B081A162837299C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "716. 1608 oktober-1621 februari, 1608-1621"
+        ]
+      },
+      "navDate": "1608-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/06686A483F7C414F9B081A162837299C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1608 oktober-1621 februari, 1608-1621"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E272D05B488D45639735706C29E5E409",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "717. 1621 maart-1627 februari 8, 1621-1627"
+        ]
+      },
+      "navDate": "1621-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E272D05B488D45639735706C29E5E409",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1621 maart-1627 februari 8, 1621-1627"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C525887C91664F5A8FE206B69EAC5BFD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "718. 1627 februari 22-1634 oktober, 1627-1634"
+        ]
+      },
+      "navDate": "1627-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C525887C91664F5A8FE206B69EAC5BFD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1627 februari 22-1634 oktober, 1627-1634"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9C756CF7A3AB4BF8B3C26239015B081C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "719. 1634 november-1644 juni, 1634-1644"
+        ]
+      },
+      "navDate": "1634-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9C756CF7A3AB4BF8B3C26239015B081C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1634 november-1644 juni, 1634-1644"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DCF0DD76E2E7425EB8F5E80F3F83EA63",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "720. 1644 juli-1650 augustus 1, 1644-1650"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DCF0DD76E2E7425EB8F5E80F3F83EA63",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1644 juli-1650 augustus 1, 1644-1650"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/57AC3995016F432B90477AAADB5E6A98",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "721. 1650 augustus 10-1655 november, 1650-1655"
+        ]
+      },
+      "navDate": "1650-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/57AC3995016F432B90477AAADB5E6A98",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1650 augustus 10-1655 november, 1650-1655"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

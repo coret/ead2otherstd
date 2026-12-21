@@ -1,0 +1,144 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208969.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Requesten en beschikkingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208908.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Burgemeesteren en opvolgers"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208970.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers met de requesten aan burgemeesteren en de op hen volgende dagelijkse besturen, met de daarop geplaatste adviezen en beschikkingen, 1735-1811"
+        ]
+      },
+      "navDate": "1735-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A56CEEE8C2334619BF71F900D004ABAE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "335. Gezegelde minuten van 1. beschikkingen op requesten en 2. besluiten terzake van benoemingen, alle uitgegaan van de maire, voor zover niet onderworpen aan het recht van registratie, 1812-1813"
+        ]
+      },
+      "navDate": "1812-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A56CEEE8C2334619BF71F900D004ABAE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Gezegelde minuten van 1. beschikkingen op requesten en 2. besluiten terzake van benoemingen, alle uitgegaan van de maire, voor zover niet onderworpen aan het recht van registratie, 1812-1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/550979C3D2A7411F9C9C9D735491BAB1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "336. Register, houdende beschikkingen op requesten en benoemingen van de Maire, in chronologische volgorde, 1813"
+        ]
+      },
+      "navDate": "1813-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/550979C3D2A7411F9C9C9D735491BAB1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register, houdende beschikkingen op requesten en benoemingen van de Maire, in chronologische volgorde, 1813"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208984.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Requesten, vóór afdoening behandeld in de vergadering der vroedschap, 1707-1795"
+        ]
+      },
+      "navDate": "1707-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208991.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Requesten ingekomen bij burgemeesteren, 1677-1809"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BABD9AAE2CCF44D0B10BC01FB2A28174",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "358. Extracten uit de resoluties van de vroedschap, zijnde niet aan belanghebbenden ter hand gestelde beschikkingen op requesten, 1712-1785"
+        ]
+      },
+      "navDate": "1712-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BABD9AAE2CCF44D0B10BC01FB2A28174",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Extracten uit de resoluties van de vroedschap, zijnde niet aan belanghebbenden ter hand gestelde beschikkingen op requesten, 1712-1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

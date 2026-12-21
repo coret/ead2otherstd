@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212561.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Relaties met binnen- en buitenlandse vorsten voornamelijk van ceremoniële aard"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212385.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Periode van de Staten en opvolgende besturen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/440FFD3FBC2144399C70590566754ABE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3029. Stukken betreffende het bezoek van Napoleon en de keizerin met hun gevolg aan Rotterdam, 1811"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/440FFD3FBC2144399C70590566754ABE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het bezoek van Napoleon en de keizerin met hun gevolg aan Rotterdam, 1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AE608F5E339440448CD81779331E9749",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "3030. Dossier inzake de belening van de Engelse kroonjuwelen bij de Bank van Lening te Rotterdam onder borgstelling van Tymon van Volbergen, rentmeester van de Prins van Oranje, de openbare verkoop door de stad in 1650, alsmede de verdere afwikkeling met de erfgenamen van Van Volbergen en de domeinraad van de Prins, 1642-1672"
+        ]
+      },
+      "navDate": "1642-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AE608F5E339440448CD81779331E9749",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier inzake de belening van de Engelse kroonjuwelen bij de Bank van Lening te Rotterdam onder borgstelling van Tymon van Volbergen, rentmeester van de Prins van Oranje, de openbare verkoop door de stad in 1650, alsmede de verdere afwikkeling met de erfgenamen van Van Volbergen en de domeinraad van de Prins, 1642-1672"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

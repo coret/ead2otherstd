@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211621.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende een proces voor de Hoge Raad tussen Delft en Rotterdam over de Heulbrug in het dorp van Overschie, die na reparatie door Rotterdam verhoogd bleek te zijn, 1622-1645"
+    ]
+  },
+  "navDate": "1622-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211616.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De vaart naar Overschie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/583EAA319EAF4C02A7AFCF1CE3F98E38",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2282. 1622, 1622"
+        ]
+      },
+      "navDate": "1622-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/583EAA319EAF4C02A7AFCF1CE3F98E38",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1622, 1622"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

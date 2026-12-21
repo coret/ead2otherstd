@@ -1,0 +1,192 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Oud Archief van de Stad Rotterdam (OSA)"
+    ]
+  },
+  "summary": {
+    "nl": [
+      "Inventaris van het Oud Archief van de Stad Rotterdam, (1297) 1340-1813 (1896)"
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "nl": [
+          "Archief (ISIL)"
+        ]
+      },
+      "value": {
+        "nl": [
+          "NL-RtSA"
+        ]
+      }
+    },
+    {
+      "label": {
+        "nl": [
+          "Toegangscode"
+        ]
+      },
+      "value": {
+        "nl": [
+          "1-01"
+        ]
+      }
+    },
+    {
+      "label": {
+        "nl": [
+          "Datering"
+        ]
+      },
+      "value": {
+        "nl": [
+          "(1297) 1340-1813 (1896)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "nl": [
+          "Auteur"
+        ]
+      },
+      "value": {
+        "nl": [
+          "H. ten Boom en B. Woelderink"
+        ]
+      }
+    },
+    {
+      "label": {
+        "nl": [
+          "Uitgever"
+        ]
+      },
+      "value": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    },
+    {
+      "label": {
+        "nl": [
+          "Aantal manifesten"
+        ]
+      },
+      "value": {
+        "nl": [
+          "2335"
+        ]
+      }
+    },
+    {
+      "label": {
+        "nl": [
+          "Handle"
+        ]
+      },
+      "value": {
+        "nl": [
+          "https://hdl.handle.net/21.12133/2419C96B92B34BC5A28D3C8F64BD7674"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "homepage": [
+    {
+      "id": "https://opendata.archieven.nl/dataset/2419C96B92B34BC5A28D3C8F64BD7674",
+      "type": "Text",
+      "label": {
+        "nl": [
+          "Oud Archief van de Stad Rotterdam (OSA)"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://opendata.archieven.nl/download/184/EAD/2419C96B92B34BC5A28D3C8F64BD7674",
+      "type": "Dataset",
+      "label": {
+        "none": [
+          "EAD"
+        ]
+      },
+      "format": "text/xml",
+      "profile": "urn:isbn:1-931666-22-9"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208460.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bestuur"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212591.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214454.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Fabricage (openbare werken)"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43215075.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Archieven van stedelijke commissies en instellingen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z"
+    }
+  ]
+}

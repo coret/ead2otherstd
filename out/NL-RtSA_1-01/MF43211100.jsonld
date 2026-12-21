@@ -1,0 +1,124 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211100.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Andere terreinen in het ambacht Kralingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211069.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Beheer van goederen en rechten van de ambachtsheren"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CA394D8027C54BAD9CD2960CD8B1AEE0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1883. Eigendomsbewijs van een rente van een gouden Vlaamse nobel per jaar ten behoeve van Jan van der Leck, ten laste van de stad Rotterdam, van anderhalve morgen land aan de westzijde van het Langerak, 1462-1700"
+        ]
+      },
+      "navDate": "1462-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CA394D8027C54BAD9CD2960CD8B1AEE0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Eigendomsbewijs van een rente van een gouden Vlaamse nobel per jaar ten behoeve van Jan van der Leck, ten laste van de stad Rotterdam, van anderhalve morgen land aan de westzijde van het Langerak, 1462-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211101.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendomsbewijzen van erfpachtsrenten uit diverse erven te Kralingen, 1554-1655"
+        ]
+      },
+      "navDate": "1554-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C8A76EC1B0A54ACC8D41539F7B7250E6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1888. Akten van verhuur van percelen land in of bij de Voorpolder te Kralingen 1721- 1800, afschriften, 1721- 1800"
+        ]
+      },
+      "navDate": "1721-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C8A76EC1B0A54ACC8D41539F7B7250E6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van verhuur van percelen land in of bij de Voorpolder te Kralingen 1721- 1800, afschriften, 1721- 1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4B5A93F7A6DF4585A791DF1B14DDB8DD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1889. Requesten van Pieter van Alphen en Cornelis van der Hoeff aan de regering van Rotterdam tot het in gebruik krijgen van stukken grond, 1777"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4B5A93F7A6DF4585A791DF1B14DDB8DD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten van Pieter van Alphen en Cornelis van der Hoeff aan de regering van Rotterdam tot het in gebruik krijgen van stukken grond, 1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

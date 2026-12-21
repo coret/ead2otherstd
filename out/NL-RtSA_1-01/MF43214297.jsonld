@@ -1,0 +1,102 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214297.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De 40ste en 80ste penning op de verkoop van roerend en onroerend goed"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214296.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inning en verantwoording van gemene landsbelastingen en stedelijke belastingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7CAF0C91E7464DA39B5A56030744948C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4454. Stukken betreffende de heffing van een 40ste penning op de verkoop van onroerende en roerende goederen, 1599-1805"
+        ]
+      },
+      "navDate": "1599-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7CAF0C91E7464DA39B5A56030744948C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de heffing van een 40ste penning op de verkoop van onroerende en roerende goederen, 1599-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214298.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Jaarstaten van ontvangst en verantwoording van de 40ste penning op de verkoop van onroerend goed, schepen, obligaties etc, 1772-1806"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FC97D6928E544676B2282305CAA06728",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4471. Borderellen op de voorgaande staten, 1772-1805"
+        ]
+      },
+      "navDate": "1772-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FC97D6928E544676B2282305CAA06728",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Borderellen op de voorgaande staten, 1772-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

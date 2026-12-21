@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210909.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Openbare gezondheid"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210832.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Hillegersberg"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/380B242A9134476BB7948812FD0793AF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1750. (2651) Ordonnantie op het begraven binnen Hillegersberg, 1668"
+        ]
+      },
+      "navDate": "1668-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/380B242A9134476BB7948812FD0793AF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2651) Ordonnantie op het begraven binnen Hillegersberg, 1668"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B61B47780E48452FAC3309E029049E28",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1751. (2652) Ordonnantie wegens het begraven, 1744"
+        ]
+      },
+      "navDate": "1744-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B61B47780E48452FAC3309E029049E28",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2652) Ordonnantie wegens het begraven, 1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0976526460BC4AEB91D7B5628E9B2A11",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1752. (2653) Memorie ter beantwoording van de remarques van die van Cool op het request om verandering te brengen in de ordonnantie op het begraven, 1762"
+        ]
+      },
+      "navDate": "1762-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0976526460BC4AEB91D7B5628E9B2A11",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "(2653) Memorie ter beantwoording van de remarques van die van Cool op het request om verandering te brengen in de ordonnantie op het begraven, 1762"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210471.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van verkoop en uitgifte in erfpacht door de stad"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210268.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Eigendommen en bezittingen, niet vallend onder de bijzondere of heerlijke eigendommen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4D0460603A36469AA4126B71487FD154",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1469. Protocol van de akten van verkoop van de door de stad uitgegeven gronden en erven, met aantekeningen over de afrekening met de kopers, 1583-1734"
+        ]
+      },
+      "navDate": "1583-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4D0460603A36469AA4126B71487FD154",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Protocol van de akten van verkoop van de door de stad uitgegeven gronden en erven, met aantekeningen over de afrekening met de kopers, 1583-1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210478.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stukken betreffende de uitgifte van percelen aan de Leuvehaven, met de daarop gevolgde procedures, 1612-1622"
+        ]
+      },
+      "navDate": "1612-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E54CF07EF1AE4520AEF07359F750B717",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1473. Akten van openbare verkoop door de stad van panden aan de Hoogstraat en de Leuvehaven, toegewezen aan Jacob Roch, Willem Claesz. Swanevelt, Jacob Pauwelsz. en Gonda van Dueren, 1663"
+        ]
+      },
+      "navDate": "1663-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E54CF07EF1AE4520AEF07359F750B717",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten van openbare verkoop door de stad van panden aan de Hoogstraat en de Leuvehaven, toegewezen aan Jacob Roch, Willem Claesz. Swanevelt, Jacob Pauwelsz. en Gonda van Dueren, 1663"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E4254C3102414F9D8EAE70360E0BEF9A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1474. Akte van verkoop door de stad van het Reuzen-eyland met opstallen aan het College ter Admiraliteit op de Maze in ruil voor enige scheepstimmerwerven, 1689"
+        ]
+      },
+      "navDate": "1689-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E4254C3102414F9D8EAE70360E0BEF9A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop door de stad van het Reuzen-eyland met opstallen aan het College ter Admiraliteit op de Maze in ruil voor enige scheepstimmerwerven, 1689"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8A44189AA30343308EDAA8E3AF58E490",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1476. Gewaarmerkt extract uit het register met de verkoop van erven door de stad (nr. 1469), houdende de voorwaarden van de uitgifte van de erven aan het Haringvliet in 1590, 1727"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8A44189AA30343308EDAA8E3AF58E490",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Gewaarmerkt extract uit het register met de verkoop van erven door de stad (nr. 1469), houdende de voorwaarden van de uitgifte van de erven aan het Haringvliet in 1590, 1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1548432D65514A29B7A6A3744145E9F1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1477. Akte van verkoop van de opstallen van de gewezen hoedenmakerij van de heer Farijn (Varin) op stadsgrond aan de grote Vest, 1727"
+        ]
+      },
+      "navDate": "1727-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1548432D65514A29B7A6A3744145E9F1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van verkoop van de opstallen van de gewezen hoedenmakerij van de heer Farijn (Varin) op stadsgrond aan de grote Vest, 1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210500.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van uitgifte in erfpacht door de stad van percelen op het Westerse Hoofd, 1515-1561"
+        ]
+      },
+      "navDate": "1515-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/252A96AB205641DB914CC8BA5B8F04DD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1481. Dossier inzake het staven van de stedelijke eigendomsrechten op buitendijkse gronden, tegenover het hoger bestuur, bevattende akten van 1571-1790, gewaarmerkte vertalingen in het Frans, 1811/12"
+        ]
+      },
+      "navDate": "1571-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/252A96AB205641DB914CC8BA5B8F04DD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier inzake het staven van de stedelijke eigendomsrechten op buitendijkse gronden, tegenover het hoger bestuur, bevattende akten van 1571-1790, gewaarmerkte vertalingen in het Frans, 1811/12"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

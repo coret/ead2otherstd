@@ -1,0 +1,90 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213835.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Ordinaris verpondingen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213816.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Gemene landsbelastingen, beschreven middelen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FEEBB386925240209D5D904FD69A61F3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4080. Enqueste en informacie op het stuk van de verpondingen en schildtalen in het graafschap Holland, (1494), ongewaarmerkt afschrift van begin 16de eeuw"
+        ]
+      },
+      "navDate": "1494-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FEEBB386925240209D5D904FD69A61F3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Enqueste en informacie op het stuk van de verpondingen en schildtalen in het graafschap Holland, (1494), ongewaarmerkt afschrift van begin 16de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213836.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kohieren van de verpondingen van de dorpen, ressorterend onder het kwartier Rotterdam. Aangelegd 1629, afschriften, vermoedelijk gelijktijdig, 1629"
+        ]
+      },
+      "navDate": "1629-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213840.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kohier van de verpondingen, 1734"
+        ]
+      },
+      "navDate": "1734-01-01T00:00:00Z"
+    }
+  ]
+}

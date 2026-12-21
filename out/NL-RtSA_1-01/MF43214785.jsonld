@@ -1,0 +1,102 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214785.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214784.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Bouw, onderhoud en beheer van openbare werken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/078AE6DEC01043F3A969634C20555C6F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4848. 'Recueil van diversche stukken specterende tot de erven, aan de stad Rotterdam in eygendom toebehoort hebbende of nog toebehoorende. Item de Polders de 100 mergen, de Wilde veenen en Binnenwegs Polder, de Dorrekade. Nog Fyenoort en Pesthuys, het werk van het Pandersche Canaal en de Kylen. Voorts conditien van huur, reglementen voor de ponten en schouwen, de horlogien, uurwerken, het slot Honingen, d'oude Helling, logement in 's Hage en de publycque kerken etc.' Stukken van allerlei aard betreffende het beheer en onderhoud van stadseigendommen en -goederen, 1476-1770"
+        ]
+      },
+      "navDate": "1476-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/078AE6DEC01043F3A969634C20555C6F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Recueil van diversche stukken specterende tot de erven, aan de stad Rotterdam in eygendom toebehoort hebbende of nog toebehoorende. Item de Polders de 100 mergen, de Wilde veenen en Binnenwegs Polder, de Dorrekade. Nog Fyenoort en Pesthuys, het werk van het Pandersche Canaal en de Kylen. Voorts conditien van huur, reglementen voor de ponten en schouwen, de horlogien, uurwerken, het slot Honingen, d'oude Helling, logement in 's Hage en de publycque kerken etc.' Stukken van allerlei aard betreffende het beheer en onderhoud van stadseigendommen en -goederen, 1476-1770"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/53F4A589F9C14C13BBE1DE9DFF6510C3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4849. 'Alderhande zaken rakende molens, Ysselsteen, asch en vuylnis, brandspuiten, lantaarns, Goudse Straatweg, liquidatien van geweer, kopere maten van de branders en contracten van alderhande natuur.' Stukken van allerlei aard betreffende het beheer en onderhoud van stadseigendommen en -goederen, 1671-1790"
+        ]
+      },
+      "navDate": "1671-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/53F4A589F9C14C13BBE1DE9DFF6510C3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Alderhande zaken rakende molens, Ysselsteen, asch en vuylnis, brandspuiten, lantaarns, Goudse Straatweg, liquidatien van geweer, kopere maten van de branders en contracten van alderhande natuur.' Stukken van allerlei aard betreffende het beheer en onderhoud van stadseigendommen en -goederen, 1671-1790"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214786.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van aanbesteding van werken en levering van materialen, van verkoop, verhuur en verpachting. Met bijlagen, 1670-1855"
+        ]
+      },
+      "navDate": "1670-01-01T00:00:00Z"
+    }
+  ]
+}

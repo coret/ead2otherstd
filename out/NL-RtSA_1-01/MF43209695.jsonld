@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209695.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(553-555) Rekeningen van de kerk van Overschie, 1766-1808"
+    ]
+  },
+  "navDate": "1766-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209689.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kerk en armen van Overschie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7395CC68B8C0474A8ECDC7F3336C6F59",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "924. 1766-1785, 1766-1785"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7395CC68B8C0474A8ECDC7F3336C6F59",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1766-1785, 1766-1785"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9DA7294BA31F48C5B95953ADC7F76436",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "925. 1786-1805, 1786-1805"
+        ]
+      },
+      "navDate": "1786-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9DA7294BA31F48C5B95953ADC7F76436",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1786-1805, 1786-1805"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9E094718EF644F5192EE4CAA9D7EC4D3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "926. 1806-1808, 1806-1808"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9E094718EF644F5192EE4CAA9D7EC4D3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806-1808, 1806-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

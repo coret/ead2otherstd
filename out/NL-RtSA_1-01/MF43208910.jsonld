@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208910.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Resoluties, vergunningen en aanstellingen, genomen, verstrekt en verricht door burgemeesteren, 1646-1693"
+    ]
+  },
+  "navDate": "1646-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208909.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/459770F8AE634C7586CFB4A648C8629C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "274. 1646-1660 april, 1646-1660"
+        ]
+      },
+      "navDate": "1646-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/459770F8AE634C7586CFB4A648C8629C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1646-1660 april, 1646-1660"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B8E53A52FE5A4C99BA7E0A9E1D01ECF9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "275. 1660 mei-1678 oktober 22, 1660-1678"
+        ]
+      },
+      "navDate": "1660-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B8E53A52FE5A4C99BA7E0A9E1D01ECF9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1660 mei-1678 oktober 22, 1660-1678"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/63811A14B4164FC7A7A7E214360BE08E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "276. 1678 oktober 22-1693, 1678-1693"
+        ]
+      },
+      "navDate": "1678-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/63811A14B4164FC7A7A7E214360BE08E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1678 oktober 22-1693, 1678-1693"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

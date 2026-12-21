@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210875.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(2627-2630) Rekeningen van de administrerend armmeester van de Politieke Armen (sedert 1767/1768 van de regenten van het Armhuis) over 1713/1714 -1792/1793, afschriften"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210861.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B9A2EFA7473E4E24A8C8E6ABBFCFA9C9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1723. 1713/1714-1732/1733, 1713-1733"
+        ]
+      },
+      "navDate": "1713-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B9A2EFA7473E4E24A8C8E6ABBFCFA9C9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1713/1714-1732/1733, 1713-1733"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87E26CE26F6049B3B5F8143CB7A9FFC7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1724. 1733/1734-1754/1755, 1733-1755"
+        ]
+      },
+      "navDate": "1733-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87E26CE26F6049B3B5F8143CB7A9FFC7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1733/1734-1754/1755, 1733-1755"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F829E4EC6E214D7C8FBC89A4C295FF61",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1725. 1755/1756-1774/1775, 1755-1775"
+        ]
+      },
+      "navDate": "1755-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F829E4EC6E214D7C8FBC89A4C295FF61",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1755/1756-1774/1775, 1755-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/23DED595AD2749F198168437AD1CB009",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1726. 1775/1776 -1792/1793, 1775-1793"
+        ]
+      },
+      "navDate": "1775-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/23DED595AD2749F198168437AD1CB009",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1775/1776 -1792/1793, 1775-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

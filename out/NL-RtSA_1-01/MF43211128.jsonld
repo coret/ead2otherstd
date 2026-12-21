@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211128.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Veerrecht"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211121.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Ambachtsgevolgen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/744469FB1C3E449EAAF9634522B9203F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1902. Tarief van het veer over de Maas Kralingen-IJsselmonde, vastgesteld door het Hof van Holland, 1666-1811"
+        ]
+      },
+      "navDate": "1666-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/744469FB1C3E449EAAF9634522B9203F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Tarief van het veer over de Maas Kralingen-IJsselmonde, vastgesteld door het Hof van Holland, 1666-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F2BF629A06634A58B9276C24F33200D6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1903. Uittreksels uit de resolutiën van de vroedschap betreffende de veren op IJsselmonde en Katendrecht, 1704-1716"
+        ]
+      },
+      "navDate": "1704-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F2BF629A06634A58B9276C24F33200D6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Uittreksels uit de resolutiën van de vroedschap betreffende de veren op IJsselmonde en Katendrecht, 1704-1716"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/83EA96E9D5FF4445844EAF10D1F99110",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1904. Stukken betreffende verhuur, onderhoud en reglementering van de veren, 1809-1855"
+        ]
+      },
+      "navDate": "1809-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/83EA96E9D5FF4445844EAF10D1F99110",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende verhuur, onderhoud en reglementering van de veren, 1809-1855"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

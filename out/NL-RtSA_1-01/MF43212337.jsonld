@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212337.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "De lossing van slaven"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43212236.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Sociale en caritatieve aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0E9FF1A05E29482C96BB4D117E73DC3B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2838. Stukken betreffende de lossing van een aantal slaven te Salé in Barbarye (Marokko) afkomstig van de schepen: de Kalkbrander, de Jacob Otto en de Koekbakker, 1651"
+        ]
+      },
+      "navDate": "1651-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0E9FF1A05E29482C96BB4D117E73DC3B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de lossing van een aantal slaven te Salé in Barbarye (Marokko) afkomstig van de schepen: de Kalkbrander, de Jacob Otto en de Koekbakker, 1651"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D4EAE8248218465493B4866D76384B1D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2839. Kwitantie van mr. Martin Paauw, ontvanger-generaal van de Staten van Holland, voor de opbrengst van een collecte in Rotterdam gehouden ten behoeve van de lossing van slaven in Noord- Afrika, 1663"
+        ]
+      },
+      "navDate": "1663-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D4EAE8248218465493B4866D76384B1D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kwitantie van mr. Martin Paauw, ontvanger-generaal van de Staten van Holland, voor de opbrengst van een collecte in Rotterdam gehouden ten behoeve van de lossing van slaven in Noord- Afrika, 1663"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4E5CFCA575F3463DA3B84A5338E3B65C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2840. Stukken betreffende de lossing van slaven te Salé in Marokko door bemiddeling van de consul van de Republiek Smits van Heppendorp, 1687-1699"
+        ]
+      },
+      "navDate": "1687-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4E5CFCA575F3463DA3B84A5338E3B65C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de lossing van slaven te Salé in Marokko door bemiddeling van de consul van de Republiek Smits van Heppendorp, 1687-1699"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A1D024EEF2A941AFAB60342E8EFECB59",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2841. Stukken betreffende incidentele lossingen van Rotterdamse burgers uit gevangenschap of slavernij, 1699-1713"
+        ]
+      },
+      "navDate": "1699-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A1D024EEF2A941AFAB60342E8EFECB59",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende incidentele lossingen van Rotterdamse burgers uit gevangenschap of slavernij, 1699-1713"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3932916D75AF46FDB245B60479D8F96D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2842. Stukken betreffende de lossing van de bemanning van de Maria Galey, kapitein Pieter Watson, te Algiers, 1757"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3932916D75AF46FDB245B60479D8F96D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende de lossing van de bemanning van de Maria Galey, kapitein Pieter Watson, te Algiers, 1757"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E1C2D7DA0BB1445FB550B8669F5C52E3",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2843. Stukken betreffende het oprichten van een 'slavenkas' tot loskoping van slaven, 1757"
+        ]
+      },
+      "navDate": "1757-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E1C2D7DA0BB1445FB550B8669F5C52E3",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het oprichten van een 'slavenkas' tot loskoping van slaven, 1757"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1638E26B171B425C87208587B55A6013",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "2844. Collecteboekjes met het oog op de lossing van enige slaven, 1698-1713"
+        ]
+      },
+      "navDate": "1698-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1638E26B171B425C87208587B55A6013",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Collecteboekjes met het oog op de lossing van enige slaven, 1698-1713"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208854.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Tafels op de voorgaande serie resoluties, vervaardigd per deel, 1795-1800"
+    ]
+  },
+  "navDate": "1795-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43208795.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "De op de vroedschap gevolgde colleges, 1795-1813"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5A641C5CC90B4CF59C76BE953DDB3CE2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "240. 1795-1796, 1795-1796"
+        ]
+      },
+      "navDate": "1795-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5A641C5CC90B4CF59C76BE953DDB3CE2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1795-1796, 1795-1796"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/109439650D9F4A188B534AE46B06AF39",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "241. 1797-1798, 1797-1798"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/109439650D9F4A188B534AE46B06AF39",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1797-1798, 1797-1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8CDF89B64382438793790E0E612A9866",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "242. 1799-1800, 1799-1800"
+        ]
+      },
+      "navDate": "1799-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8CDF89B64382438793790E0E612A9866",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1799-1800, 1799-1800"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

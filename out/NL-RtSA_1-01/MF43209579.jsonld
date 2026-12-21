@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209579.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Geordend naar ambt, 1758 -1841"
+    ]
+  },
+  "navDate": "1758-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209574.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Vervallen akten van aanstelling, ter secretarie ingeleverd, 1758-1841"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0096FD7B176C49308C96058A09421EDE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "835. Vleeshouwers en beenhakkers, 1758-1841"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0096FD7B176C49308C96058A09421EDE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Vleeshouwers en beenhakkers, 1758-1841"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/584B0EA27AD843E18B79688BED1AF6E7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "836. Slepers, 1761-1810"
+        ]
+      },
+      "navDate": "1761-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/584B0EA27AD843E18B79688BED1AF6E7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Slepers, 1761-1810"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2540530EE55644759C10DE5CE62E6BA7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "837. Knechts van het houtkopersgilde, 1765-1808"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2540530EE55644759C10DE5CE62E6BA7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Knechts van het houtkopersgilde, 1765-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/29B49B76071441AA832C0C543B718753",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "838. Bierwerkers (-dragers), 1801-1814"
+        ]
+      },
+      "navDate": "1801-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/29B49B76071441AA832C0C543B718753",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bierwerkers (-dragers), 1801-1814"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

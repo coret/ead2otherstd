@@ -1,0 +1,180 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211231.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Oostkade, Oudedijk en Molenvliet"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211221.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Waterstaat en veenderij"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/493B09EBED744E1BA743D8A597676E29",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1980. Akte, houdende overeenkomst tussen Philips van Polanen, heer van Capelle en Nieuwerkerk en zijn geburen enerzijds, en Ogier van Kralingen en zijn geburen anderzijds om een waterkering te maken van de Vloeddijk tot aan de landscheiding van Ommoorden, 1356"
+        ]
+      },
+      "navDate": "1356-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/493B09EBED744E1BA743D8A597676E29",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende overeenkomst tussen Philips van Polanen, heer van Capelle en Nieuwerkerk en zijn geburen enerzijds, en Ogier van Kralingen en zijn geburen anderzijds om een waterkering te maken van de Vloeddijk tot aan de landscheiding van Ommoorden, 1356"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9C7DF6C23EFD47F7989027ACCCF3C781",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1981. Request van de weduwe van Leendert Gerritsz. Slick aan dijkgraaf en hoogheemraden van Schieland tot het mogen ophogen van een stuk van de Oostkade en het zetten van een schuur aldaar in verband met de schouw, met apostille en appointement, 1589-1591"
+        ]
+      },
+      "navDate": "1589-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9C7DF6C23EFD47F7989027ACCCF3C781",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van de weduwe van Leendert Gerritsz. Slick aan dijkgraaf en hoogheemraden van Schieland tot het mogen ophogen van een stuk van de Oostkade en het zetten van een schuur aldaar in verband met de schouw, met apostille en appointement, 1589-1591"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A7C7CAC7436F4420A952E506B2EA4836",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1982. Stukken betreffende geschillen tussen de ambachten van Capelle a.d. IJssel (c.q. de Ketense polder) en Kralingen over de onderhoudsplicht van de Oostkade, 1609 en 1611, afschriften ca. 1750 van de secretaris van Kralingen"
+        ]
+      },
+      "navDate": "1609-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A7C7CAC7436F4420A952E506B2EA4836",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende geschillen tussen de ambachten van Capelle a.d. IJssel (c.q. de Ketense polder) en Kralingen over de onderhoudsplicht van de Oostkade, 1609 en 1611, afschriften ca. 1750 van de secretaris van Kralingen"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/35B53D787EC047818AA5B5B078B564E9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1983. Akte van non-prejuditie van burgemeesters van Rotterdam aan de ambachtsheer van Kralingen betreffende het afbreken en opnieuw bouwen van de brug over de Molenvliet buiten de Oostpoort van Rotterdam, en het planten van bomen op de singel vanaf deze brug tot aan de Oostpoort, 1647-1700"
+        ]
+      },
+      "navDate": "1647-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/35B53D787EC047818AA5B5B078B564E9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte van non-prejuditie van burgemeesters van Rotterdam aan de ambachtsheer van Kralingen betreffende het afbreken en opnieuw bouwen van de brug over de Molenvliet buiten de Oostpoort van Rotterdam, en het planten van bomen op de singel vanaf deze brug tot aan de Oostpoort, 1647-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8CB99004D62B4FEF862340A78E33D0B0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1984. Akten houdende consent van hoogheemraden van Schieland aan de regering van Rotterdam tot het verrichten van diverse werkzaamheden aan de Oostkade en de Oudedijk, 1741-1746"
+        ]
+      },
+      "navDate": "1741-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8CB99004D62B4FEF862340A78E33D0B0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten houdende consent van hoogheemraden van Schieland aan de regering van Rotterdam tot het verrichten van diverse werkzaamheden aan de Oostkade en de Oudedijk, 1741-1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1C1EC6A6B8B146A0BAE38CCBD2626898",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1985. Request van schout en ambachtsbewaarders aan de regering van Rotterdam om een brugwachter te mogen aanstellen voor een te maken ophaalbrug i.p.v. de oude Jaffabrug, met bijlage, 1761"
+        ]
+      },
+      "navDate": "1761-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1C1EC6A6B8B146A0BAE38CCBD2626898",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Request van schout en ambachtsbewaarders aan de regering van Rotterdam om een brugwachter te mogen aanstellen voor een te maken ophaalbrug i.p.v. de oude Jaffabrug, met bijlage, 1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

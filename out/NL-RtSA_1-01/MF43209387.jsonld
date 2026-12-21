@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209387.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Inventaris van de charters, 1766, afzonderlijk, gedrukte exemplaren, ieder voorzien van onderling verschillende aantekeningen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209378.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Aantekenboeken der secretarissen en archiefinventarissen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/46815A40709247DCBA1735DD1807DDD7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "704. Voorzien van aantekeningen en aanvullingen uit de 2de helft van de 18de eeuw"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/46815A40709247DCBA1735DD1807DDD7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Voorzien van aantekeningen en aanvullingen uit de 2de helft van de 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4AFC5EAA14844C7286D59F448BF5264E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "705. Doorschoten en voorzien van aantekeningen gecorrigeerd door de secretaris mr. D.R. Wyckerheld Bisdom, 1766"
+        ]
+      },
+      "navDate": "1766-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4AFC5EAA14844C7286D59F448BF5264E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Doorschoten en voorzien van aantekeningen gecorrigeerd door de secretaris mr. D.R. Wyckerheld Bisdom, 1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/885F8F557291429DBF267862C8FBFAB7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "706. Bijgehouden tot en met 1793; in de 19de eeuw doorschoten en voorzien van aantekeningen door archivaris J.H. Scheffer en diens opvolgers, 1793"
+        ]
+      },
+      "navDate": "1793-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/885F8F557291429DBF267862C8FBFAB7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijgehouden tot en met 1793; in de 19de eeuw doorschoten en voorzien van aantekeningen door archivaris J.H. Scheffer en diens opvolgers, 1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209480.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Akten van de Staten van Holland betreffende het reglement van de Weeskamer, 1593-1618"
+    ]
+  },
+  "navDate": "1593-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209476.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Privileges inzake het bestuur"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E0CB8760483C4F7A96628EB6B84F0DD6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "775. Appointement van de Staten op een request, inhoudende wijziging van een artikel in het reglement, 1618, 1618"
+        ]
+      },
+      "navDate": "1618-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E0CB8760483C4F7A96628EB6B84F0DD6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Appointement van de Staten op een request, inhoudende wijziging van een artikel in het reglement, 1618, 1618"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

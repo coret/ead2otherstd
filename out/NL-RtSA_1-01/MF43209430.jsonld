@@ -1,0 +1,752 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209430.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Schaduwarchief van de belangrijkste stukken uit de loketkast, vervaardigd onder toezicht van secretaris mr. Jacob van Belle (overleden 1762) en door hem gecollationeerd, midden 18de eeuw"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209412.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Schaduwarchief"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F5C7834650FD4C1F8C9017FA014070C0",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "727. 'Schielandt, 1299-1746"
+        ]
+      },
+      "navDate": "1299-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F5C7834650FD4C1F8C9017FA014070C0",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Schielandt, 1299-1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9DCAC30AB2B14365BA1B24C5460B57F8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "728. 'Benthuysen'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9DCAC30AB2B14365BA1B24C5460B57F8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Benthuysen'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D3180047FCC745248EB0CAD733B59E5C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "729. 'Cralingen'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D3180047FCC745248EB0CAD733B59E5C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Cralingen'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9639E616D0E24D9A89C695DEFB45B557",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "730. 'Bleyswyck'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9639E616D0E24D9A89C695DEFB45B557",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Bleyswyck'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/91CA0FBAB63145B7A38C87FCBD1DBAD1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "731. 'Charlois, 1622-1705"
+        ]
+      },
+      "navDate": "1622-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/91CA0FBAB63145B7A38C87FCBD1DBAD1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Charlois, 1622-1705"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EFCF41E117054EBEB8DF66CA02A4633C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "732. 'Moordrecht'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EFCF41E117054EBEB8DF66CA02A4633C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Moordrecht'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B64DA22078404A959FECA85DF0381F2C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "733. 'Moerkapel'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B64DA22078404A959FECA85DF0381F2C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Moerkapel'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B188C20FF0F8494281485A81BA0D7EDD",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "734. 'Hillegersberg'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B188C20FF0F8494281485A81BA0D7EDD",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Hillegersberg'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B7CF8ADA05294637B6E82301068D927C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "735. 'Hoogen Ban en Heerlijke Goederen'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B7CF8ADA05294637B6E82301068D927C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Hoogen Ban en Heerlijke Goederen'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/66C08B838D254E2693DE148D7CF97318",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "736. 'Heerlijkheid Cool, 1561-1734"
+        ]
+      },
+      "navDate": "1561-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/66C08B838D254E2693DE148D7CF97318",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Heerlijkheid Cool, 1561-1734"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/847D39265E7A4195A21A6EC938128CDE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "737. 'Hoff van Weena'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/847D39265E7A4195A21A6EC938128CDE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Hoff van Weena'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/78B176B11C6C48BEA41FE042BEABFAB7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "738. 'Fijenoort', met bijlage"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/78B176B11C6C48BEA41FE042BEABFAB7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Fijenoort', met bijlage"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EDDF1083AAC740329992BA1C963C976F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "739. 'Vaert door Noordwaddinxveen'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EDDF1083AAC740329992BA1C963C976F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Vaert door Noordwaddinxveen'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/348EA3B2A57C4826AF48EEFC3528CDBE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "740. 'Vaart door Overschie'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/348EA3B2A57C4826AF48EEFC3528CDBE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Vaart door Overschie'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A9A0BCDCE5E04A20AB800A8E6DA494DA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "741. 'Binnevaert op Amsterdam in 't Generael etc.'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A9A0BCDCE5E04A20AB800A8E6DA494DA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Binnevaert op Amsterdam in 't Generael etc.'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1DAAF389AF4C431A99703F36F6C6EA08",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "742. 'Heulen, Wegen, Vaerten, Overvaerten'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1DAAF389AF4C431A99703F36F6C6EA08",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Heulen, Wegen, Vaerten, Overvaerten'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1DBB61D6D53B4CDE81782B992B482CBE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "743. 'Vaart door Sevenhuysen'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1DBB61D6D53B4CDE81782B992B482CBE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Vaart door Sevenhuysen'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CEB611B37C3949F7B1AA0820CE7FE879",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "744. 'Vaert over den Hildam'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CEB611B37C3949F7B1AA0820CE7FE879",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Vaert over den Hildam'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5F3A5BB0E1EA4830AC29ECE034B5741F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "745. 'Register van verschillende stukken rakende de Buiten- en Binnenlandsche Handel, 1340-1703"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5F3A5BB0E1EA4830AC29ECE034B5741F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Register van verschillende stukken rakende de Buiten- en Binnenlandsche Handel, 1340-1703"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/82C67888B4B1440DA2E4221A3A72811E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "746. 'Verscheide Recuilen en Advertissementen van Regten mitsgaders Deductien Concernerende de Binnevaart'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/82C67888B4B1440DA2E4221A3A72811E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Verscheide Recuilen en Advertissementen van Regten mitsgaders Deductien Concernerende de Binnevaart'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/01FEDFE79F744ED89206E0FC58CD0FDC",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "747. 'Schipperij en Veeren'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/01FEDFE79F744ED89206E0FC58CD0FDC",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Schipperij en Veeren'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E98117D0CBF94532AABD8FB446EC8504",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "748. 'Groote Visscherij, 1529-1695"
+        ]
+      },
+      "navDate": "1529-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E98117D0CBF94532AABD8FB446EC8504",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Groote Visscherij, 1529-1695"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/227218D9A9204504AE922504FDEE4EFF",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "749. 'Stroomen, Bakens en Loodsen'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/227218D9A9204504AE922504FDEE4EFF",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Stroomen, Bakens en Loodsen'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1C0DA0F1D2C3486E9BD6541AF918DAC8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "750. 'Justitie en Jurisdictie'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1C0DA0F1D2C3486E9BD6541AF918DAC8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Justitie en Jurisdictie'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F8FC48FABC8949188ACF1FF92934B12A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "751. 'Ordre en Form van Regeringe'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F8FC48FABC8949188ACF1FF92934B12A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Ordre en Form van Regeringe'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D9B12FAC7E2B49E593BAF48E60498513",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "752. 'Finantienboek van Rotterdam, 1383-1744"
+        ]
+      },
+      "navDate": "1383-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D9B12FAC7E2B49E593BAF48E60498513",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Finantienboek van Rotterdam, 1383-1744"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/56EECD8BF1CE4DFBB5D4E6F9E9BB050A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "753. 'Sententieboek van Rotterdam, 1446-1742"
+        ]
+      },
+      "navDate": "1446-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/56EECD8BF1CE4DFBB5D4E6F9E9BB050A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Sententieboek van Rotterdam, 1446-1742"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7C811D90B1A44F808AED00333C0E3CAA",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "754. 'Sententieboek van Rotterdam, 1613-1713"
+        ]
+      },
+      "navDate": "1613-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7C811D90B1A44F808AED00333C0E3CAA",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Sententieboek van Rotterdam, 1613-1713"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D6B677C13B0541FA8A4678E7FF83E288",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "755. 'Messelania'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D6B677C13B0541FA8A4678E7FF83E288",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Messelania'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6B4C0C84E0474E7FA1C9946E64ADB138",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "756. 'Religie en Chariteit'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6B4C0C84E0474E7FA1C9946E64ADB138",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Religie en Chariteit'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/76C50B5887C2418C9482A2CCBEBED31F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "757. 'Groot Privilegieboek'"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/76C50B5887C2418C9482A2CCBEBED31F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Groot Privilegieboek'"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CFE8691221BD46029BC9083BE36D697C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "759. 'Fabricage, 1373-1742"
+        ]
+      },
+      "navDate": "1373-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CFE8691221BD46029BC9083BE36D697C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "'Fabricage, 1373-1742"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

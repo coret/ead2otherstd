@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211071.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de rentmeester, 1668-1811"
+    ]
+  },
+  "navDate": "1668-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211070.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Rentmeesters-administratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/AB65A67AEE3F47418A5EB5447388DF61",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1856. 1688-1701, 1688-1701"
+        ]
+      },
+      "navDate": "1688-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/AB65A67AEE3F47418A5EB5447388DF61",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1688-1701, 1688-1701"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3D1A2BF116C24CDBB825F36D57DB2C87",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1857. 1702-1738, 1702-1738"
+        ]
+      },
+      "navDate": "1702-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3D1A2BF116C24CDBB825F36D57DB2C87",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1702-1738, 1702-1738"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

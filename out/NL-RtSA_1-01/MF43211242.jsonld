@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211242.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verveningen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211221.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Waterstaat en veenderij"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/38A8F18E1B5A4561B1E0AE740761294E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1989. Stukken betreffende het maken van een vaart van de Bosweg tot aan de Oudedijk ten behoeve van de turfschepen, waarvoor de gemene veenlieden van Kralingen voorwaardelijk een vicarieland hadden aangekocht, 1725-1727"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/38A8F18E1B5A4561B1E0AE740761294E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het maken van een vaart van de Bosweg tot aan de Oudedijk ten behoeve van de turfschepen, waarvoor de gemene veenlieden van Kralingen voorwaardelijk een vicarieland hadden aangekocht, 1725-1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8621D9D695024A16B94F7F7F0261384D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1990. Requesten van ingelanden van Kralingen aan dijkgraaf en hoogheemraden van Schieland tot het mogen vervenen van land tot op 50 roeden ten noorden van de Oudedijk, met apostilles en advies van schout en ambachtsbewaarders, 1763"
+        ]
+      },
+      "navDate": "1763-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8621D9D695024A16B94F7F7F0261384D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Requesten van ingelanden van Kralingen aan dijkgraaf en hoogheemraden van Schieland tot het mogen vervenen van land tot op 50 roeden ten noorden van de Oudedijk, met apostilles en advies van schout en ambachtsbewaarders, 1763"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

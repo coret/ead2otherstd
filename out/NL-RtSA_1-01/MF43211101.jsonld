@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211101.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Eigendomsbewijzen van erfpachtsrenten uit diverse erven te Kralingen, 1554-1655"
+    ]
+  },
+  "navDate": "1554-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211100.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Andere terreinen in het ambacht Kralingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/42EBB6E94EDD416CB0FF294855D188D8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1884. Van 12 stuivers per jaar voor een erfje aan de dijk bij de sluis ten laste van Adrien Janssen, 1554, met afschrift ca. 1700, 1554-1700"
+        ]
+      },
+      "navDate": "1554-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/42EBB6E94EDD416CB0FF294855D188D8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Van 12 stuivers per jaar voor een erfje aan de dijk bij de sluis ten laste van Adrien Janssen, 1554, met afschrift ca. 1700, 1554-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7275092FD6FE46F88A526C08F8C11074",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1885. Van 4 gulden per jaar voor een erf buitensdijks ('Rustwat'), ten laste van Pieter Jansz. Buck, 1596, met afschrift ca. 1700, 1596-1700"
+        ]
+      },
+      "navDate": "1596-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7275092FD6FE46F88A526C08F8C11074",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Van 4 gulden per jaar voor een erf buitensdijks ('Rustwat'), ten laste van Pieter Jansz. Buck, 1596, met afschrift ca. 1700, 1596-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/321C79FC00A545389109D37120CB19E6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1886. Van 4 en 20 gulden per jaar voor erven aan de noordzijde van de Oudedijk, ten laste van Reinier Michielsz. Hols resp. Jacob Willemszoon, 1655, met afschriften ca. 1700, 1655-1700"
+        ]
+      },
+      "navDate": "1655-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/321C79FC00A545389109D37120CB19E6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Van 4 en 20 gulden per jaar voor erven aan de noordzijde van de Oudedijk, ten laste van Reinier Michielsz. Hols resp. Jacob Willemszoon, 1655, met afschriften ca. 1700, 1655-1700"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

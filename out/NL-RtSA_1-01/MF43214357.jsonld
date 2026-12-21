@@ -1,0 +1,68 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214357.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Collaterale successie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214296.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Inning en verantwoording van gemene landsbelastingen en stedelijke belastingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214358.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers van taxatie door schepenen van onroerend goed binnen Rotterdam in verband met de collaterale successie, op grond van de resolutie van de Staten van Holland van 1755 november 1, 1756-1811"
+        ]
+      },
+      "navDate": "1756-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43214362.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Jaarregisters van overledenen, gehouden door de secretaris belast met de invordering van de collaterale successie op grond van art. 25 van de ordonnantie van 1805 october 4, 1806-1811"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z"
+    }
+  ]
+}

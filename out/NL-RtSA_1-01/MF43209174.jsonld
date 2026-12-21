@@ -1,0 +1,510 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209174.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Register van geldende keuren samengevat in één algemene keur, gedrukt ca. 1730, met aanvullingen vanaf die datum tot 1810, met index (geschreven) op de eerste serie, 1730-1810"
+    ]
+  },
+  "navDate": "1730-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209156.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Stedelijke keuren en verordeningen ter publicatie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CF9C0E38DF73461E86AC22B8015DC365",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "509. Band 1, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CF9C0E38DF73461E86AC22B8015DC365",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 1, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6C9ABD3450964562AFBBB6ECE16F9007",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "510. Band 2, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6C9ABD3450964562AFBBB6ECE16F9007",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 2, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/98147A8FAB5D4990B90401B29337EFAB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "511. Band 3, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/98147A8FAB5D4990B90401B29337EFAB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 3, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1CBA5E6A12E942C08616DADF8D04A515",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "512. Band 4, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1CBA5E6A12E942C08616DADF8D04A515",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 4, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E888E9D8FC054676AD5A1EF9C72982E8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "513. Band 5, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E888E9D8FC054676AD5A1EF9C72982E8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 5, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5CA6C6C3EC574CE080436E4B7EF18F4A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "514. Band 6, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5CA6C6C3EC574CE080436E4B7EF18F4A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 6, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CBA027CF68E14D39975C79D12C1EB30F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "515. Band 7, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CBA027CF68E14D39975C79D12C1EB30F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 7, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/19C93C43170D4B85ADF65019AD346066",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "516. Band 8, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/19C93C43170D4B85ADF65019AD346066",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 8, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9C8E82E6B54D4475905FBBCCD1E2754D",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "517. Band 9, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9C8E82E6B54D4475905FBBCCD1E2754D",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 9, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A93446DE60724A45B9C635A182816664",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "518. Band 10, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A93446DE60724A45B9C635A182816664",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 10, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/07D0FAA93861484988BC3ED27E46FA16",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "519. Band 11, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/07D0FAA93861484988BC3ED27E46FA16",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 11, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/EDD5D5B90CA148A6BD164DCAECB06D49",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "520. Band 12, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/EDD5D5B90CA148A6BD164DCAECB06D49",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 12, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7F5668E907BC460BA56E1B0B0E7EC3B2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "521. Band 13, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7F5668E907BC460BA56E1B0B0E7EC3B2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 13, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/87441A0537FF4CB5ACA5C8D0ED5BBFED",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "522. Band 14, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/87441A0537FF4CB5ACA5C8D0ED5BBFED",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 14, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F8C3198708294538AE0ADC194C6CFC25",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "523. Band 15, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F8C3198708294538AE0ADC194C6CFC25",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 15, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2AE14B3664F14ACF8A3FAA1A29BE6427",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "524. Band 16, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2AE14B3664F14ACF8A3FAA1A29BE6427",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 16, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/33A462CC47C54D42B9E05A6C2B582DD6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "525. Band 17, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/33A462CC47C54D42B9E05A6C2B582DD6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 17, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B8E48951437B4D67804E08CB85959E17",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "526. Band 18, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B8E48951437B4D67804E08CB85959E17",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 18, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C7771412E65C486A953D045C1A0090C1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "527. Band 19, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C7771412E65C486A953D045C1A0090C1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 19, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/528BB96D482C46D0B8B727031906B23C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "528. Band 20, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/528BB96D482C46D0B8B727031906B23C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 20, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/BDE733D379994EA3A4D7BFCD27E7DA71",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "529. Band 21, ca. 1730-1830"
+        ]
+      },
+      "navDate": "1725-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/BDE733D379994EA3A4D7BFCD27E7DA71",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Band 21, ca. 1730-1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

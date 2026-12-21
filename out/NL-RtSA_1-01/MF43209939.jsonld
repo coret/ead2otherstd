@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209939.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Verdediging Grondgebied"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209926.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Verdediging, handhaving orde en veiligheid, politionele aangelegenheden"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/5557ACDCAB2041D98B56147BE4283536",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1097. Akkoord tussen de stad en de dorpen van Schieland over hun bijdrage in de verdediging van de stad, gesloten onder bemiddeling van het Hof van Holland, 1573"
+        ]
+      },
+      "navDate": "1573-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/5557ACDCAB2041D98B56147BE4283536",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akkoord tussen de stad en de dorpen van Schieland over hun bijdrage in de verdediging van de stad, gesloten onder bemiddeling van het Hof van Holland, 1573"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7396EF57C1244824854935BF60A9E506",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1098. Stukken betreffende een conflict met Overschie over de deelneming van haar inwoners aan de verdedigingswerken van de stad, 1573"
+        ]
+      },
+      "navDate": "1573-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7396EF57C1244824854935BF60A9E506",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een conflict met Overschie over de deelneming van haar inwoners aan de verdedigingswerken van de stad, 1573"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211036.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Algemeen"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211029.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kralingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/6359BA7FCB59473FB48DF29BF078A88C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1828. Uittreksels uit de resolutiën der vroedschap van Rotterdam betreffende de ambachtsheerlijkheid Kralingen, 1667-1783"
+        ]
+      },
+      "navDate": "1667-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/6359BA7FCB59473FB48DF29BF078A88C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Uittreksels uit de resolutiën der vroedschap van Rotterdam betreffende de ambachtsheerlijkheid Kralingen, 1667-1783"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/227ECE2DF3BA46EFBC7B8D94EFD6E5E2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1829. Inventarissen van de loketkas nr. 15 van de stad Rotterdam betreffende de ambachtsheerlijkheid Kralingen"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/227ECE2DF3BA46EFBC7B8D94EFD6E5E2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventarissen van de loketkas nr. 15 van de stad Rotterdam betreffende de ambachtsheerlijkheid Kralingen"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/0382670F68C74A0695A4DC543F1B691A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1830. Inventaris (getypt; samensteller onbekend), 1901"
+        ]
+      },
+      "navDate": "1901-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/0382670F68C74A0695A4DC543F1B691A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Inventaris (getypt; samensteller onbekend), 1901"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

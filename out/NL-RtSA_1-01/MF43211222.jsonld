@@ -1,0 +1,202 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211222.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Hoge zeedijk"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211221.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Waterstaat en veenderij"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4AB7BCE2FE074111ADAF37AB19850762",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1973. Akte, houdende overeenkomst van de stad Rotterdam enerzijds met Johan van Assendelft en enige ingelanden van Kralingen anderzijds betreffende de aanwassen in de Maas voor de Hoge Zeedijk vanaf de Oostpoort tot de 15de hoefslag, en de onderhoudsplicht van de dijk aldaar, 1596, authentiek uittreksel 1645, met twee afschriften 18de eeuw"
+        ]
+      },
+      "navDate": "1596-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4AB7BCE2FE074111ADAF37AB19850762",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende overeenkomst van de stad Rotterdam enerzijds met Johan van Assendelft en enige ingelanden van Kralingen anderzijds betreffende de aanwassen in de Maas voor de Hoge Zeedijk vanaf de Oostpoort tot de 15de hoefslag, en de onderhoudsplicht van de dijk aldaar, 1596, authentiek uittreksel 1645, met twee afschriften 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F968A85B375C4CE4969398C9C3F9E84B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1974. Stukken betreffende een proces tussen de Ketense polder met de inwoners van Capelle tegen hoogheemraden van Schieland over het leggen van een zandpad aan de binnenkant van de Hoge Zeedijk van Capelle a.d. IJssel tot Rotterdam, 1644"
+        ]
+      },
+      "navDate": "1644-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F968A85B375C4CE4969398C9C3F9E84B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces tussen de Ketense polder met de inwoners van Capelle tegen hoogheemraden van Schieland over het leggen van een zandpad aan de binnenkant van de Hoge Zeedijk van Capelle a.d. IJssel tot Rotterdam, 1644"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DA204A3694864B548882A62C32E4A3D2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1975. Akte, houdende consent van hoogheemraden van Schieland voor de beplanting van de Hoge Zeedijk met iepen, 1696"
+        ]
+      },
+      "navDate": "1696-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DA204A3694864B548882A62C32E4A3D2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende consent van hoogheemraden van Schieland voor de beplanting van de Hoge Zeedijk met iepen, 1696"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DAEC7C906DC04E1C8016DA8A6F7FF765",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1976. Akte, houdende consent van hoogheemraden van Schieland aan Johan Steenlak tot reparatie van de buis in de Zeedijk voor zijn huis 'Maaszicht', 1703"
+        ]
+      },
+      "navDate": "1703-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DAEC7C906DC04E1C8016DA8A6F7FF765",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende consent van hoogheemraden van Schieland aan Johan Steenlak tot reparatie van de buis in de Zeedijk voor zijn huis 'Maaszicht', 1703"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8D837EC2B20B439994FAEE52A1A9323F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1977. Kaart aanwijzende de hoefslagen, 1717"
+        ]
+      },
+      "navDate": "1717-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8D837EC2B20B439994FAEE52A1A9323F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kaart aanwijzende de hoefslagen, 1717"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CDF2A62E1ED5483B9549C80F7589B1F7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1978. Akten, houdende consent van hoogheemraden van Schieland aan de regering van Rotterdam tot reparatie van de duiker in de Zeedijk voor het slot Honingen, 1743-1750"
+        ]
+      },
+      "navDate": "1743-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CDF2A62E1ED5483B9549C80F7589B1F7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akten, houdende consent van hoogheemraden van Schieland aan de regering van Rotterdam tot reparatie van de duiker in de Zeedijk voor het slot Honingen, 1743-1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/61F7880BBC9D478D84A75FF13F9399A7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1979. Akte, houdende overeenkomst van schout en ambachtsbewaarders enerzijds met Cornelis I. van der Sluys en Joris Kooyer anderzijds inzake de onderhoudsplicht van de Hoge Zeedijk in de hoefslagen 132 en 133, ter gelegenheid van de overdracht van een huis met erf aldaar aan Arend Blom, 1746"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/61F7880BBC9D478D84A75FF13F9399A7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Akte, houdende overeenkomst van schout en ambachtsbewaarders enerzijds met Cornelis I. van der Sluys en Joris Kooyer anderzijds inzake de onderhoudsplicht van de Hoge Zeedijk in de hoefslagen 132 en 133, ter gelegenheid van de overdracht van een huis met erf aldaar aan Arend Blom, 1746"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

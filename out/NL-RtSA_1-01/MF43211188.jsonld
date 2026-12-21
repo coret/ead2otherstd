@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211188.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van turfmeters, 1726-1793"
+    ]
+  },
+  "navDate": "1726-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43211183.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiën"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/F9CB7D0D905B41CBB00BACE9D5229375",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1948. 1726-1750, 1726-1750"
+        ]
+      },
+      "navDate": "1726-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/F9CB7D0D905B41CBB00BACE9D5229375",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1726-1750, 1726-1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4E22A7DD22474873ABDDC33F77869E6F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1949. 1751-1775, 1751-1775"
+        ]
+      },
+      "navDate": "1751-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4E22A7DD22474873ABDDC33F77869E6F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1751-1775, 1751-1775"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/80F53C8ABBB34A4EB7A0D6488FB105B6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1950. 1776-1793, 1776-1793"
+        ]
+      },
+      "navDate": "1776-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/80F53C8ABBB34A4EB7A0D6488FB105B6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1776-1793, 1776-1793"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209690.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "(508 en 510) Stukken betreffende een hernieuwde regeling van de armenzorg te Overschie door Delft, Rotterdam en Schiedam, waarbij ook het kerkefonds was betrokken, 1757-1803"
+    ]
+  },
+  "navDate": "1757-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209689.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kerk en armen van Overschie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/D285247B837644C9ABB77E4F8520982A",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "920. 1757-1761 met retroacta 1737-1756. (508), 1737-1761"
+        ]
+      },
+      "navDate": "1737-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/D285247B837644C9ABB77E4F8520982A",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1757-1761 met retroacta 1737-1756. (508), 1737-1761"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3F8AE9C5A133431499F185843840C572",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "921. 1765-1766. (508), 1765-1766"
+        ]
+      },
+      "navDate": "1765-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3F8AE9C5A133431499F185843840C572",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1765-1766. (508), 1765-1766"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/94FD94AEC9674E20B7445B71235944BE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "922. 1771-1778 met retroacta 1689-1737. (510), 1689-1778"
+        ]
+      },
+      "navDate": "1689-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/94FD94AEC9674E20B7445B71235944BE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1771-1778 met retroacta 1689-1737. (510), 1689-1778"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FF06BD73A8A842C5A5AF5E05415DC210",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "923. 1773-1803, 1773-1803"
+        ]
+      },
+      "navDate": "1773-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FF06BD73A8A842C5A5AF5E05415DC210",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1773-1803, 1773-1803"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

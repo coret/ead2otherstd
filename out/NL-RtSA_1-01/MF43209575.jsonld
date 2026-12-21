@@ -1,0 +1,114 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209575.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Geordend naar datum van verval, 1798 -1840"
+    ]
+  },
+  "navDate": "1798-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209574.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Vervallen akten van aanstelling, ter secretarie ingeleverd, 1758-1841"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9BC395D03F90429FBBF5DC7D7540106F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "832. 1798-1806 juni, 1798-1806"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9BC395D03F90429FBBF5DC7D7540106F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1798-1806 juni, 1798-1806"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A6F1A18E38044D2FADC122C96F43039B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "833. 1806 juli-1811 juli, 1806-1811"
+        ]
+      },
+      "navDate": "1806-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A6F1A18E38044D2FADC122C96F43039B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1806 juli-1811 juli, 1806-1811"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/9064FC6876D74A73B2B70B2B02CC674C",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "834. 1811 juli-1840, 1811-1840"
+        ]
+      },
+      "navDate": "1811-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/9064FC6876D74A73B2B70B2B02CC674C",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1811 juli-1840, 1811-1840"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

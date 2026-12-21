@@ -1,0 +1,70 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210999.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Begrenzing en jurisdictie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210973.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Cool"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/66E6C94F4E544122B7FD7195E0D4AD6B",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1806. Stukken betreffende een proces voor het Hof van Holland en de Hoge Raad russen Delft als heer van Schoonderloo en Rotterdam als heer van Cool over de grens van de jurisdicties van beide ambachten, 1539-1627"
+        ]
+      },
+      "navDate": "1539-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/66E6C94F4E544122B7FD7195E0D4AD6B",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende een proces voor het Hof van Holland en de Hoge Raad russen Delft als heer van Schoonderloo en Rotterdam als heer van Cool over de grens van de jurisdicties van beide ambachten, 1539-1627"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

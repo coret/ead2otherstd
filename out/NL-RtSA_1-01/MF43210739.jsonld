@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210739.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Stukken betreffende de aankoop door de stad Rotterdam van percelen grafelijkheidsdomeinen en rechten te weten: <br/>1 baljuw- en schoutambt van Rotterdam <br/>2 baljuw- en dijkgraafambt van Schieland <br/>3 het recht van de waag in Rotterdam <br/>4 het recht van de zegelrij en ellemaat <br/>5 de erfpacht van panden in de 's Gravenstraat en Lomberdstraat <br/>6 een 'maat' die Pieter Allartsz. in pacht heeft <br/>7 het recht van de gruit <br/>8 de bier- en de roertol van de wijnen <br/>9 voormalige geestelijke goederen te Charlois, 1575-1581"
+    ]
+  },
+  "navDate": "1575-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210738.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Landsheerlijke goederen en rechten aangekocht uit de domeinen tijdens de eerste jaren van de opstand"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/8B13F6EAF90146DA854384F60FDAAC23",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1630. Dossier, dat steeds in het stadsarchief heeft berust, 1575-1581, 1575-1581"
+        ]
+      },
+      "navDate": "1575-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/8B13F6EAF90146DA854384F60FDAAC23",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier, dat steeds in het stadsarchief heeft berust, 1575-1581, 1575-1581"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/08F0F3C2A0D14DD79A8FB70C2C0690A1",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1631. Dossier, toegeschreven aan Johan van Oldenbarneveld, 1576-1580, 1576-1580"
+        ]
+      },
+      "navDate": "1576-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/08F0F3C2A0D14DD79A8FB70C2C0690A1",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Dossier, toegeschreven aan Johan van Oldenbarneveld, 1576-1580, 1576-1580"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

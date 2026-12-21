@@ -1,0 +1,80 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213946.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Personele quotisatie"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213942.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Overige belastingen"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43213947.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Kohieren van de personele quotisatie in de steden van Holland met uitzondering van Dordrecht en Amsterdam, opgesteld door een commissie uit de Staten, 1742-1744"
+        ]
+      },
+      "navDate": "1742-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/C91E37F5FD9445B9B9D72960DF7894B9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "4171. Kohier van de personele belasting, (1808), 'Register van de quotisatie van Rotterdam', 1808"
+        ]
+      },
+      "navDate": "1808-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/C91E37F5FD9445B9B9D72960DF7894B9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Kohier van de personele belasting, (1808), 'Register van de quotisatie van Rotterdam', 1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210779.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Rekeningen van de kerkmeesters, 1706-1792"
+    ]
+  },
+  "navDate": "1706-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43210773.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Financiële administratie"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/678E701E6BB14691AD07E08BC4E0B400",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1664. 1706-1745, 1706-1745"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/678E701E6BB14691AD07E08BC4E0B400",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1706-1745, 1706-1745"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7E23B7FA99A64560BDD3F6A65B49A7F6",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "1665. 1746-1792, 1746-1792"
+        ]
+      },
+      "navDate": "1746-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7E23B7FA99A64560BDD3F6A65B49A7F6",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "1746-1792, 1746-1792"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}

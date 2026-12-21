@@ -1,0 +1,506 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209542.jsonld",
+  "type": "Collection",
+  "label": {
+    "nl": [
+      "Het vergeven van zowel betrekkingen van ambtenaren als tal van andere functies en beneficies"
+    ]
+  },
+  "navDate": "1340-01-01T00:00:00Z",
+  "partOf": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209537.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Betrekkingen, ambtenaren en huishoudelijke zaken"
+        ]
+      }
+    }
+  ],
+  "requiredStatement": {
+    "label": {
+      "nl": [
+        "Bron"
+      ]
+    },
+    "value": {
+      "nl": [
+        "Stadsarchief Rotterdam"
+      ]
+    }
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "provider": [
+    {
+      "id": "https://opendata.archieven.nl/organisatie/184",
+      "type": "Agent",
+      "label": {
+        "nl": [
+          "Stadsarchief Rotterdam"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209543.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Resoluties van burgemeesteren betreffende ter begeving staande betrekkingen, 'Ambteboeken', 1693-1826"
+        ]
+      },
+      "navDate": "1693-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209552.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Akten van borgtocht, gepasseerd voor schepenen of maire, ten behoeve van functionarissen of met betrekkingen begiftigde personen, 1677-1811"
+        ]
+      },
+      "navDate": "1677-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209571.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Registers, houdende akten van aanstelling en resoluties van burgemeesteren betreffende de vervulling van bepaalde betrekkingen, 'secrete resolutieboeken', 1706-1767"
+        ]
+      },
+      "navDate": "1706-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://www.openarchieven.nl/iiif-collecties/NL-RtSA_1-01/MF43209574.jsonld",
+      "type": "Collection",
+      "label": {
+        "nl": [
+          "Vervallen akten van aanstelling, ter secretarie ingeleverd, 1758-1841"
+        ]
+      },
+      "navDate": "1758-01-01T00:00:00Z"
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/CC6F0AB071654DC69FD39E189A40FC9E",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "839. Register houdende aantekening in chronologische volgorde van de vergeven ambten en betrekkingen, 1680-1727"
+        ]
+      },
+      "navDate": "1680-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/CC6F0AB071654DC69FD39E189A40FC9E",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende aantekening in chronologische volgorde van de vergeven ambten en betrekkingen, 1680-1727"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/DFAE248391E9411BBB22EED7F5ACA1F7",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "840. Register houdende aantekening in systematische volgorde van de ter begeving staande betrekkingen met de namen van de collateurs en de begiftigde personen c.q. de waarnemers, aangelegd ca. 1725 en bijgehouden tot ca. 1830, ca. 1725 - ca. 1830"
+        ]
+      },
+      "navDate": "1720-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/DFAE248391E9411BBB22EED7F5ACA1F7",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende aantekening in systematische volgorde van de ter begeving staande betrekkingen met de namen van de collateurs en de begiftigde personen c.q. de waarnemers, aangelegd ca. 1725 en bijgehouden tot ca. 1830, ca. 1725 - ca. 1830"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/73132AE83E8547F89F1F5BB86116A5CE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "841. Lijst van de ambten en betrekkingen binnen en buiten de stad die door vroedschap of burgemeesteren vergeven werden, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/73132AE83E8547F89F1F5BB86116A5CE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van de ambten en betrekkingen binnen en buiten de stad die door vroedschap of burgemeesteren vergeven werden, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/90C5BDAA157E46C3B58D8FDC7113C369",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "841a. Alfabetische lijst van ambten te Rotterdam, met opgaaf van de hoogte der tractementen, emolumenten en recognitiegelden en van de namen der bezitters, 1750"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/90C5BDAA157E46C3B58D8FDC7113C369",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Alfabetische lijst van ambten te Rotterdam, met opgaaf van de hoogte der tractementen, emolumenten en recognitiegelden en van de namen der bezitters, 1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/1C584C6CBFD14A23BDA1BC8B62631587",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "842. Lijst van vacante en vergeven betrekkingen, 1797-1804"
+        ]
+      },
+      "navDate": "1797-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/1C584C6CBFD14A23BDA1BC8B62631587",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Lijst van vacante en vergeven betrekkingen, 1797-1804"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FE9FC5A652C943D190A64D38E80822F8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "843. Register houdende instructies en eedsformulieren betreffende ambten en betrekkingen, en uittreksels uit de aanstellingsakten van enkele poortwachters van 1686-1728, 1686-1728"
+        ]
+      },
+      "navDate": "1686-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FE9FC5A652C943D190A64D38E80822F8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende instructies en eedsformulieren betreffende ambten en betrekkingen, en uittreksels uit de aanstellingsakten van enkele poortwachters van 1686-1728, 1686-1728"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/526C06C053F84E0CBD4125B6EFE434D2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "844. Formulieren van aanstellingsakten, 2de helft 18de eeuw, 2de helft 18de eeuw"
+        ]
+      },
+      "navDate": "1750-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/526C06C053F84E0CBD4125B6EFE434D2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Formulieren van aanstellingsakten, 2de helft 18de eeuw, 2de helft 18de eeuw"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/A19D617038564F2BB56CEA2F9EBEC950",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "845. Register houdende resoluties van burgemeesteren over het buiten de stad wonen van met betrekkingen begiftigde personen, 1711-1760"
+        ]
+      },
+      "navDate": "1711-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/A19D617038564F2BB56CEA2F9EBEC950",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende resoluties van burgemeesteren over het buiten de stad wonen van met betrekkingen begiftigde personen, 1711-1760"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/24BD3DBA835F463E8F8E7A753E0798B8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "846. Bijlagen bij de resoluties over het buiten de stad wonen, 1736"
+        ]
+      },
+      "navDate": "1736-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/24BD3DBA835F463E8F8E7A753E0798B8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen bij de resoluties over het buiten de stad wonen, 1736"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/E8423B9F8C7240B086E1CEFCEFD6EF5F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "847. Stukken betreffende het optreden tegen overtreders van de resoluties over het buiten de stad wonen, in het bijzonder tegen de heer Chr. van Teylingen te Leiden, 1777"
+        ]
+      },
+      "navDate": "1777-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/E8423B9F8C7240B086E1CEFCEFD6EF5F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Stukken betreffende het optreden tegen overtreders van de resoluties over het buiten de stad wonen, in het bijzonder tegen de heer Chr. van Teylingen te Leiden, 1777"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/3299A621E4DB40FF80775387E763D076",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "848. Register houdende aantekening van de uitgifte van nieuwe admissieakten voor schippers volgens artikel 42 van de ordonnantie op het binnenlands Land-, Water-, Plaizier- en Passagiegeld d.d. 1805 december 6, en van akten die periodiek vernieuwd moeten worden volgens 32ste artikel van de ordonnantie op het klein zegel van 1805 november 28, respectievelijk 1806-1816 en 1806-1812, 1805-1812"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/3299A621E4DB40FF80775387E763D076",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende aantekening van de uitgifte van nieuwe admissieakten voor schippers volgens artikel 42 van de ordonnantie op het binnenlands Land-, Water-, Plaizier- en Passagiegeld d.d. 1805 december 6, en van akten die periodiek vernieuwd moeten worden volgens 32ste artikel van de ordonnantie op het klein zegel van 1805 november 28, respectievelijk 1806-1816 en 1806-1812, 1805-1812"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/2A91C70B7DB143E5B5615F53DCFD06DE",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "849. Bijlagen bij inv.nr. 848, 1805-1808"
+        ]
+      },
+      "navDate": "1805-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/2A91C70B7DB143E5B5615F53DCFD06DE",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen bij inv.nr. 848, 1805-1808"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/605AEC232383490C982CDABC9A1CC75F",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "850. Register houdende resoluties van de Staten van Holland inzake het vergeven van ambten en betrekkingen, ten dele betreffende de situatie in Rotterdam, 1747-1750"
+        ]
+      },
+      "navDate": "1747-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/605AEC232383490C982CDABC9A1CC75F",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende resoluties van de Staten van Holland inzake het vergeven van ambten en betrekkingen, ten dele betreffende de situatie in Rotterdam, 1747-1750"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/B1D2DB9C1C274E03B771314C532A55EB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "851. Alphabetische lijst van ambten en betrekkingen in de steden van Holland met opgave van de daaraan verbonden jaarlijkse inkomsten"
+        ]
+      },
+      "navDate": "1340-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/B1D2DB9C1C274E03B771314C532A55EB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Alphabetische lijst van ambten en betrekkingen in de steden van Holland met opgave van de daaraan verbonden jaarlijkse inkomsten"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/4C82BED4220B478CBAE441F66DF408A2",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "852. Register houdende aantekening van ambtenaren en anderen die de eed hebben afgelegd op het hen van overheidswege gevraagde, 1711-1732"
+        ]
+      },
+      "navDate": "1711-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/4C82BED4220B478CBAE441F66DF408A2",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register houdende aantekening van ambtenaren en anderen die de eed hebben afgelegd op het hen van overheidswege gevraagde, 1711-1732"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/35A97572B71C4EBE86101B7C1DB1FAEB",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "853. Register van eedsaflegging op de constitutie door personen in openbare ambten en betrekkingen, en door leden van gilden en schutterijen, 1788-1794"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/35A97572B71C4EBE86101B7C1DB1FAEB",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Register van eedsaflegging op de constitutie door personen in openbare ambten en betrekkingen, en door leden van gilden en schutterijen, 1788-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/FBD55EAC48A34069AB7639C1047E18A9",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "854. Bijlagen bij het register van eedsaflegging, 1788-1794"
+        ]
+      },
+      "navDate": "1788-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/FBD55EAC48A34069AB7639C1047E18A9",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Bijlagen bij het register van eedsaflegging, 1788-1794"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/68C3659ACCA24AE0BBCD6AD1FD1001A8",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "856. Alfabetische index op het register van eedsaflegging, 1798"
+        ]
+      },
+      "navDate": "1798-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/68C3659ACCA24AE0BBCD6AD1FD1001A8",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Alfabetische index op het register van eedsaflegging, 1798"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    },
+    {
+      "id": "https://proxy.archieven.nl/iiif/184/7DBAEFE62DBF4B5A96B4C7384556F009",
+      "type": "Manifest",
+      "label": {
+        "nl": [
+          "857. Resoluties van de municipaliteit inzake het herstel van hen, die in 1787 van hun betrekkingen vervallen verklaard zijn, met verbaal van de handelingen van onderzoek en bijlagen, 1798/1799, 1787, 1798/1799"
+        ]
+      },
+      "navDate": "1787-01-01T00:00:00Z",
+      "homepage": [
+        {
+          "id": "https://proxy.archieven.nl/184/7DBAEFE62DBF4B5A96B4C7384556F009",
+          "type": "Text",
+          "label": {
+            "nl": [
+              "Resoluties van de municipaliteit inzake het herstel van hen, die in 1787 van hun betrekkingen vervallen verklaard zijn, met verbaal van de handelingen van onderzoek en bijlagen, 1798/1799, 1787, 1798/1799"
+            ]
+          },
+          "format": "text/html"
+        }
+      ]
+    }
+  ]
+}
