@@ -1,7 +1,7 @@
 # ead2iiif / ead2schemaapnde
 
 Twee scripts die een EAD-inventaris van [opendata.archieven.nl](https://opendata.archieven.nl/) omzetten
-en publiceren op `https://www.openarchieven.nl/iiif-collecties/`:
+(en optioneel via sftp ergens publiceren):
 
 | Script | Uitvoer | Inhoud |
 |---|---|---|
